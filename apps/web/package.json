@@ -99,7 +99,7 @@
     "recurly": "^4.79.0",
     "sanity": "catalog:",
     "search-insights": "^2.17.3",
-    "serwist": "^9.5.11",
+    "serwist": "^9.5.12",
     "styled-components": "catalog:",
     "tailwind-merge": "^3.6.0",
     "tailwindcss-animate": "^1.0.7",
