@@ -451,8 +451,8 @@ importers:
         specifier: ^8.22.0
         version: 8.22.0
       playwright-core:
-        specifier: ^1.61.1
-        version: 1.61.1
+        specifier: ^1.62.1
+        version: 1.62.1
       prop-types:
         specifier: ^15.8.1
         version: 15.8.1
@@ -9373,6 +9373,11 @@ packages:
   playwright-core@1.61.1:
     resolution: {integrity: sha512-h7Qlt6m4REp25qvIdvbDtVmD4LqVXfpRxhORv9L0jzETM05p4fuPJ3dKyuSXQxDSbXnmS79HAgi9589lGSpLkg==}
     engines: {node: '>=18'}
+    hasBin: true
+
+  playwright-core@1.62.1:
+    resolution: {integrity: sha512-wPYSwEBJY9GHraISXqyqtx0na0LpO3XEX7jNDhntbex7tzUS7kLnZsOlFruFJB4Hi/rhDMjXGqHewDZ68nYZVw==}
+    engines: {node: '>=20'}
     hasBin: true
 
   playwright@1.61.1:
@@ -20483,6 +20488,8 @@ snapshots:
       - react
 
   playwright-core@1.61.1: {}
+
+  playwright-core@1.62.1: {}
 
   playwright@1.61.1:
     dependencies:
