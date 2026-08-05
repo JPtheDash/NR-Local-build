@@ -135,7 +135,7 @@
     "drizzle-kit": "^0.31.10",
     "eslint": "catalog:",
     "msw": "^2.15.0",
-    "playwright": "^1.61.1",
+    "playwright": "^1.62.1",
     "shadcn": "^4.16.1",
     "storybook": "^10.5.5",
     "storybook-addon-grid": "^0.7.1",
