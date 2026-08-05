@@ -93,7 +93,7 @@
     "react": "catalog:",
     "react-dom": "catalog:",
     "react-i18next": "^17.0.11",
-    "react-instantsearch": "^7.39.0",
+    "react-instantsearch": "^7.41.0",
     "react-player": "^3.4.0",
     "recombee-js-api-client": "^6.2.1",
     "recurly": "^4.79.0",
