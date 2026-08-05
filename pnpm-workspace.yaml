@@ -40,7 +40,7 @@ catalog:
   "@types/react-dom": 19.2.4
 
   # Shared toolchain
-  tsx: ^4.23.1
+  tsx: ^4.23.2
   typescript: ^6.0.3
   "@types/node": ^26.1.1
   "@dotenvx/dotenvx": ^2.19.1
