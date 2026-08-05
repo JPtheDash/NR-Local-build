@@ -58,7 +58,7 @@ catalog:
   recombee-api-client: ^6.3.0
 
   # eslint
-  eslint: ^10.6.0
+  eslint: ^10.8.0
 
 overrides:
   # Sanity-maintained styled-components fork for React 19 / CLI worker stability.
