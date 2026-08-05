@@ -111,7 +111,7 @@
     "@dotenvx/dotenvx": "catalog:",
     "@electric-sql/pglite": "^0.5.4",
     "@nr/eslint-config": "workspace:*",
-    "@playwright/test": "^1.61.1",
+    "@playwright/test": "^1.62.1",
     "@storybook/addon-a11y": "^10.5.5",
     "@storybook/addon-docs": "^10.5.5",
     "@storybook/addon-mcp": "^0.7.0",
