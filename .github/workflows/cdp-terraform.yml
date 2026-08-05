@@ -1,0 +1,175 @@
+name: CDP Terraform (RudderStack)
+
+# Manual dispatch ONLY — pick environment (dev/prod) and plan/apply. Nothing runs
+# automatically on push. Run it from the develop branch: the OIDC role's trust
+# policy is scoped to refs/heads/develop, so a dispatch from any other ref cannot
+# assume the AWS role.
+# Secrets (the per-variable terraform inputs under /cdp-config/<env>/tfvars/*, the
+# RudderStack access token, and the Snowflake private key) are pulled from AWS SSM
+# Parameter Store at runtime via the OIDC role — nothing sensitive lives in GitHub.
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Target environment
+        type: choice
+        required: true
+        default: dev
+        options: [dev, prod]
+      action:
+        description: plan (dry-run, no changes) or apply
+        type: choice
+        required: true
+        default: plan
+        options: [plan, apply]
+
+env:
+  AWS_REGION: us-east-1
+  TF_ROLE_ARN: arn:aws:iam::495599779092:role/github-actions-tf-rudderstack
+  ENVIRONMENT: ${{ inputs.environment }}
+  ACTION: ${{ inputs.action }}
+
+permissions:
+  id-token: write
+  contents: read
+
+# One run per environment at a time (the S3-native state lock also protects state,
+# this just avoids queuing pointless concurrent runs).
+concurrency:
+  group: cdp-terraform-${{ inputs.environment }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: apps/cdp
+
+jobs:
+  terraform:
+    name: terraform ${{ inputs.action }} (${{ inputs.environment }})
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 11.1.1
+
+      - name: Use NVM node version
+        uses: actions/setup-node@v6
+        with:
+          node-version-file: ".nvmrc"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+        working-directory: .
+
+      - name: Configure AWS credentials (OIDC)
+        uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ env.TF_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v4
+        with:
+          terraform_version: "~> 1.10"
+          terraform_wrapper: false
+
+      - name: Fetch env vars + token from SSM
+        run: |
+          set -euo pipefail
+          # Terraform inputs live as individual parameters under
+          # /cdp-config/<env>/tfvars/<variable_name> (secrets as SecureString); this
+          # step reassembles them into terraform/envs/<env>.tfvars for provision.sh.
+          # Everything under /cdp-config/<env>/ is fetched in ONE recursive,
+          # decrypted call (the CLI auto-paginates); values are looked up locally.
+          PREFIX="/cdp-config/${ENVIRONMENT}"
+          PARAMS_JSON=$(aws ssm get-parameters-by-path --path "$PREFIX" \
+            --recursive --with-decryption --output json)
+
+          TFVARS_PLAIN="sanity_project_id sanity_dataset cdp_mirror_url \
+            snowflake_cdp_account snowflake_cdp_database snowflake_cdp_warehouse \
+            snowflake_cdp_user snowflake_cdp_role snowflake_cdp_namespace \
+            clerk_snowflake_namespace web_sdk_snowflake_namespace algolia_app_id"
+          TFVARS_SECRET="sanity_write_token cdp_mirror_shared_secret virtuous_api_key \
+            customerio_site_id customerio_track_api_key algolia_insights_api_key"
+
+          # Preflight: verify every required parameter came back so a failure
+          # names the missing one.
+          PARAMS="rudderstack-access-token web-app-base-url \
+            cdp-content-relay-secret vercel-auth-bypass snowflake-private-key"
+          for v in $TFVARS_PLAIN $TFVARS_SECRET; do PARAMS="$PARAMS tfvars/$v"; done
+          MISSING=0
+          for p in $PARAMS; do
+            if ! jq -e --arg n "$PREFIX/$p" \
+                 '.Parameters[] | select(.Name == $n)' >/dev/null <<< "$PARAMS_JSON"; then
+              echo "::error::missing SSM parameter $PREFIX/$p"
+              MISSING=1
+            fi
+          done
+          [ "$MISSING" -eq 0 ] || exit 1
+
+          get_param() {
+            jq -r --arg n "$PREFIX/$1" \
+              '.Parameters[] | select(.Name == $n) | .Value' <<< "$PARAMS_JSON"
+          }
+
+          # Reassemble terraform/envs/<env>.tfvars. Only secret values get ::add-mask:: —
+          # masking plain values like "production" would garble unrelated log lines.
+          : > "terraform/envs/${ENVIRONMENT}.tfvars"
+          for v in $TFVARS_PLAIN; do
+            printf '%s = "%s"\n' "$v" "$(get_param "tfvars/$v")" \
+              >> "terraform/envs/${ENVIRONMENT}.tfvars"
+          done
+          for v in $TFVARS_SECRET; do
+            VAL=$(get_param "tfvars/$v")
+            echo "::add-mask::$VAL"
+            printf '%s = "%s"\n' "$v" "$VAL" >> "terraform/envs/${ENVIRONMENT}.tfvars"
+          done
+
+          RS_TOKEN=$(get_param "rudderstack-access-token")
+          echo "::add-mask::$RS_TOKEN"
+          echo "RUDDERSTACK_ACCESS_TOKEN=$RS_TOKEN" >> "$GITHUB_ENV"
+
+          # Web app relay destination config lives in its own parameters (not under
+          # tfvars/) and reaches Terraform via TF_VAR_* env vars. Only the base URL
+          # is stored — the relay route paths are appended in destinations.tf.
+          WEB_APP_BASE_URL=$(get_param "web-app-base-url")
+          echo "TF_VAR_web_app_base_url=$WEB_APP_BASE_URL" >> "$GITHUB_ENV"
+
+          CONTENT_RELAY_SECRET=$(get_param "cdp-content-relay-secret")
+          echo "::add-mask::$CONTENT_RELAY_SECRET"
+          echo "TF_VAR_cdp_content_relay_secret=$CONTENT_RELAY_SECRET" >> "$GITHUB_ENV"
+
+          VERCEL_AUTH_BYPASS=$(get_param "vercel-auth-bypass")
+          echo "::add-mask::$VERCEL_AUTH_BYPASS"
+          echo "TF_VAR_vercel_auth_bypass=$VERCEL_AUTH_BYPASS" >> "$GITHUB_ENV"
+
+          # Snowflake CDP key-pair auth: the PKCS#8 private key for RUDDERSTACK_USER
+          # lives in its own parameter (not under tfvars/) and reaches Terraform
+          # as TF_VAR_snowflake_cdp_private_key. The value is multi-line, so mask each
+          # line and write it to GITHUB_ENV with heredoc delimiter syntax.
+          SF_PRIVATE_KEY=$(get_param "snowflake-private-key")
+          while IFS= read -r line; do echo "::add-mask::$line"; done <<< "$SF_PRIVATE_KEY"
+          {
+            echo "TF_VAR_snowflake_cdp_private_key<<SF_KEY_EOF"
+            printf '%s\n' "$SF_PRIVATE_KEY"
+            echo "SF_KEY_EOF"
+          } >> "$GITHUB_ENV"
+
+      - name: Provision (plan or apply)
+        run: |
+          set -euo pipefail
+          # provision.sh runs: preflight (token<->env guard) -> terraform init + workspace
+          # + apply -> transformation build + sync -> catalog/tracking-plan sync -> verify.
+          # --dry-run does plan + sync previews only.
+          # The preflight guard also refuses to apply if the token's workspace env does not
+          # match $ENVIRONMENT, so a dev run can never touch prod state.
+          if [ "$ACTION" = "apply" ]; then
+            ./scripts/provision.sh "$ENVIRONMENT"
+          else
+            ./scripts/provision.sh "$ENVIRONMENT" --dry-run
+          fi

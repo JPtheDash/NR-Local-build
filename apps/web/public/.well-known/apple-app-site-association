@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "VB42SCMW27.com.nationalreview.app",
+        "paths": ["/article/*"]
+      }
+    ]
+  }
+}

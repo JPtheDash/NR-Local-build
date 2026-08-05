@@ -1,0 +1,20 @@
+{
+  "follow": "Follow",
+  "following": "Following",
+  "followTarget": "Follow {{name}}",
+  "unfollowTarget": "Unfollow {{name}}",
+  "subscribe": "Subscribe",
+  "subscribed": "Subscribed",
+  "subscribeToNewsletter": "Subscribe to {{name}}",
+  "unsubscribeFromNewsletter": "Unsubscribe from {{name}}",
+  "signInToFollow": "Sign in to follow",
+  "saveArticle": "Save {{title}}",
+  "unsaveArticle": "Remove {{title}} from saved articles",
+  "errors": {
+    "validationError": "The request could not be validated.",
+    "unauthenticated": "You must be signed in to do that.",
+    "noPrimaryEmail": "Your account has no primary email address.",
+    "rateLimited": "Too many requests. Please try again later.",
+    "notConfigured": "This feature is not available right now."
+  }
+}

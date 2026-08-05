@@ -1,0 +1,51 @@
+{
+  "heading": "Manage Profile",
+  "personal": {
+    "title": "Personal Information",
+    "description": "Update your name, email, and profile photo.",
+    "jpgOrPng": "JPG or PNG",
+    "maxFileSize": "Max 5 MB",
+    "uploadPhoto": "Upload photo",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email Address*",
+    "emailHelper": "Changing your email will send a verification link to the new address.",
+    "communityHandle": "Community Handle",
+    "communityHandleHelper": "Used for article comments",
+    "saveChanges": "Save changes"
+  },
+  "mailing": {
+    "title": "Mailing address",
+    "description": "Used for print subscriptions and tax receipts.",
+    "firstName": "First Name",
+    "firstNamePlaceholder": "First Name",
+    "lastName": "Last Name",
+    "lastNamePlaceholder": "Last Name",
+    "addCompany": "Add Company or Care Of",
+    "company": "Company or Care Of",
+    "companyPlaceholder": "Company or Care Of",
+    "addressLine1": "Address Line 1",
+    "addressLine1Placeholder": "Street Address",
+    "addAddressLine2": "Add Address Line 2 or Apt No.",
+    "addressLine2": "Address Line 2 or Apt No.",
+    "addressLine2Placeholder": "Address Line 2 or Apt No.",
+    "city": "City",
+    "cityPlaceholder": "City",
+    "state": "State",
+    "statePlaceholder": "--",
+    "zipCode": "Zip Code",
+    "zipCodePlaceholder": "12345",
+    "saveChanges": "Save changes"
+  },
+  "password": {
+    "title": "Change password",
+    "description": "Use a strong password you don't use elsewhere.",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password",
+    "passwordPlaceholder": "Enter password",
+    "confirmPasswordPlaceholder": "Re-enter password",
+    "passwordHelper": "Password should have a minimum of 8 characters",
+    "updatePassword": "Update password"
+  }
+}

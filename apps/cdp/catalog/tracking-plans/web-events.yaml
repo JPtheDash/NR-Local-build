@@ -1,0 +1,39 @@
+# Tracking plan for the "NR Web App" HTTP source.
+#
+# The web app sends two event shapes (producers land in a follow-up change):
+# an alias for identity continuity and an 'Article Viewed' track. Alias
+# events carry their identities in the envelope (previousId/userId), not in
+# properties, and the rudder/v1 spec has no alias event or rule type (see
+# data-catalog/web-events.yaml) — so only the track is declared and validated
+# here. The envelope is closed (additional_properties: false): a new property
+# is a deliberate contract change that lands here first.
+#
+# How this plan reaches the source: rudder-cli cannot manage HTTP sources, so
+# catalog/sync.sh links the plan to "NR Web App" through the Data Catalog API
+# using the violation settings in catalog/connection-config.json (flag-only to
+# start — nothing is dropped).
+version: rudder/v1
+kind: tracking-plan
+metadata:
+  name: web-events-tracking-plan
+spec:
+  id: web_events
+  display_name: NR Web
+  description: >-
+    Contract for the user events the news web app sends to the NR Web App
+    HTTP source. The consumer is the Recombee User Events Relay (alias +
+    Article Viewed); the warehouse and future native destinations can attach
+    to the same source.
+  rules:
+    # 'Article Viewed' — the acting identity (userId/anonymousId) rides the
+    # envelope; article_id is the shared Sanity-document-id property from
+    # sanity-content-properties.yaml (same payload key, same meaning).
+    - id: web_article_viewed_rule
+      type: event_rule
+      event: "#event:web_article_viewed"
+      additional_properties: false
+      properties:
+        - property: "#property:article_id"
+          required: true
+        - property: "#property:web_recomm_id"
+          required: false

@@ -1,0 +1,23 @@
+{
+  "formTitle": "Create your account",
+  "requiredFields": "*Required fields",
+  "emailLabel": "Email*",
+  "passwordLabel": "Password*",
+  "continueButton": "Continue",
+  "continueWithGoogle": "Continue with Google",
+  "continueWithApple": "Continue with Apple",
+  "existingAccountPrompt": "Already have an account?",
+  "signIn": "Sign in",
+  "genericError": "Something went wrong. Please try again.",
+  "googleError": "Unable to sign up with Google. Please try again.",
+  "appleError": "Unable to sign up with Apple. Please try again.",
+  "verifyEmailTitle": "Verify your email",
+  "verifyEmailDescription": "Enter the verification code sent to your email {{email}}",
+  "verificationCodeLabel": "Verification code",
+  "resendPrompt": "Didn't receive a code?",
+  "resendButton": "Resend",
+  "resendCountdown": "Resend({{seconds}})",
+  "codeError": "That code is invalid or expired. Please try again.",
+  "codeIncompleteError": "Enter all {{length}} digits.",
+  "codeSendError": "We couldn't send a verification code. Please try again."
+}

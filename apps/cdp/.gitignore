@@ -1,0 +1,22 @@
+# Built transformation bundles (generated from src/ by `pnpm build`)
+dist/
+
+# Terraform state and local caches — state lives in the shared S3 backend and
+# can contain plaintext secrets. NEVER commit.
+terraform/.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+crash.log
+crash.*.log
+
+# Variable files with real credentials (CI reassembles them from SSM). NEVER commit.
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# rudder-cli binary auto-installed by catalog/sync.sh
+catalog/.bin/
+
+# provisioning logs
+logs/

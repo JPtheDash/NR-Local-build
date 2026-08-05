@@ -1,0 +1,21 @@
+/*
+ * Aniview vertical player.
+ *
+ * A portrait player box is produced by passing the container's pixel size to
+ * the SDK (see AniviewPlayer / getConfiguration) — that lays out the player and
+ * its controls at 9:16. The SDK still renders the <video> itself at 16:9 inside
+ * that box, so this fills it to the portrait frame.
+ *
+ * The selector targets Aniview's internal markup (.avp-p-wrapper), which can
+ * change without notice — flag the maintenance risk in review before extending.
+ * The class is doubled (.avp-p-wrapper.avp-p-wrapper) to out-specify Aniview's
+ * own runtime-injected stylesheet, which otherwise wins the cascade by load
+ * order.
+ */
+.aniview-wrapper[data-orientation="vertical"]
+  .avp-p-wrapper.avp-p-wrapper
+  video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}

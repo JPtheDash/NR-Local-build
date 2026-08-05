@@ -1,0 +1,139 @@
+# Tracking plan for the "NRI Events" HTTP source.
+#
+# Validation stance (see catalog/README.md): STRICT on the envelope — each rule
+# closes its top level (additional_properties: false), so a new top-level key is
+# a deliberate contract change that lands here first. PERMISSIVE inside the raw
+# row objects (event, registration) — their columns are owned by the nri-events
+# DB schema and validating them here would turn every migration into a plan
+# edit; only the fields downstream transforms hard-depend on are required.
+# The virtuous block is the exception: it is a hand-designed contract with the
+# Virtuous transforms, so it is declared field-by-field and closed.
+#
+# How this plan reaches the source: rudder-cli cannot manage HTTP sources, so
+# catalog/sync.sh links the plan to "NRI Events" through the Data Catalog API
+# using the violation settings in catalog/connection-config.json (flag-only to
+# start — nothing is dropped).
+version: rudder/v1
+kind: tracking-plan
+metadata:
+  name: nri-events-tracking-plan
+spec:
+  id: nri_events
+  display_name: NRI Events
+  description: >-
+    Contract for the events nri-events emits to the NRI Events HTTP source.
+    Mirrors the builders in nri-events lib/cdp/events.ts; consumers are the
+    transformations in cdp-config/transformations.
+  rules:
+    # 'Event Changed' — upsert carries the aggregate; delete carries only
+    # eventId + operation, so everything beyond the envelope is optional.
+    - id: event_changed_rule
+      type: event_rule
+      event: "#event:event_changed"
+      additional_properties: false
+      properties:
+        - property: "#property:event_id"
+          required: true
+        - property: "#property:operation"
+          required: true
+        - property: "#property:event_object"
+          required: false
+          additional_properties: true
+          properties:
+            - property: "#property:row_id"
+              required: true
+            - property: "#property:name_field"
+              required: true
+        - property: "#property:options"
+          required: false
+        - property: "#property:fields"
+          required: false
+        - property: "#property:landing"
+          required: false
+        - property: "#property:attachments"
+          required: false
+
+    # 'Event Registration' — delete carries only registrationId + operation.
+    # The virtuous block rides along only once the relay resolves it.
+    - id: event_registration_rule
+      type: event_rule
+      event: "#event:event_registration"
+      additional_properties: false
+      properties:
+        - property: "#property:registration_id"
+          required: true
+        - property: "#property:operation"
+          required: true
+        - property: "#property:event_id"
+          required: false
+        - property: "#property:registration"
+          required: false
+          additional_properties: true
+          properties:
+            - property: "#property:row_id"
+              required: true
+            - property: "#property:event_id"
+              required: true
+            - property: "#property:email"
+              required: true
+        - property: "#property:virtuous"
+          required: false
+          additional_properties: false
+          properties:
+            - property: "#property:enabled"
+              required: true
+            - property: "#property:transaction_id"
+              required: true
+            - property: "#property:transaction_source"
+              required: true
+            - property: "#property:is_paid"
+              required: true
+            - property: "#property:is_pledge"
+              required: true
+            - property: "#property:gift_type"
+              required: true
+            - property: "#property:amount"
+              required: true
+            - property: "#property:pledge_frequency"
+              required: true
+            - property: "#property:pledge_expected_fulfillment_date"
+              required: true
+            - property: "#property:currency_code"
+              required: true
+            - property: "#property:gift_date"
+              required: true
+            - property: "#property:project_code"
+              required: false
+            - property: "#property:segment_code"
+              required: false
+            # contact and event are validated as opaque objects: no nested rules
+            # means unconstrained contents (additional_properties is only legal
+            # alongside nested properties).
+            - property: "#property:contact"
+              required: true
+            - property: "#property:event_object"
+              required: true
+            - property: "#property:premiums"
+              required: true
+
+    # The identify paired with a registration upsert (buildRegistrationIdentify).
+    - id: registrant_identify_rule
+      type: event_rule
+      event: "#event:registrant_identified"
+      identity_section: traits
+      additional_properties: false
+      properties:
+        - property: "#property:email"
+          required: true
+        - property: "#property:first_name"
+          required: true
+        - property: "#property:last_name"
+          required: true
+        - property: "#property:phone"
+          required: false
+        - property: "#property:organization"
+          required: false
+        - property: "#property:title"
+          required: false
+        - property: "#property:address"
+          required: false

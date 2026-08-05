@@ -1,0 +1,9 @@
+{
+  "previousSlide": "previous slide",
+  "nextSlide": "next slide",
+  "slideStatus": "{{current}} of {{total}}",
+  "slides": "Carousel slides",
+  "roleDescription": "carousel",
+  "viewportRoleDescription": "carousel viewport",
+  "slideRoleDescription": "slide"
+}

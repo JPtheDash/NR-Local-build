@@ -1,0 +1,663 @@
+/* WARNING: THIS FILE IS AUTO-GENERATED. DO NOT EDIT IT DIRECTLY.
+ * ANY CHANGES MADE TO THIS FILE WILL BE OVERWRITTEN!
+ */
+
+.themedark {
+  --colors-bg-base-primary: var(--brand-color-neutral-11);
+  --colors-bg-base-secondary: var(--brand-color-neutral-10);
+  --colors-bg-base-_tertiary: var(--brand-color-neutral-8);
+  --colors-bg-base-_quaternary: var(--brand-color-neutral-7);
+  --colors-bg-base-_quinary: var(--brand-color-neutral-6);
+  --colors-bg-base-tertiary: var(--brand-color-neutral-8);
+  --colors-bg-base-_senary: var(--brand-color-neutral-8);
+  --colors-bg-base-quaternary: var(--brand-color-secondary-8);
+  --colors-bg-base-success: var(--brand-color-semantic-success-10);
+  --colors-bg-base-warning: var(--brand-color-semantic-warning-11);
+  --colors-bg-base-destructive: var(--brand-color-semantic-destructive-11);
+  --colors-bg-base-information: var(--brand-color-semantic-information-7);
+  --colors-bg-base-alpha-40: var(--brand-color-neutral-alpha-12-40);
+  --colors-bg-base-alpha-10: var(--brand-color-primary-alpha-8-10);
+  --colors-bg-logo-default: var(--brand-color-neutral-0);
+  --colors-bg-logo-secondary: var(--brand-color-neutral-0);
+  --colors-bg-ads-default: var(--color-gray-stone-600);
+  --colors-bg-alert-default-default: var(--brand-color-primary-7);
+  --colors-bg-alert-promotional-default: var(--brand-color-secondary-3);
+  --colors-bg-alert-destructive-default: var(
+    --brand-color-semantic-destructive-11
+  );
+  --colors-bg-badge-primary-default: var(--brand-color-secondary-4);
+  --colors-bg-badge-primary-hover: var(--brand-color-secondary-1);
+  --colors-bg-badge-secondary-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-badge-secondary-hover: var(--brand-color-primary-alpha-8-50);
+  --colors-bg-badge-destructive-default: var(
+    --brand-color-semantic-destructive-5
+  );
+  --colors-bg-badge-destructive-hover: var(
+    --brand-color-semantic-destructive-3
+  );
+  --colors-bg-badge-live-default: var(--brand-color-secondary-7);
+  --colors-bg-badge-live-hover: var(--brand-color-secondary-8);
+  --colors-bg-badge-media-default: var(--brand-color-primary-alpha-11-40);
+  --colors-bg-badge-media-hover: var(--brand-color-primary-alpha-8-50);
+  --colors-bg-badge-comments-default: var(--brand-color-primary-alpha-11-40);
+  --colors-bg-badge-comments-hover: var(--brand-color-primary-alpha-8-50);
+  --colors-bg-banner-default: var(--brand-color-secondary-2);
+  --colors-bg-button-primary-regular-default: var(--brand-color-neutral-0);
+  --colors-bg-button-primary-regular-hover: var(--brand-color-primary-3);
+  --colors-bg-button-primary-regular-active: var(--brand-color-primary-4);
+  --colors-bg-button-primary-regular-disabled: var(--brand-color-primary-10);
+  --colors-bg-button-primary-promotional-default: var(
+    --brand-color-secondary-7
+  );
+  --colors-bg-button-primary-promotional-hover: var(--brand-color-secondary-1);
+  --colors-bg-button-primary-promotional-active: var(--brand-color-secondary-2);
+  --colors-bg-button-primary-promotional-disabled: var(
+    --brand-color-secondary-11
+  );
+  --colors-bg-button-secondary-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-button-secondary-hover: var(--brand-color-primary-alpha-8-20);
+  --colors-bg-button-secondary-active: var(--brand-color-primary-8);
+  --colors-bg-button-secondary-disabled: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-button-tertiary-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-button-tertiary-hover: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-button-tertiary-active: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-button-tertiary-disabled: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-card-default: var(--brand-color-tertiary-2);
+  --colors-bg-card-magazine-primary: var(--brand-color-tertiary-2);
+  --colors-bg-card-magazine-secondary: var(--color-gray-slate-500);
+  --colors-bg-card-magazine-hover: var(--color-gray-slate-400);
+  --colors-bg-card-highlight-primary: var(--brand-color-secondary-9);
+  --colors-bg-card-hover: var(--brand-color-tertiary-3);
+  --colors-bg-carousel-default: var(--brand-color-primary-alpha-11-40);
+  --colors-bg-carousel-hover: var(--brand-color-primary-8);
+  --colors-bg-carousel-disabled: var(--brand-color-neutral-9);
+  --colors-bg-checkbox-default-default: var(--brand-color-neutral-11);
+  --colors-bg-checkbox-default-hover: var(--brand-color-neutral-9);
+  --colors-bg-checkbox-default-disabled: var(--brand-color-neutral-10);
+  --colors-bg-checkbox-default-read-only: var(--brand-color-neutral-9);
+  --colors-bg-checkbox-checked-default: var(--brand-color-primary-7);
+  --colors-bg-checkbox-checked-hover: var(--brand-color-primary-10);
+  --colors-bg-checkbox-checked-disabled: var(--brand-color-neutral-10);
+  --colors-bg-checkbox-checked-read-only: var(--brand-color-neutral-9);
+  --colors-bg-header-primary: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-header-secondary: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-header-tertiary: var(--brand-color-primary-7);
+  --colors-bg-input-default: var(--brand-color-neutral-11);
+  --colors-bg-input-hover: var(--brand-color-neutral-10);
+  --colors-bg-input-selected: var(--brand-color-neutral-11);
+  --colors-bg-input-disabled: var(--brand-color-neutral-9);
+  --colors-bg-link-underline-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-link-underline-visited: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-link-underline-hover: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-link-underline-active: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-link-solid-default: var(--brand-color-tertiary-7);
+  --colors-bg-link-solid-visited: var(--brand-color-tertiary-10);
+  --colors-bg-link-solid-hover: var(--brand-color-tertiary-8);
+  --colors-bg-link-solid-active: var(--brand-color-tertiary-9);
+  --colors-bg-link-outlined-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-link-outlined-visited: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-link-outlined-hover: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-link-outlined-active: var(--brand-color-tertiary-10);
+  --colors-bg-menu-default: var(--colors-bg-base-primary);
+  --colors-bg-menu-hover: var(--brand-color-tertiary-10);
+  --colors-bg-menu-active: var(--brand-color-tertiary-9);
+  --colors-bg-menu-selected: var(--brand-color-tertiary-8);
+  --colors-bg-navigation-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-navigation-hover: var(--brand-color-tertiary-10);
+  --colors-bg-navigation-active: var(--brand-color-tertiary-8);
+  --colors-bg-navigation-selected: var(--brand-color-tertiary-10);
+  --colors-bg-navigation-expanded: var(--brand-color-tertiary-10);
+  --colors-bg-overlay-default: var(--color-alpha-blue-950-70);
+  --colors-bg-pagination-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-pagination-hover: var(--brand-color-tertiary-10);
+  --colors-bg-pagination-active: var(--brand-color-tertiary-8);
+  --colors-bg-pagination-selected: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-promo-offer-default: var(--brand-color-primary-4);
+  --colors-bg-select-dropdown-selected-default: var(--brand-color-neutral-9);
+  --colors-bg-select-dropdown-selected-hover: var(--brand-color-neutral-11);
+  --colors-bg-select-dropdown-selected-focus: var(--brand-color-neutral-9);
+  --colors-bg-select-dropdown-unselected-default: var(--brand-color-neutral-8);
+  --colors-bg-select-dropdown-unselected-hover: var(--brand-color-neutral-9);
+  --colors-bg-select-dropdown-unselected-focus: var(--brand-color-neutral-8);
+  --colors-bg-slider-default: var(--brand-color-primary-alpha-8-30);
+  --colors-bg-slider-active: var(--brand-color-primary-7);
+  --colors-bg-sonner-button-default: var(--brand-color-neutral-9);
+  --colors-bg-sonner-button-hover: var(--brand-color-neutral-8);
+  --colors-bg-sonner-button-active: var(--brand-color-neutral-7);
+  --colors-bg-switch-default: var(--brand-color-neutral-6);
+  --colors-bg-switch-selected: var(--brand-color-tertiary-7);
+  --colors-bg-tabs-default: var(--brand-color-neutral-9);
+  --colors-bg-tabs-hover: var(--brand-color-primary-8);
+  --colors-bg-tabs-active: var(--brand-color-primary-9);
+  --colors-bg-tabs-selected: var(--brand-color-primary-7);
+  --colors-bg-toast-button-base-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-toast-button-base-hover: var(--brand-color-neutral-9);
+  --colors-bg-toast-button-base-active: var(--brand-color-neutral-8);
+  --colors-bg-toast-button-destructive-default: var(
+    --brand-color-semantic-destructive-4
+  );
+  --colors-bg-toast-button-destructive-hover: var(
+    --brand-color-semantic-destructive-1
+  );
+  --colors-bg-toast-button-destructive-active: var(
+    --brand-color-semantic-destructive-2
+  );
+  --colors-bg-toggle-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-bg-toggle-hover: var(--brand-color-tertiary-10);
+  --colors-bg-toggle-active: var(--brand-color-tertiary-9);
+  --colors-bg-toggle-selected: var(--brand-color-tertiary-7);
+  --colors-bg-toggle-disabled: var(--brand-color-tertiary-10);
+  --colors-text-base-primary: var(--brand-color-neutral-0);
+  --colors-text-base-secondary: var(--brand-color-neutral-4);
+  --colors-text-base-_tertiary: var(--brand-color-neutral-8);
+  --colors-text-base-tertiary: var(--brand-color-secondary-1);
+  --colors-text-base-success: var(--brand-color-semantic-success-5);
+  --colors-text-base-warning: var(--brand-color-semantic-warning-6);
+  --colors-text-base-destructive: var(--brand-color-semantic-destructive-6);
+  --colors-text-base-information: var(--brand-color-semantic-information-5);
+  --colors-text-icon-primary: var(--brand-color-neutral-0);
+  --colors-text-icon-secondary: var(--brand-color-neutral-5);
+  --colors-text-icon-tertiary: var(--brand-color-primary-7);
+  --colors-text-icon-quaternary: var(--brand-color-primary-7);
+  --colors-text-icon-_quaternary: var(--brand-color-neutral-12);
+  --colors-text-icon-quinary: var(--brand-color-secondary-1);
+  --colors-text-icon-success: var(--brand-color-semantic-success-5);
+  --colors-text-icon-warning: var(--brand-color-semantic-warning-6);
+  --colors-text-icon-destructive: var(--brand-color-semantic-destructive-6);
+  --colors-text-icon-information: var(--brand-color-semantic-information-5);
+  --colors-text-alert-default-base-default: var(--brand-color-neutral-0);
+  --colors-text-alert-default-icon-default: var(--brand-color-neutral-0);
+  --colors-text-alert-promotional-base-default: var(--brand-color-primary-11);
+  --colors-text-alert-promotional-icon-default: var(--brand-color-secondary-8);
+  --colors-text-alert-destructive-base-default: var(--brand-color-secondary-1);
+  --colors-text-alert-destructive-icon-default: var(--brand-color-secondary-1);
+  --colors-text-badge-primary-base-default: var(--brand-color-primary-11);
+  --colors-text-badge-primary-base-hover: var(--brand-color-primary-11);
+  --colors-text-badge-secondary-base-default: var(--brand-color-neutral-0);
+  --colors-text-badge-secondary-base-hover: var(--brand-color-neutral-0);
+  --colors-text-badge-destructive-base-default: var(--brand-color-neutral-12);
+  --colors-text-badge-destructive-base-hover: var(--brand-color-neutral-12);
+  --colors-text-badge-live-base-default: var(--brand-color-neutral-0);
+  --colors-text-badge-live-base-hover: var(--brand-color-neutral-0);
+  --colors-text-badge-live-icon-default: var(--brand-color-neutral-0);
+  --colors-text-badge-live-icon-hover: var(--brand-color-neutral-0);
+  --colors-text-badge-media-base-default: var(--brand-color-neutral-0);
+  --colors-text-badge-comments-base-default: var(--brand-color-secondary-6);
+  --colors-text-badge-comments-base-hover: var(--brand-color-secondary-1);
+  --colors-text-badge-comments-icon-default: var(--brand-color-secondary-6);
+  --colors-text-badge-comments-icon-hover: var(--brand-color-secondary-1);
+  --colors-text-button-primary-regular-base-default: var(
+    --brand-color-neutral-11
+  );
+  --colors-text-button-primary-regular-base-hover: var(
+    --brand-color-neutral-11
+  );
+  --colors-text-button-primary-regular-base-active: var(
+    --brand-color-neutral-11
+  );
+  --colors-text-button-primary-regular-base-disabled: var(
+    --brand-color-primary-7
+  );
+  --colors-text-button-primary-regular-icon-default: var(
+    --brand-color-neutral-11
+  );
+  --colors-text-button-primary-regular-icon-hover: var(
+    --brand-color-neutral-11
+  );
+  --colors-text-button-primary-regular-icon-active: var(
+    --brand-color-neutral-11
+  );
+  --colors-text-button-primary-regular-icon-disabled: var(
+    --brand-color-primary-7
+  );
+  --colors-text-button-primary-promotional-base-default: var(
+    --brand-color-neutral-0
+  );
+  --colors-text-button-primary-promotional-base-hover: var(
+    --brand-color-primary-11
+  );
+  --colors-text-button-primary-promotional-base-active: var(
+    --brand-color-primary-11
+  );
+  --colors-text-button-primary-promotional-base-disabled: var(
+    --brand-color-secondary-8
+  );
+  --colors-text-button-primary-promotional-icon-default: var(
+    --brand-color-neutral-0
+  );
+  --colors-text-button-primary-promotional-icon-hover: var(
+    --brand-color-primary-11
+  );
+  --colors-text-button-primary-promotional-icon-active: var(
+    --brand-color-primary-11
+  );
+  --colors-text-button-primary-promotional-icon-disabled: var(
+    --brand-color-secondary-8
+  );
+  --colors-text-button-secondary-base-default: var(--brand-color-neutral-0);
+  --colors-text-button-secondary-base-hover: var(--brand-color-neutral-0);
+  --colors-text-button-secondary-base-active: var(--brand-color-neutral-0);
+  --colors-text-button-secondary-base-disabled: var(--brand-color-primary-8);
+  --colors-text-button-secondary-icon-default: var(--brand-color-neutral-0);
+  --colors-text-button-secondary-icon-hover: var(--brand-color-neutral-0);
+  --colors-text-button-secondary-icon-active: var(--brand-color-neutral-0);
+  --colors-text-button-secondary-icon-disabled: var(--brand-color-primary-8);
+  --colors-text-button-tertiary-base-default: var(--brand-color-neutral-0);
+  --colors-text-button-tertiary-base-hover: var(--brand-color-secondary-2);
+  --colors-text-button-tertiary-base-active: var(--brand-color-secondary-2);
+  --colors-text-button-tertiary-base-disabled: var(--brand-color-secondary-9);
+  --colors-text-button-tertiary-icon-default: var(--brand-color-neutral-0);
+  --colors-text-button-tertiary-icon-hover: var(--brand-color-secondary-2);
+  --colors-text-button-tertiary-icon-active: var(--brand-color-secondary-2);
+  --colors-text-button-tertiary-icon-disabled: var(--brand-color-secondary-9);
+  --colors-text-carousel-default: var(--brand-color-neutral-0);
+  --colors-text-carousel-hover: var(--brand-color-neutral-0);
+  --colors-text-carousel-disabled: var(--brand-color-neutral-0);
+  --colors-text-checkbox-icon-default-default: var(--brand-color-neutral-5);
+  --colors-text-checkbox-icon-default-hover: var(--brand-color-neutral-5);
+  --colors-text-checkbox-icon-default-disabled: var(--brand-color-neutral-6);
+  --colors-text-checkbox-icon-default-read-only: var(--brand-color-neutral-3);
+  --colors-text-checkbox-icon-checked-default: var(--brand-color-neutral-0);
+  --colors-text-checkbox-icon-checked-hover: var(--brand-color-neutral-0);
+  --colors-text-checkbox-icon-checked-disabled: var(--brand-color-neutral-6);
+  --colors-text-checkbox-icon-checked-read-only: var(--brand-color-neutral-3);
+  --colors-text-eyebrow-regular: var(--brand-color-secondary-1);
+  --colors-text-eyebrow-darker: var(--brand-color-secondary-1);
+  --colors-text-input-base-default: var(--brand-color-neutral-5);
+  --colors-text-input-base-hover: var(--brand-color-neutral-5);
+  --colors-text-input-base-focused: var(--brand-color-neutral-0);
+  --colors-text-input-base-selected: var(--brand-color-neutral-0);
+  --colors-text-input-base-disabled: var(--brand-color-neutral-5);
+  --colors-text-input-icon-default: var(--brand-color-neutral-5);
+  --colors-text-input-icon-hover: var(--brand-color-neutral-5);
+  --colors-text-input-icon-selected: var(--brand-color-neutral-0);
+  --colors-text-input-icon-selected-alt: var(--brand-color-neutral-0);
+  --colors-text-input-icon-disabled: var(--brand-color-neutral-7);
+  --colors-text-link-underline-base-default: var(--brand-color-tertiary-2);
+  --colors-text-link-underline-base-visited: var(--brand-color-tertiary-3);
+  --colors-text-link-underline-base-hover: var(--brand-color-tertiary-1);
+  --colors-text-link-underline-base-active: var(--brand-color-tertiary-4);
+  --colors-text-link-underline-icon-default: var(--brand-color-tertiary-2);
+  --colors-text-link-underline-icon-visited: var(--brand-color-tertiary-3);
+  --colors-text-link-underline-icon-hover: var(--brand-color-tertiary-1);
+  --colors-text-link-underline-icon-active: var(--brand-color-tertiary-4);
+  --colors-text-link-solid-base-default: var(--brand-color-neutral-0);
+  --colors-text-link-solid-base-visited: var(--brand-color-tertiary-1);
+  --colors-text-link-solid-base-hover: var(--brand-color-neutral-0);
+  --colors-text-link-solid-base-active: var(--brand-color-neutral-0);
+  --colors-text-link-solid-icon-default: var(--brand-color-neutral-0);
+  --colors-text-link-solid-icon-visited: var(--brand-color-tertiary-1);
+  --colors-text-link-solid-icon-hover: var(--brand-color-neutral-0);
+  --colors-text-link-solid-icon-active: var(--brand-color-neutral-0);
+  --colors-text-link-outlined-base-default: var(--brand-color-tertiary-2);
+  --colors-text-link-outlined-base-visited: var(--brand-color-tertiary-3);
+  --colors-text-link-outlined-base-hover: var(--brand-color-tertiary-1);
+  --colors-text-link-outlined-base-active: var(--brand-color-tertiary-2);
+  --colors-text-link-outlined-icon-default: var(--brand-color-tertiary-2);
+  --colors-text-link-outlined-icon-visited: var(--brand-color-tertiary-3);
+  --colors-text-link-outlined-icon-hover: var(--brand-color-tertiary-1);
+  --colors-text-link-outlined-icon-active: var(--brand-color-tertiary-2);
+  --colors-text-menu-base-default: var(--brand-color-neutral-0);
+  --colors-text-menu-base-hover: var(--brand-color-neutral-0);
+  --colors-text-menu-base-active: var(--brand-color-neutral-0);
+  --colors-text-menu-base-selected: var(--brand-color-neutral-0);
+  --colors-text-navigation-base-default: var(--brand-color-neutral-0);
+  --colors-text-navigation-base-hover: var(--brand-color-neutral-0);
+  --colors-text-navigation-base-active: var(--brand-color-neutral-0);
+  --colors-text-navigation-base-selected: var(--brand-color-neutral-0);
+  --colors-text-navigation-base-expanded: var(--brand-color-neutral-0);
+  --colors-text-navigation-icon-default: var(--brand-color-neutral-0);
+  --colors-text-navigation-icon-hover: var(--brand-color-neutral-0);
+  --colors-text-navigation-icon-active: var(--brand-color-neutral-0);
+  --colors-text-navigation-icon-selected: var(--brand-color-neutral-0);
+  --colors-text-navigation-icon-expanded: var(--brand-color-neutral-0);
+  --colors-text-pagination-base-default: var(--brand-color-tertiary-1);
+  --colors-text-pagination-base-hover: var(--brand-color-tertiary-1);
+  --colors-text-pagination-base-active: var(--brand-color-tertiary-1);
+  --colors-text-pagination-base-selected: var(--brand-color-tertiary-1);
+  --colors-text-pagination-icon-default: var(--brand-color-tertiary-1);
+  --colors-text-pagination-icon-hover: var(--brand-color-tertiary-1);
+  --colors-text-pagination-icon-active: var(--brand-color-tertiary-1);
+  --colors-text-slider-active: var(--brand-color-neutral-0);
+  --colors-text-sonner-button-base-default: var(--brand-color-neutral-0);
+  --colors-text-sonner-button-base-hover: var(--brand-color-neutral-0);
+  --colors-text-sonner-button-base-active: var(--brand-color-neutral-0);
+  --colors-text-switch-default: var(--brand-color-neutral-0);
+  --colors-text-tabs-base-default: var(--color-gray-stone-50);
+  --colors-text-tabs-base-hover: var(--brand-color-neutral-0);
+  --colors-text-tabs-base-active: var(--brand-color-neutral-0);
+  --colors-text-tabs-base-selected: var(--brand-color-neutral-0);
+  --colors-text-tabs-icon-default: var(--color-gray-stone-50);
+  --colors-text-tabs-icon-hover: var(--brand-color-neutral-0);
+  --colors-text-tabs-icon-active: var(--brand-color-neutral-0);
+  --colors-text-tabs-icon-selected: var(--brand-color-neutral-0);
+  --colors-text-toast-button-base-default: var(--brand-color-neutral-0);
+  --colors-text-toast-button-base-hover: var(--brand-color-neutral-0);
+  --colors-text-toast-button-base-active: var(--brand-color-neutral-0);
+  --colors-text-toast-button-destructive-default: var(
+    --colors-text-base-tertiary
+  );
+  --colors-text-toast-button-destructive-hover: var(
+    --colors-text-base-tertiary
+  );
+  --colors-text-toast-button-destructive-active: var(
+    --colors-text-base-tertiary
+  );
+  --colors-text-toggle-base-default: var(--brand-color-neutral-0);
+  --colors-text-toggle-base-hover: var(--brand-color-neutral-0);
+  --colors-text-toggle-base-active: var(--brand-color-neutral-0);
+  --colors-text-toggle-base-selected: var(--brand-color-neutral-0);
+  --colors-text-toggle-base-disabled: var(--brand-color-neutral-7);
+  --colors-text-toggle-icon-default: var(--brand-color-neutral-0);
+  --colors-text-toggle-icon-hover: var(--brand-color-neutral-0);
+  --colors-text-toggle-icon-active: var(--brand-color-neutral-0);
+  --colors-text-toggle-icon-selected: var(--brand-color-neutral-0);
+  --colors-text-toggle-icon-disabled: var(--brand-color-neutral-7);
+  --colors-border-base-primary: var(--brand-color-primary-2);
+  --colors-border-base-secondary: var(--brand-color-primary-8);
+  --colors-border-base-tertiary: var(--brand-color-secondary-6);
+  --colors-border-base-_tertiary: var(--brand-color-neutral-7);
+  --colors-border-base-_quaternary: var(--brand-color-neutral-5);
+  --colors-border-base-success: var(--brand-color-semantic-success-5);
+  --colors-border-base-warning: var(--brand-color-semantic-warning-6);
+  --colors-border-base-destructive: var(--brand-color-semantic-destructive-6);
+  --colors-border-base-information: var(--brand-color-semantic-information-4);
+  --colors-border-base-alpha: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-focus-outer: var(--brand-color-primary-3);
+  --colors-border-focus-inner: var(--brand-color-primary-5);
+  --colors-border-alert-default-default: var(--brand-color-primary-8);
+  --colors-border-alert-promotional-default: var(--brand-color-secondary-6);
+  --colors-border-alert-destructive-default: var(
+    --brand-color-neutral-alpha-12-00
+  );
+  --colors-border-badge-primary-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-badge-primary-hover: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-badge-secondary-default: var(--brand-color-neutral-4);
+  --colors-border-badge-secondary-hover: var(--brand-color-neutral-4);
+  --colors-border-badge-live-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-badge-live-hover: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-badge-media-default: var(--brand-color-neutral-4);
+  --colors-border-badge-tertiary-default: var(--brand-color-tertiary-4);
+  --colors-border-badge-tertiary-hover: var(--brand-color-tertiary-6);
+  --colors-border-badge-destructive-default: var(
+    --brand-color-neutral-alpha-12-00
+  );
+  --colors-border-badge-destructive-hover: var(
+    --brand-color-neutral-alpha-12-00
+  );
+  --colors-border-button-primary-regular-default: var(
+    --brand-color-neutral-alpha-12-00
+  );
+  --colors-border-button-primary-regular-hover: var(
+    --brand-color-neutral-alpha-12-00
+  );
+  --colors-border-button-primary-regular-active: var(
+    --brand-color-neutral-alpha-12-00
+  );
+  --colors-border-button-primary-regular-disabled: var(
+    --brand-color-neutral-alpha-12-00
+  );
+  --colors-border-button-primary-promotional-default: var(
+    --brand-color-neutral-alpha-12-00
+  );
+  --colors-border-button-primary-promotional-hover: var(
+    --brand-color-neutral-alpha-12-00
+  );
+  --colors-border-button-primary-promotional-active: var(
+    --brand-color-neutral-alpha-12-00
+  );
+  --colors-border-button-primary-promotional-disabled: var(
+    --brand-color-neutral-alpha-12-00
+  );
+  --colors-border-button-secondary-default: var(
+    --brand-color-primary-alpha-8-80
+  );
+  --colors-border-button-secondary-hover: var(--brand-color-primary-8);
+  --colors-border-button-secondary-active: var(--brand-color-primary-4);
+  --colors-border-button-secondary-disabled: var(--brand-color-primary-10);
+  --colors-border-button-tertiary-default: var(--brand-color-secondary-7);
+  --colors-border-button-tertiary-hover: var(--brand-color-secondary-1);
+  --colors-border-button-tertiary-active: var(--brand-color-secondary-4);
+  --colors-border-button-tertiary-disabled: var(--brand-color-secondary-9);
+  --colors-border-carousel-default: var(--brand-color-neutral-alpha-0-30);
+  --colors-border-carousel-hover: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-carousel-disabled: var(--brand-color-neutral-alpha-0-00);
+  --colors-border-checkbox-default-default: var(--brand-color-neutral-6);
+  --colors-border-checkbox-default-hover: var(--brand-color-primary-1);
+  --colors-border-checkbox-default-disabled: var(--brand-color-neutral-9);
+  --colors-border-checkbox-default-read-only: var(--brand-color-neutral-6);
+  --colors-border-checkbox-checked-selected: var(--brand-color-primary-7);
+  --colors-border-checkbox-checked-hover: var(--brand-color-primary-7);
+  --colors-border-checkbox-checked-disabled: var(--brand-color-neutral-9);
+  --colors-border-checkbox-checked-read-only: var(--brand-color-neutral-6);
+  --colors-border-input-default: var(--brand-color-neutral-6);
+  --colors-border-input-hover: var(--brand-color-primary-1);
+  --colors-border-input-focused: var(--brand-color-primary-1);
+  --colors-border-input-selected: var(--brand-color-neutral-6);
+  --colors-border-input-error: var(--brand-color-semantic-destructive-6);
+  --colors-border-input-success: var(--brand-color-semantic-success-5);
+  --colors-border-input-disabled: var(--brand-color-neutral-6);
+  --colors-border-link-underline-default: var(--brand-color-tertiary-2);
+  --colors-border-link-underline-visited: var(--brand-color-tertiary-3);
+  --colors-border-link-underline-hover: var(--brand-color-tertiary-1);
+  --colors-border-link-underline-active: var(--brand-color-tertiary-4);
+  --colors-border-link-solid-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-link-solid-visited: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-link-solid-hover: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-link-solid-active: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-link-outlined-default: var(--brand-color-tertiary-2);
+  --colors-border-link-outlined-visited: var(--brand-color-tertiary-3);
+  --colors-border-link-outlined-hover: var(--brand-color-tertiary-1);
+  --colors-border-link-outlined-active: var(--brand-color-tertiary-4);
+  --colors-border-menu-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-menu-hover: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-menu-active: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-menu-selected: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-navigation-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-navigation-hover: var(--brand-color-primary-9);
+  --colors-border-navigation-active: var(--brand-color-primary-9);
+  --colors-border-navigation-selected: var(--brand-color-primary-9);
+  --colors-border-navigation-expanded: var(--brand-color-primary-9);
+  --colors-border-pagination-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-pagination-hover: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-pagination-selected: var(--brand-color-tertiary-7);
+  --colors-border-separator-default: var(--brand-color-neutral-alpha-0-15);
+  --colors-border-separator-darker: var(--brand-color-neutral-alpha-0-50);
+  --colors-border-slider-active: var(--brand-color-primary-7);
+  --colors-border-tabs-default: var(--brand-color-neutral-alpha-12-00);
+  --colors-border-tabs-hover: var(--brand-color-tertiary-6);
+  --colors-border-tabs-active: var(--brand-color-tertiary-6);
+  --colors-border-tabs-selected: var(--brand-color-tertiary-6);
+  --colors-border-toast-button-base-default: var(--brand-color-neutral-0);
+  --colors-border-toast-button-base-hover: var(--brand-color-neutral-0);
+  --colors-border-toast-button-base-active: var(--brand-color-neutral-0);
+  --colors-border-toast-button-destructive-default: var(
+    --brand-color-neutral-12
+  );
+  --colors-border-toast-button-destructive-hover: var(
+    --brand-color-semantic-destructive-5
+  );
+  --colors-border-toast-button-destructive-active: var(
+    --brand-color-semantic-destructive-5
+  );
+  --colors-border-toggle-default: var(--brand-color-tertiary-7);
+  --colors-border-toggle-hover: var(--brand-color-tertiary-7);
+  --colors-border-toggle-active: var(--brand-color-tertiary-7);
+  --colors-border-toggle-selected: var(--brand-color-tertiary-7);
+  --colors-border-toggle-disabled: var(--brand-color-tertiary-10);
+  --gradient-overlay-primary-stop-1: var(--brand-color-neutral-alpha-12-00);
+  --gradient-overlay-primary-stop-2: var(--brand-color-neutral-alpha-12-60);
+  --gradient-bg-archive_primary-stop-1: var(--brand-color-tertiary-2);
+  --gradient-bg-archive_primary-stop-2: var(--brand-color-tertiary-6);
+  --gradient-bg-archive_primary-stop-3: var(--brand-color-tertiary-10);
+  --box-shadow-sm: var(--brand-color-neutral-alpha-0-05);
+  --box-shadow-base: var(--brand-color-neutral-alpha-0-05);
+  --box-shadow-md: var(--brand-color-neutral-alpha-0-10);
+  --box-shadow-lg: var(--brand-color-neutral-alpha-0-10);
+  --box-shadow-xl: var(--brand-color-neutral-alpha-0-10);
+  --box-shadow-2xl: var(--brand-color-neutral-alpha-0-15);
+  --font-family-display: var(--typography-font-family-primary);
+  --font-family-heading: var(--typography-font-family-primary);
+  --font-family-body: var(--typography-font-family-secondary);
+  --font-family-label: var(--typography-font-family-tertiary);
+  --font-family-label-italic: var(--typography-font-family-secondary);
+  --font-family-eyebrow: var(--typography-font-family-secondary);
+  --font-family-quote: var(--typography-font-family-primary);
+  --font-size-display-2xl: var(--typography-font-size-10xl);
+  --font-size-display-xl: var(--typography-font-size-9xl);
+  --font-size-display-lg: var(--typography-font-size-8xl);
+  --font-size-display-md: var(--typography-font-size-7xl);
+  --font-size-display-sm: var(--typography-font-size-6xl);
+  --font-size-heading-2xl: var(--typography-font-size-5xl);
+  --font-size-heading-xl: var(--typography-font-size-4xl);
+  --font-size-heading-lg: var(--typography-font-size-3xl);
+  --font-size-heading-md: var(--typography-font-size-2xl);
+  --font-size-heading-sm: var(--typography-font-size-xl);
+  --font-size-heading-xs: var(--typography-font-size-lg);
+  --font-size-heading-2xs: var(--typography-font-size-base);
+  --font-size-body-lg: var(--typography-font-size-lg);
+  --font-size-body-md: var(--typography-font-size-base);
+  --font-size-body-sm: var(--typography-font-size-sm);
+  --font-size-body-xs: var(--typography-font-size-xs);
+  --font-size-label-lg: var(--typography-font-size-base);
+  --font-size-label-md: var(--typography-font-size-sm);
+  --font-size-label-sm: var(--typography-font-size-xs);
+  --font-size-eyebrow-md: var(--typography-font-size-sm);
+  --font-size-eyebrow-sm: var(--typography-font-size-xs);
+  --font-size-quote-lg: var(--typography-font-size-4xl);
+  --font-size-quote-md: var(--typography-font-size-2xl);
+  --font-size-quote-sm: var(--typography-font-size-xl);
+  --font-weight-display-regular: var(--typography-font-weight-primary-400);
+  --font-weight-heading-regular: var(--typography-font-weight-primary-400);
+  --font-weight-heading-medium: var(--typography-font-weight-primary-500);
+  --font-weight-body-regular: var(--typography-font-weight-secondary-400);
+  --font-weight-body-regular-italic: var(
+    --typography-font-weight-secondary-400-italic
+  );
+  --font-weight-body-medium: var(--typography-font-weight-secondary-500);
+  --font-weight-body-medium-italic: var(
+    --typography-font-weight-secondary-500-italic
+  );
+  --font-weight-body-bold: var(--typography-font-weight-secondary-700);
+  --font-weight-body-bold-italic: var(
+    --typography-font-weight-secondary-700-italic
+  );
+  --font-weight-label-regular: var(--typography-font-weight-tertiary-400);
+  --font-weight-label-regular-italic: var(
+    --typography-font-weight-secondary-400-italic
+  );
+  --font-weight-label-medium: var(--typography-font-weight-tertiary-500);
+  --font-weight-eyebrow-regular: var(--typography-font-weight-secondary-400);
+  --font-weight-eyebrow-medium: var(--typography-font-weight-secondary-500);
+  --font-weight-quote-regular: var(--typography-font-weight-primary-400);
+  --letter-spacing-display-2xl: var(--typography-letter-spacing-tight);
+  --letter-spacing-display-xl: var(--typography-letter-spacing-tight);
+  --letter-spacing-display-lg: var(--typography-letter-spacing-tight);
+  --letter-spacing-display-md: var(--typography-letter-spacing-tight);
+  --letter-spacing-display-sm: var(--typography-letter-spacing-tight);
+  --letter-spacing-heading-2xl: var(--typography-letter-spacing-normal);
+  --letter-spacing-heading-xl: var(--typography-letter-spacing-normal);
+  --letter-spacing-heading-lg: var(--typography-letter-spacing-normal);
+  --letter-spacing-heading-md: var(--typography-letter-spacing-normal);
+  --letter-spacing-heading-sm: var(--typography-letter-spacing-normal);
+  --letter-spacing-heading-xs: var(--typography-letter-spacing-normal);
+  --letter-spacing-heading-2xs: var(--typography-letter-spacing-normal);
+  --letter-spacing-body-lg: var(--typography-letter-spacing-normal);
+  --letter-spacing-body-md: var(--typography-letter-spacing-normal);
+  --letter-spacing-body-sm: var(--typography-letter-spacing-normal);
+  --letter-spacing-body-xs: var(--typography-letter-spacing-normal);
+  --letter-spacing-label-lg: var(--typography-letter-spacing-normal);
+  --letter-spacing-label-lg-all-caps: var(--typography-letter-spacing-widest);
+  --letter-spacing-label-md: var(--typography-letter-spacing-normal);
+  --letter-spacing-label-md-all-caps: var(--typography-letter-spacing-widest);
+  --letter-spacing-label-sm: var(--typography-letter-spacing-normal);
+  --letter-spacing-label-sm-all-caps: var(--typography-letter-spacing-widest);
+  --letter-spacing-eyebrow-md: var(--typography-letter-spacing-normal);
+  --letter-spacing-eyebrow-sm: var(--typography-letter-spacing-normal);
+  --letter-spacing-quote-lg: var(--typography-letter-spacing-normal);
+  --letter-spacing-quote-md: var(--typography-letter-spacing-normal);
+  --letter-spacing-quote-sm: var(--typography-letter-spacing-normal);
+  --line-height-display-2xl: var(--typography-line-height-9xl);
+  --line-height-display-xl: var(--typography-line-height-8xl);
+  --line-height-display-lg: var(--typography-line-height-7xl);
+  --line-height-display-md: var(--typography-line-height-6xl);
+  --line-height-display-sm: var(--typography-line-height-5xl);
+  --line-height-heading-2xl: var(--typography-line-height-5xl);
+  --line-height-heading-xl: var(--typography-line-height-4xl);
+  --line-height-heading-lg: var(--typography-line-height-3xl);
+  --line-height-heading-md: var(--typography-line-height-2xl);
+  --line-height-heading-sm: var(--typography-line-height-lg);
+  --line-height-heading-xs: var(--typography-line-height-base);
+  --line-height-heading-2xs: var(--typography-line-height-sm);
+  --line-height-body-lg: var(--typography-line-height-lg);
+  --line-height-body-md: var(--typography-line-height-base);
+  --line-height-body-sm: var(--typography-line-height-sm);
+  --line-height-body-xs: var(--typography-line-height-xs);
+  --line-height-label-lg: var(--typography-line-height-base);
+  --line-height-label-md: var(--typography-line-height-sm);
+  --line-height-label-sm: var(--typography-line-height-xs);
+  --line-height-eyebrow-md: var(--typography-line-height-sm);
+  --line-height-eyebrow-sm: var(--typography-line-height-xs);
+  --line-height-quote-lg: var(--typography-line-height-4xl);
+  --line-height-quote-md: var(--typography-line-height-2xl);
+  --line-height-quote-sm: var(--typography-line-height-base);
+  --spacing-0: 0rem;
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-7: 1.75rem;
+  --spacing-8: 2rem;
+  --spacing-9: 2.25rem;
+  --spacing-10: 2.5rem;
+  --spacing-11: 2.75rem;
+  --spacing-12: 3rem;
+  --spacing-14: 3.5rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+  --spacing-24: 6rem;
+  --spacing-28: 7rem;
+  --spacing-32: 8rem;
+  --spacing-36: 9rem;
+  --spacing-40: 10rem;
+  --spacing-44: 11rem;
+  --spacing-48: 12rem;
+  --spacing-52: 13rem;
+  --spacing-56: 14rem;
+  --spacing-60: 15rem;
+  --spacing-64: 16rem;
+  --spacing-72: 18rem;
+  --spacing-80: 20rem;
+  --spacing-96: 24rem;
+  --spacing-px: 0.0625rem;
+  --spacing-0-5: 0.125rem;
+  --spacing-1-5: 0.375rem;
+  --spacing-2-5: 0.625rem;
+  --spacing-3-5: 0.875rem;
+  --size-icon-xs: var(--spacing-2);
+  --size-icon-sm: var(--spacing-3);
+  --size-icon-md: var(--spacing-4);
+  --size-icon-lg: var(--spacing-6);
+  --size-button-height-2xs: var(--spacing-4);
+  --size-button-height-xs: var(--spacing-5);
+  --size-button-height-sm: var(--spacing-6);
+  --size-button-height-md: var(--spacing-7);
+  --size-button-height-lg: var(--spacing-9);
+  --border-radius-none: var(--spacing-0);
+  --border-radius-sm: var(--spacing-0-5);
+  --border-radius-base: var(--spacing-1);
+  --border-radius-md: var(--spacing-1-5);
+  --border-radius-lg: var(--spacing-2);
+  --border-radius-xl: var(--spacing-3);
+  --border-radius-2xl: var(--spacing-4);
+  --border-radius-3xl: var(--spacing-6);
+  --border-radius-full: var(--spacing-96);
+  --border-width-none: var(--spacing-0);
+  --border-width-thin: var(--spacing-px);
+  --border-width-thick: var(--spacing-0-5);
+  --border-width-thickest: var(--spacing-1);
+  --blur-sm: 8;
+  --blur-base: 20;
+}

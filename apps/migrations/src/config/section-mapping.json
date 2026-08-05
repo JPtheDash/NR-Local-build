@@ -1,0 +1,583 @@
+[
+  {
+    "oldName": "Cartoons",
+    "oldSource": "Category",
+    "newTitle": "Cartoons",
+    "deprecated": false,
+    "fallbackTopicTitle": "Politics & Government"
+  },
+  {
+    "oldName": "Magazine",
+    "oldSource": "Category",
+    "newTitle": "Magazine",
+    "deprecated": false,
+    "fallbackTopicTitle": "Articles"
+  },
+  {
+    "oldName": "Forgotten Fact Checks",
+    "oldSource": "Category",
+    "newTitle": "Forgotten Fact Checks",
+    "deprecated": false,
+    "fallbackTopicTitle": "Legacy Media"
+  },
+  {
+    "oldName": "Impromptus",
+    "oldSource": "Category",
+    "newTitle": "Impromptus",
+    "deprecated": false,
+    "fallbackTopicTitle": "Articles"
+  },
+  {
+    "oldName": "News",
+    "oldSource": "Section",
+    "newTitle": "News",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "News & Events",
+    "oldSource": "Category",
+    "newTitle": "News",
+    "deprecated": false,
+    "fallbackTopicTitle": "Articles"
+  },
+  {
+    "oldName": "Events",
+    "oldSource": "Section",
+    "newTitle": "Events",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The Forgotten Book",
+    "oldSource": "Category",
+    "newTitle": "The Forgotten Book",
+    "deprecated": false,
+    "fallbackTopicTitle": "Books & Literature"
+  },
+  {
+    "oldName": "Reading Right",
+    "oldSource": "Category",
+    "newTitle": "Reading Right",
+    "deprecated": false,
+    "fallbackTopicTitle": "TV & Film"
+  },
+  {
+    "oldName": "The Vitruvian Life",
+    "oldSource": "Category",
+    "newTitle": "The Vitruvian Life",
+    "deprecated": false,
+    "fallbackTopicTitle": "Articles"
+  },
+  {
+    "oldName": "Weekend Short",
+    "oldSource": "Category",
+    "newTitle": "Weekend Short",
+    "deprecated": false,
+    "fallbackTopicTitle": "Books & Literature"
+  },
+  {
+    "oldName": "Words Edgewise",
+    "oldSource": "Category",
+    "newTitle": "Words Edgewise",
+    "deprecated": false,
+    "fallbackTopicTitle": "History & Ideas"
+  },
+  {
+    "oldName": "The Corner",
+    "oldSource": "Section",
+    "newTitle": "The Corner",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Bench Memos",
+    "oldSource": "Section",
+    "newTitle": "Bench Memos",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The Bent Pin",
+    "oldSource": "Category",
+    "newTitle": "The Bent Pin",
+    "deprecated": false,
+    "fallbackTopicTitle": "Humor"
+  },
+  {
+    "oldName": "The Misanthrope’s Corner",
+    "oldSource": "Category",
+    "newTitle": "The Misanthrope's Corner",
+    "deprecated": false,
+    "fallbackTopicTitle": "Humor"
+  },
+  {
+    "oldName": "The Straggler",
+    "oldSource": "Category",
+    "newTitle": "The Straggler",
+    "deprecated": false,
+    "fallbackTopicTitle": "Articles"
+  },
+  {
+    "oldName": "Carnival of Fools",
+    "oldSource": "Section",
+    "newTitle": "Carnival of Fools",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Critical Condition",
+    "oldSource": "Section",
+    "newTitle": "Critical Condition",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Kudlow’s Money Politics",
+    "oldSource": "Section",
+    "newTitle": "Kudlow’s Money Politics",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Liberal Fascism",
+    "oldSource": "Section",
+    "newTitle": "Liberal Fascism",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Media Blog",
+    "oldSource": "Section",
+    "newTitle": "Media Blog",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "NRO Energy",
+    "oldSource": "Section",
+    "newTitle": "NRO Energy",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Phi Beta Cons",
+    "oldSource": "Section",
+    "newTitle": "Phi Beta Cons",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Planet Gore",
+    "oldSource": "Section",
+    "newTitle": "Planet Gore",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Postmodern Conservative",
+    "oldSource": "Section",
+    "newTitle": "Postmodern Conservative",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Right Field",
+    "oldSource": "Section",
+    "newTitle": "Right Field",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The Agenda",
+    "oldSource": "Section",
+    "newTitle": "The Agenda",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The Campaign Spot",
+    "oldSource": "Section",
+    "newTitle": "The Campaign Spot",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The Feed",
+    "oldSource": "Section",
+    "newTitle": "The Feed",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The G-File",
+    "oldSource": "Section",
+    "newTitle": "The G-File",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The Home Front",
+    "oldSource": "Section",
+    "newTitle": "The Home Front",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The Tuesday",
+    "oldSource": "Section",
+    "newTitle": "The Tuesday",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Unnaturally Political",
+    "oldSource": "Section",
+    "newTitle": "Unnaturally Political",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Sponsored Content",
+    "oldSource": "Category",
+    "newTitle": "Sponsored Content",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "NR Insider",
+    "oldSource": "Category",
+    "newTitle": "NR Insider",
+    "deprecated": false,
+    "fallbackTopicTitle": "National Review"
+  },
+  {
+    "oldName": "Adam Smith 300",
+    "oldSource": "Category",
+    "newTitle": "Adam Smith 300",
+    "deprecated": false,
+    "fallbackTopicTitle": "Capital Matters"
+  },
+  {
+    "oldName": "Against Socialism",
+    "oldSource": "Category",
+    "newTitle": "Against Socialism",
+    "deprecated": false,
+    "fallbackTopicTitle": "Political Parties & Ideology"
+  },
+  {
+    "oldName": "America at 250",
+    "oldSource": "Category",
+    "newTitle": "America at 250",
+    "deprecated": false,
+    "fallbackTopicTitle": "History"
+  },
+  {
+    "oldName": "Capital Writing",
+    "oldSource": "Category",
+    "newTitle": "Capital Writing",
+    "deprecated": false,
+    "fallbackTopicTitle": "Capital Matters"
+  },
+  {
+    "oldName": "Defense of Markets",
+    "oldSource": "Category",
+    "newTitle": "Defense of Markets",
+    "deprecated": false,
+    "fallbackTopicTitle": "Capital Matters"
+  },
+  {
+    "oldName": "Israel at War",
+    "oldSource": "Category",
+    "newTitle": "Israel at War",
+    "deprecated": false,
+    "fallbackTopicTitle": "Middle East"
+  },
+  {
+    "oldName": "Russia-Ukraine Conflict",
+    "oldSource": "Category",
+    "newTitle": "Russia-Ukraine Conflict",
+    "deprecated": false,
+    "fallbackTopicTitle": "Russia"
+  },
+  {
+    "oldName": "The Detransitioners",
+    "oldSource": "Category",
+    "newTitle": "The Detransitioners",
+    "deprecated": false,
+    "fallbackTopicTitle": "Gender & Sexuality"
+  },
+  {
+    "oldName": "WFB 100",
+    "oldSource": "Category",
+    "newTitle": "WFB 100",
+    "deprecated": false,
+    "fallbackTopicTitle": "Conservatism"
+  },
+  {
+    "oldName": "WFB Essay Contest Winner",
+    "oldSource": "Category",
+    "newTitle": "WFB Essay Contest Winner",
+    "deprecated": false,
+    "fallbackTopicTitle": "Articles"
+  },
+  {
+    "oldName": "2016: The GOP’s Four Faces",
+    "oldSource": "Section",
+    "newTitle": "2016: The GOP’s Four Faces",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Battle '10",
+    "oldSource": "Section",
+    "newTitle": "Battle '10",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Education Week",
+    "oldSource": "Section",
+    "newTitle": "Education Week",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Egypt Watch",
+    "oldSource": "Section",
+    "newTitle": "Egypt Watch",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Election Night",
+    "oldSource": "Section",
+    "newTitle": "Election Night",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Energy Week",
+    "oldSource": "Section",
+    "newTitle": "Energy Week",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The Tyranny Blog",
+    "oldSource": "Section",
+    "newTitle": "The Tyranny Blog",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Today in History",
+    "oldSource": "Category",
+    "newTitle": "Today in History",
+    "deprecated": false,
+    "fallbackTopicTitle": "History"
+  },
+  {
+    "oldName": "The Capital Letter",
+    "oldSource": "Category",
+    "newTitle": "The Capital Letter",
+    "deprecated": false,
+    "fallbackTopicTitle": "Capital Matters"
+  },
+  {
+    "oldName": "The Capital Note",
+    "oldSource": "Category",
+    "newTitle": "The Capital Note",
+    "deprecated": false,
+    "fallbackTopicTitle": "Capital Matters"
+  },
+  {
+    "oldName": "The Horse Race",
+    "oldSource": "Category",
+    "newTitle": "The Horse Race",
+    "deprecated": false,
+    "fallbackTopicTitle": "Elections"
+  },
+  {
+    "oldName": "The Morning Jolt",
+    "oldSource": "Section",
+    "newTitle": "The Morning Jolt",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The Weekend Jolt",
+    "oldSource": "Section",
+    "newTitle": "The Weekend Jolt",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The Lifeline",
+    "oldSource": "Section",
+    "newTitle": "The Lifeline",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Exchequer",
+    "oldSource": "Section",
+    "newTitle": "Exchequer",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Article",
+    "oldSource": "Section",
+    "newTitle": "Articles",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Articles",
+    "oldSource": "Section",
+    "newTitle": "Articles",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Blogs",
+    "oldSource": "Section",
+    "newTitle": "Blogs",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": null,
+    "oldSource": null,
+    "newTitle": "Podcasts",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Video",
+    "oldSource": "Section",
+    "newTitle": "Videos",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": null,
+    "oldSource": null,
+    "newTitle": "Slideshows",
+    "deprecated": false,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "International",
+    "oldSource": "Category",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "To The Contrary",
+    "oldSource": "Category",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "David Calling",
+    "oldSource": "Section",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "CIA",
+    "oldSource": "Section",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Developing",
+    "oldSource": "Section",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Happening",
+    "oldSource": "Section",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Human Exceptionalism",
+    "oldSource": "Section",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Mideast Watch",
+    "oldSource": "Section",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "On The News Updates",
+    "oldSource": "Section",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Petition",
+    "oldSource": "Section",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "RNC Watch",
+    "oldSource": "Section",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "The Primary Event",
+    "oldSource": "Section",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Web Briefing",
+    "oldSource": "Section",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "Natural Law",
+    "oldSource": "Category",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": null
+  },
+  {
+    "oldName": "U.S.",
+    "oldSource": "Category",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": "Politics & Government"
+  },
+  {
+    "oldName": "World",
+    "oldSource": "Category",
+    "newTitle": null,
+    "deprecated": true,
+    "fallbackTopicTitle": "Foreign Affairs & National Security"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "title": "Comments",
+  "commentCountAria": "Number of comments",
+  "loginRequired": "Log in required to view comments.",
+  "localDevUnavailable": "Commenting is unavailable in local development. Viafoura only serves registered domains.",
+  "signUp": "Sign up",
+  "logIn": "Log in"
+}

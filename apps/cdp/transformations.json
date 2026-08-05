@@ -1,0 +1,76 @@
+{
+  "transformations": [
+    {
+      "name": "Event Changed to Sanity",
+      "description": "Maps NRI Event Changed events to the Sanity mutate API body and drops other events",
+      "language": "javascript",
+      "file": "dist/event-changed-to-sanity.js",
+      "attachedDestinationNames": ["Sanity"],
+      "_note": "Authored in src/event-changed-to-sanity.ts; `pnpm build` bundles it to dist/ before scripts/sync-transformations.sh publishes it. The sync resolves the transformation BY NAME per workspace and creates it if absent, so one manifest works for both dev and prod."
+    },
+    {
+      "name": "Event Registration to Virtuous Contact",
+      "description": "Maps every approved NRI Event Registration to a Virtuous Contact batch-import body with event association and drops non-importable events",
+      "language": "javascript",
+      "file": "dist/event-registration-to-virtuous-contact.js",
+      "attachedDestinationNames": ["Virtuous Contact Import"],
+      "_note": "Authored in src/event-registration-to-virtuous-contact.ts. Keeps every enabled registration (paid and free) and POSTs them to /api/Contact/Batch with eventId/eventName/attended event association. Gifts/pledges are no longer routed here \u2014 nri-events adds them directly from the Virtuous contact webhook once the contact exists."
+    },
+    {
+      "name": "Event Mirror Filter",
+      "description": "Keeps only track events for the NRI Events Mirror and drops identify and other event types",
+      "language": "javascript",
+      "file": "dist/event-mirror-filter.js",
+      "attachedDestinationNames": ["NRI Events Mirror"],
+      "_note": "Authored in src/event-mirror-filter.ts. Passes track events through unchanged and drops identify/page/etc so they do not reach the mirror endpoint (which 400s on non-track events)."
+    },
+    {
+      "name": "Web Events Filter",
+      "description": "Keeps only well-formed alias and Article Viewed track events for the Recombee User Events Relay and drops everything else",
+      "language": "javascript",
+      "file": "dist/web-events-to-recombee.js",
+      "attachedDestinationNames": ["Recombee User Events Relay"],
+      "_note": "Authored in src/web-events-to-recombee.ts. Passes events through unchanged \u2014 the relay endpoint in apps/web signs Recombee requests at delivery time (signatures expire after ~30s) and maps alias to MergeUsers (missing source user = already-converged retry) and Article Viewed to AddDetailView."
+    },
+    {
+      "name": "Article Changed Filter",
+      "description": "Keeps only well-formed Content Changed (any synced type) and legacy Article Changed track events for the Recombee Relay and Algolia Relay and drops everything else",
+      "language": "javascript",
+      "file": "dist/content-changed-to-recombee.js",
+      "attachedDestinationNames": ["Recombee Relay", "Algolia Relay"],
+      "_note": "Authored in src/content-changed-to-recombee.ts. Passes events through unchanged \u2014 the relay endpoint in apps/web re-fetches the document from Sanity and does all Recombee mapping (thin event, fetch-on-delivery). Now also passes the unified 'Content Changed' event for the non-article types. The transformation name is kept as 'Article Changed Filter' so the sync updates it in place \u2014 RudderStack transformation/destination names cannot be changed."
+    },
+    {
+      "name": "Clerk to Warehouse",
+      "description": "Maps Clerk user created and updated webhook events to identify calls and all other Clerk events to track calls for the Clerk Snowflake destination",
+      "language": "javascript",
+      "file": "dist/clerk-to-warehouse.js",
+      "attachedDestinationNames": ["Clerk Snowflake"],
+      "_note": "Authored in src/clerk-to-warehouse.ts. user.created/user.updated -> identify (current-state users table keyed by Clerk user id); everything else -> track named after the Clerk event type. Attached only to Clerk Snowflake so the NRI pipeline is untouched."
+    },
+    {
+      "name": "Clerk to Recombee",
+      "description": "Reshapes Clerk user created/updated/deleted webhook events into the thin Recombee relay contract and drops every other Clerk event",
+      "language": "javascript",
+      "file": "dist/clerk-to-recombee.js",
+      "attachedDestinationNames": ["Recombee Clerk User Relay"],
+      "_note": "Authored in src/clerk-to-recombee.ts. user.created/user.updated -> track 'User Created'/'User Updated' carrying properties.email (relay calls Set User Values with cascadeCreate); user.deleted -> track 'User Deleted' (relay calls Delete User). A separate destination from the web-events relay because a destination runs exactly one transformation, even though both POST the same /api/cdp/recombee/events endpoint."
+    },
+    {
+      "name": "Follow Events to Customer.io",
+      "description": "Keeps only Follow Changed and Newsletter Subscription Changed track events for Customer.io activity history, re-addressing email-carrying events to the email-keyed person, and drops everything else",
+      "language": "javascript",
+      "file": "dist/follow-events-to-customerio.js",
+      "attachedDestinationNames": ["Customer.io Events"],
+      "_note": "Authored in src/follow-events-to-customerio.ts. Events land in the person's activity history and can trigger campaigns \u2014 the sync-outbox drain's event watermark guarantees once-only emission, and this filter guarantees nothing else riding the JS source reaches Customer.io. Newsletter events are re-keyed to properties.email (persons are email-keyed); follow events keep the Clerk id pending the workspace identifier decision."
+    },
+    {
+      "name": "Follow Events to Algolia Insights",
+      "description": "Maps Follow Changed (active- true) track events to Algolia Insights conversion events and drops everything else",
+      "language": "javascript",
+      "file": "dist/follow-events-to-algolia-insights.js",
+      "attachedDestinationNames": ["Algolia Insights"],
+      "_note": "Authored in src/follow-events-to-algolia-insights.ts. userToken = anon cookie id (Personalization keys on userToken only) with authenticatedUserToken = Clerk id sent alongside for session stitching; article follows convert on objectIDs, author/topic/section follows on facet filters (the index has no tag facet yet). The returned body is POSTed as-is to https://insights.algolia.io/1/events."
+    }
+  ]
+}

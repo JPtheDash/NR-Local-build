@@ -1,0 +1,179 @@
+# Property definitions for the NRI Events data catalog.
+#
+# Source of truth for the SHAPES: nri-events lib/cdp/events.ts (the builders).
+# Scoping rule (see catalog/README.md): we define the envelope and the fields the
+# RudderStack transformations depend on — NOT every column the builders happen to
+# send. The deep row objects (event, registration) stay open on purpose so a DB
+# migration in nri-events does not require a tracking-plan change here.
+#
+# Property `name` is the literal payload key the data plane matches on; `id` is
+# the catalog-local handle referenced from tracking-plans/nri-events.yaml as
+# "#property:<id>".
+version: rudder/v1
+kind: properties
+metadata:
+  name: nri-events-properties
+spec:
+  properties:
+    # ---- shared envelope ----
+    - id: event_id
+      name: eventId
+      type: string
+      description: The nri-events event UUID (stringified on 'Event Changed'; absent on a registration delete).
+    - id: operation
+      name: operation
+      type: string
+      description: Whether this message upserts or deletes the entity it carries.
+      config:
+        enum: [upsert, delete]
+
+    # ---- 'Event Changed' aggregate ----
+    # Also reused (as a plain object) for the virtuous.event association block on
+    # 'Event Registration' — the data plane matches properties by name + type.
+    - id: event_object
+      name: event
+      type: object
+      description: The raw event row ('Event Changed' upsert) or the Virtuous event association (virtuous block).
+    - id: options
+      name: options
+      type: array
+      item_type: object
+      description: event_registration_option rows for the event (raw, destination transforms reshape them).
+    - id: fields
+      name: fields
+      type: array
+      item_type: object
+      description: event_registration_field rows for the event.
+    - id: landing
+      name: landing
+      type: array
+      item_type: object
+      description: event_landing_page_content rows for the event.
+    - id: attachments
+      name: attachments
+      type: array
+      item_type: object
+      description: event_confirmation_email_attachment rows for the event.
+
+    # ---- 'Event Registration' ----
+    - id: registration_id
+      name: registrationId
+      type: string
+      description: The nri-events registration UUID (also the Virtuous transactionId).
+    - id: registration
+      name: registration
+      type: object
+      description: The raw denormalized registration row; the Postgres mirror upserts it directly.
+
+    # ---- row fields consumers depend on (nested under event / registration) ----
+    - id: row_id
+      name: id
+      type: string
+      description: Primary-key UUID of the row carried on the message.
+    - id: name_field
+      name: name
+      type: string
+      description: Display name of the event (Sanity requires it on upsert).
+    - id: email
+      name: email
+      type: string
+      description: Normalized (trimmed, lowercased) email — the cross-source identity join key.
+      config:
+        format: email
+
+    # ---- identify traits (buildRegistrationIdentify) ----
+    - id: first_name
+      name: firstName
+      type: string
+      description: Registrant first name.
+    - id: last_name
+      name: lastName
+      type: string
+      description: Registrant last name.
+    - id: phone
+      name: phone
+      type: string
+      description: Registrant phone (omitted when not provided).
+    - id: organization
+      name: organization
+      type: string
+      description: Registrant organization (omitted when not provided).
+    - id: title
+      name: title
+      type: string
+      description: Registrant title (omitted when not provided).
+    - id: address
+      name: address
+      type: object
+      description: Registrant address (line1/line2/city/state/postalCode/country, each omitted when not provided).
+
+    # ---- the virtuous enrichment block (buildRegistrationVirtuous) ----
+    # This is the hand-designed contract with the two Virtuous transformations, so
+    # unlike the row objects above it is declared field-by-field and kept CLOSED
+    # (additional_properties: false in the plan): adding a field upstream is a
+    # deliberate contract change that must land here first.
+    - id: virtuous
+      name: virtuous
+      type: object
+      description: Self-contained Virtuous import block; the Virtuous transforms reshape it without lookups.
+    - id: enabled
+      name: enabled
+      type: boolean
+      description: False tells the Virtuous transforms to drop the message (event not synced or registration not approved).
+    - id: transaction_id
+      name: transactionId
+      type: string
+      description: Registration id, reused as the Virtuous idempotency key for redelivery.
+    - id: transaction_source
+      name: transactionSource
+      type: string
+      description: Stable source label; Virtuous bundles imports by it.
+    - id: is_paid
+      name: isPaid
+      type: boolean
+      description: True for a monetary registration (gift or pledge); false routes to the contact import.
+    - id: is_pledge
+      name: isPledge
+      type: boolean
+      description: True for a monetary registration not captured via Stripe — imported as a pledge.
+    - id: gift_type
+      name: giftType
+      types: [string, "null"]
+      description: Virtuous giftType (Credit/Check/EFT/Stock); null for $0 contact imports.
+    - id: amount
+      name: amount
+      types: [string, "null"]
+      description: Dollar amount as a decimal string (also the committed amount for a pledge); null for $0.
+    - id: pledge_frequency
+      name: pledgeFrequency
+      types: [string, "null"]
+      description: Pledge cadence ("Once" for event pledges); null when not a pledge.
+    - id: pledge_expected_fulfillment_date
+      name: pledgeExpectedFulfillmentDate
+      types: [string, "null"]
+      description: ISO date the pledge is expected fulfilled (the event start); null when not a pledge.
+    - id: currency_code
+      name: currencyCode
+      type: string
+      description: Uppercase ISO currency code (USD default).
+    - id: gift_date
+      name: giftDate
+      types: [string, "null"]
+      description: ISO gift/pledge date; null for $0 contact imports.
+    - id: project_code
+      name: projectCode
+      types: [string, "null"]
+      description: The event's Virtuous Project code (gift/pledge designation); null for $0 contact imports or when unset.
+    - id: segment_code
+      name: segmentCode
+      types: [string, "null"]
+      description: The event's Virtuous Segment code (market segment); null for $0 contact imports or when unset.
+    - id: contact
+      name: contact
+      type: object
+      description: Virtuous contact payload (referenceId/name/email/phone/address) — matched or created by Virtuous.
+    - id: premiums
+      name: premiums
+      type: array
+      item_type: object
+      description: Premium FMV deductions ({code, quantity}) — only on an actual received gift, empty otherwise.

@@ -1,0 +1,37 @@
+# Property definitions for the Sanity Content data catalog.
+#
+# Source of truth for the SHAPE: the GROQ projection on the Sanity webhook (see
+# unmanaged.tf). The envelope is intentionally minimal — relays fetch the full
+# document from Sanity, so nothing beyond identity + operation belongs here.
+#
+# Property `name` is the literal payload key the data plane matches on; `id` is
+# the catalog-local handle referenced from tracking-plans/sanity-content.yaml
+# as "#property:<id>". Ids are prefixed article_/content_ to stay distinct from
+# the nri-events catalog entries in this folder. The `operation` field is NOT
+# defined here: rudder-cli identifies properties by name + type project-wide,
+# so the tracking plan reuses "#property:operation" from properties.yaml.
+version: rudder/v1
+kind: properties
+metadata:
+  name: sanity-content-properties
+spec:
+  properties:
+    - id: article_id
+      name: articleId
+      type: string
+      description: The Sanity document _id of the changed article.
+    - id: content_document_type
+      name: documentType
+      type: string
+      description: The Sanity _type of the changed document (currently always "article").
+    - id: article_slug
+      name: slug
+      type: string
+      description: The article's slug at the time of the change (informational; relays re-fetch).
+    - id: article_updated_at
+      name: updatedAt
+      type: string
+      description: >-
+        The document's _updatedAt (ISO 8601 UTC; on delete, the last published
+        revision's). Relays compare it against their cached copy to skip
+        re-fetching when the event is a duplicate or out-of-order delivery.

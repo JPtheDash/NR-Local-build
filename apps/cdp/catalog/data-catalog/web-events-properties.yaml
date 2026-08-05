@@ -1,0 +1,20 @@
+# Property definitions for the NR Web App data catalog.
+#
+# Source of truth for the SHAPES: the relay schema in nr-clone apps/web
+# (src/app/api/cdp/recombee/events/route.ts). Ids are prefixed web_ to stay
+# distinct from the other catalogs in this folder; articleId is NOT defined
+# here — rudder-cli identifies properties by name + type project-wide, so the
+# tracking plan reuses "#property:article_id" from
+# sanity-content-properties.yaml (same payload key, same document _id).
+version: rudder/v1
+kind: properties
+metadata:
+  name: web-events-properties
+spec:
+  properties:
+    - id: web_recomm_id
+      name: recommId
+      type: string
+      description: >-
+        The Recombee recommendation id echoed from a recommendation response,
+        so the resulting view is attributed to that recommendation.

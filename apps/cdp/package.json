@@ -1,0 +1,22 @@
+{
+  "name": "cdp",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/*.ts --bundle --format=esm --platform=neutral --target=es2020 --outdir=dist",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "typecheck": "tsc --noEmit",
+    "provision": "./scripts/provision.sh",
+    "sync:transformations": "./scripts/sync-transformations.sh",
+    "sync:catalog": "./catalog/sync.sh"
+  },
+  "devDependencies": {
+    "@nr/eslint-config": "workspace:*",
+    "@types/node": "catalog:",
+    "esbuild": "^0.28.1",
+    "eslint": "catalog:",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,6 @@
+
+# clerk configuration (can include secrets)
+/.clerk/
+
+# public AWS RDS CA bundle — not a secret; overrides the root *.pem ignore
+!/certs/rds-global-bundle.pem

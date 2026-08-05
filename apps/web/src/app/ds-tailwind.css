@@ -1,0 +1,932 @@
+/* WARNING: THIS FILE IS AUTO-GENERATED. DO NOT EDIT IT DIRECTLY.
+ * ANY CHANGES MADE TO THIS FILE WILL BE OVERWRITTEN!
+ */
+
+@import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+@plugin "@tailwindcss/typography";
+
+@theme inline {
+  /* Colors */
+  --color-bg-base-primary: var(--colors-bg-base-primary);
+  --color-bg-base-secondary: var(--colors-bg-base-secondary);
+  --color-bg-base-_tertiary: var(--colors-bg-base-_tertiary);
+  --color-bg-base-_quaternary: var(--colors-bg-base-_quaternary);
+  --color-bg-base-_quinary: var(--colors-bg-base-_quinary);
+  --color-bg-base-tertiary: var(--colors-bg-base-tertiary);
+  --color-bg-base-_senary: var(--colors-bg-base-_senary);
+  --color-bg-base-quaternary: var(--colors-bg-base-quaternary);
+  --color-bg-base-success: var(--colors-bg-base-success);
+  --color-bg-base-warning: var(--colors-bg-base-warning);
+  --color-bg-base-destructive: var(--colors-bg-base-destructive);
+  --color-bg-base-information: var(--colors-bg-base-information);
+  --color-bg-base-alpha-40: var(--colors-bg-base-alpha-40);
+  --color-bg-base-alpha-10: var(--colors-bg-base-alpha-10);
+  --color-bg-logo-default: var(--colors-bg-logo-default);
+  --color-bg-logo-secondary: var(--colors-bg-logo-secondary);
+  --color-bg-ads-default: var(--colors-bg-ads-default);
+  --color-bg-alert-default-default: var(--colors-bg-alert-default-default);
+  --color-bg-alert-promotional-default: var(
+    --colors-bg-alert-promotional-default
+  );
+  --color-bg-alert-destructive-default: var(
+    --colors-bg-alert-destructive-default
+  );
+  --color-bg-badge-primary-default: var(--colors-bg-badge-primary-default);
+  --color-bg-badge-primary-hover: var(--colors-bg-badge-primary-hover);
+  --color-bg-badge-secondary-default: var(--colors-bg-badge-secondary-default);
+  --color-bg-badge-secondary-hover: var(--colors-bg-badge-secondary-hover);
+  --color-bg-badge-destructive-default: var(
+    --colors-bg-badge-destructive-default
+  );
+  --color-bg-badge-destructive-hover: var(--colors-bg-badge-destructive-hover);
+  --color-bg-badge-live-default: var(--colors-bg-badge-live-default);
+  --color-bg-badge-live-hover: var(--colors-bg-badge-live-hover);
+  --color-bg-badge-media-default: var(--colors-bg-badge-media-default);
+  --color-bg-badge-media-hover: var(--colors-bg-badge-media-hover);
+  --color-bg-badge-comments-default: var(--colors-bg-badge-comments-default);
+  --color-bg-badge-comments-hover: var(--colors-bg-badge-comments-hover);
+  --color-bg-banner-default: var(--colors-bg-banner-default);
+  --color-bg-button-primary-regular-default: var(
+    --colors-bg-button-primary-regular-default
+  );
+  --color-bg-button-primary-regular-hover: var(
+    --colors-bg-button-primary-regular-hover
+  );
+  --color-bg-button-primary-regular-active: var(
+    --colors-bg-button-primary-regular-active
+  );
+  --color-bg-button-primary-regular-disabled: var(
+    --colors-bg-button-primary-regular-disabled
+  );
+  --color-bg-button-primary-promotional-default: var(
+    --colors-bg-button-primary-promotional-default
+  );
+  --color-bg-button-primary-promotional-hover: var(
+    --colors-bg-button-primary-promotional-hover
+  );
+  --color-bg-button-primary-promotional-active: var(
+    --colors-bg-button-primary-promotional-active
+  );
+  --color-bg-button-primary-promotional-disabled: var(
+    --colors-bg-button-primary-promotional-disabled
+  );
+  --color-bg-button-secondary-default: var(
+    --colors-bg-button-secondary-default
+  );
+  --color-bg-button-secondary-hover: var(--colors-bg-button-secondary-hover);
+  --color-bg-button-secondary-active: var(--colors-bg-button-secondary-active);
+  --color-bg-button-secondary-disabled: var(
+    --colors-bg-button-secondary-disabled
+  );
+  --color-bg-button-tertiary-default: var(--colors-bg-button-tertiary-default);
+  --color-bg-button-tertiary-hover: var(--colors-bg-button-tertiary-hover);
+  --color-bg-button-tertiary-active: var(--colors-bg-button-tertiary-active);
+  --color-bg-button-tertiary-disabled: var(
+    --colors-bg-button-tertiary-disabled
+  );
+  --color-bg-card-default: var(--colors-bg-card-default);
+  --color-bg-card-magazine-primary: var(--colors-bg-card-magazine-primary);
+  --color-bg-card-magazine-secondary: var(--colors-bg-card-magazine-secondary);
+  --color-bg-card-magazine-hover: var(--colors-bg-card-magazine-hover);
+  --color-bg-card-highlight-primary: var(--colors-bg-card-highlight-primary);
+  --color-bg-card-hover: var(--colors-bg-card-hover);
+  --color-bg-carousel-default: var(--colors-bg-carousel-default);
+  --color-bg-carousel-hover: var(--colors-bg-carousel-hover);
+  --color-bg-carousel-disabled: var(--colors-bg-carousel-disabled);
+  --color-bg-checkbox-default-default: var(
+    --colors-bg-checkbox-default-default
+  );
+  --color-bg-checkbox-default-hover: var(--colors-bg-checkbox-default-hover);
+  --color-bg-checkbox-default-disabled: var(
+    --colors-bg-checkbox-default-disabled
+  );
+  --color-bg-checkbox-default-read-only: var(
+    --colors-bg-checkbox-default-read-only
+  );
+  --color-bg-checkbox-checked-default: var(
+    --colors-bg-checkbox-checked-default
+  );
+  --color-bg-checkbox-checked-hover: var(--colors-bg-checkbox-checked-hover);
+  --color-bg-checkbox-checked-disabled: var(
+    --colors-bg-checkbox-checked-disabled
+  );
+  --color-bg-checkbox-checked-read-only: var(
+    --colors-bg-checkbox-checked-read-only
+  );
+  --color-bg-header-primary: var(--colors-bg-header-primary);
+  --color-bg-header-secondary: var(--colors-bg-header-secondary);
+  --color-bg-header-tertiary: var(--colors-bg-header-tertiary);
+  --color-bg-input-default: var(--colors-bg-input-default);
+  --color-bg-input-hover: var(--colors-bg-input-hover);
+  --color-bg-input-selected: var(--colors-bg-input-selected);
+  --color-bg-input-disabled: var(--colors-bg-input-disabled);
+  --color-bg-link-underline-default: var(--colors-bg-link-underline-default);
+  --color-bg-link-underline-visited: var(--colors-bg-link-underline-visited);
+  --color-bg-link-underline-hover: var(--colors-bg-link-underline-hover);
+  --color-bg-link-underline-active: var(--colors-bg-link-underline-active);
+  --color-bg-link-solid-default: var(--colors-bg-link-solid-default);
+  --color-bg-link-solid-visited: var(--colors-bg-link-solid-visited);
+  --color-bg-link-solid-hover: var(--colors-bg-link-solid-hover);
+  --color-bg-link-solid-active: var(--colors-bg-link-solid-active);
+  --color-bg-link-outlined-default: var(--colors-bg-link-outlined-default);
+  --color-bg-link-outlined-visited: var(--colors-bg-link-outlined-visited);
+  --color-bg-link-outlined-hover: var(--colors-bg-link-outlined-hover);
+  --color-bg-link-outlined-active: var(--colors-bg-link-outlined-active);
+  --color-bg-menu-default: var(--colors-bg-menu-default);
+  --color-bg-menu-hover: var(--colors-bg-menu-hover);
+  --color-bg-menu-active: var(--colors-bg-menu-active);
+  --color-bg-menu-selected: var(--colors-bg-menu-selected);
+  --color-bg-navigation-default: var(--colors-bg-navigation-default);
+  --color-bg-navigation-hover: var(--colors-bg-navigation-hover);
+  --color-bg-navigation-active: var(--colors-bg-navigation-active);
+  --color-bg-navigation-selected: var(--colors-bg-navigation-selected);
+  --color-bg-navigation-expanded: var(--colors-bg-navigation-expanded);
+  --color-bg-overlay-default: var(--colors-bg-overlay-default);
+  --color-bg-pagination-default: var(--colors-bg-pagination-default);
+  --color-bg-pagination-hover: var(--colors-bg-pagination-hover);
+  --color-bg-pagination-active: var(--colors-bg-pagination-active);
+  --color-bg-pagination-selected: var(--colors-bg-pagination-selected);
+  --color-bg-promo-offer-default: var(--colors-bg-promo-offer-default);
+  --color-bg-select-dropdown-selected-default: var(
+    --colors-bg-select-dropdown-selected-default
+  );
+  --color-bg-select-dropdown-selected-hover: var(
+    --colors-bg-select-dropdown-selected-hover
+  );
+  --color-bg-select-dropdown-selected-focus: var(
+    --colors-bg-select-dropdown-selected-focus
+  );
+  --color-bg-select-dropdown-unselected-default: var(
+    --colors-bg-select-dropdown-unselected-default
+  );
+  --color-bg-select-dropdown-unselected-hover: var(
+    --colors-bg-select-dropdown-unselected-hover
+  );
+  --color-bg-select-dropdown-unselected-focus: var(
+    --colors-bg-select-dropdown-unselected-focus
+  );
+  --color-bg-slider-default: var(--colors-bg-slider-default);
+  --color-bg-slider-active: var(--colors-bg-slider-active);
+  --color-bg-sonner-button-default: var(--colors-bg-sonner-button-default);
+  --color-bg-sonner-button-hover: var(--colors-bg-sonner-button-hover);
+  --color-bg-sonner-button-active: var(--colors-bg-sonner-button-active);
+  --color-bg-switch-default: var(--colors-bg-switch-default);
+  --color-bg-switch-selected: var(--colors-bg-switch-selected);
+  --color-bg-tabs-default: var(--colors-bg-tabs-default);
+  --color-bg-tabs-hover: var(--colors-bg-tabs-hover);
+  --color-bg-tabs-active: var(--colors-bg-tabs-active);
+  --color-bg-tabs-selected: var(--colors-bg-tabs-selected);
+  --color-bg-toast-button-base-default: var(
+    --colors-bg-toast-button-base-default
+  );
+  --color-bg-toast-button-base-hover: var(--colors-bg-toast-button-base-hover);
+  --color-bg-toast-button-base-active: var(
+    --colors-bg-toast-button-base-active
+  );
+  --color-bg-toast-button-destructive-default: var(
+    --colors-bg-toast-button-destructive-default
+  );
+  --color-bg-toast-button-destructive-hover: var(
+    --colors-bg-toast-button-destructive-hover
+  );
+  --color-bg-toast-button-destructive-active: var(
+    --colors-bg-toast-button-destructive-active
+  );
+  --color-bg-toggle-default: var(--colors-bg-toggle-default);
+  --color-bg-toggle-hover: var(--colors-bg-toggle-hover);
+  --color-bg-toggle-active: var(--colors-bg-toggle-active);
+  --color-bg-toggle-selected: var(--colors-bg-toggle-selected);
+  --color-bg-toggle-disabled: var(--colors-bg-toggle-disabled);
+  --color-text-base-primary: var(--colors-text-base-primary);
+  --color-text-base-secondary: var(--colors-text-base-secondary);
+  --color-text-base-_tertiary: var(--colors-text-base-_tertiary);
+  --color-text-base-tertiary: var(--colors-text-base-tertiary);
+  --color-text-base-success: var(--colors-text-base-success);
+  --color-text-base-warning: var(--colors-text-base-warning);
+  --color-text-base-destructive: var(--colors-text-base-destructive);
+  --color-text-base-information: var(--colors-text-base-information);
+  --color-text-icon-primary: var(--colors-text-icon-primary);
+  --color-text-icon-secondary: var(--colors-text-icon-secondary);
+  --color-text-icon-tertiary: var(--colors-text-icon-tertiary);
+  --color-text-icon-quaternary: var(--colors-text-icon-quaternary);
+  --color-text-icon-_quaternary: var(--colors-text-icon-_quaternary);
+  --color-text-icon-quinary: var(--colors-text-icon-quinary);
+  --color-text-icon-success: var(--colors-text-icon-success);
+  --color-text-icon-warning: var(--colors-text-icon-warning);
+  --color-text-icon-destructive: var(--colors-text-icon-destructive);
+  --color-text-icon-information: var(--colors-text-icon-information);
+  --color-text-alert-default-base-default: var(
+    --colors-text-alert-default-base-default
+  );
+  --color-text-alert-default-icon-default: var(
+    --colors-text-alert-default-icon-default
+  );
+  --color-text-alert-promotional-base-default: var(
+    --colors-text-alert-promotional-base-default
+  );
+  --color-text-alert-promotional-icon-default: var(
+    --colors-text-alert-promotional-icon-default
+  );
+  --color-text-alert-destructive-base-default: var(
+    --colors-text-alert-destructive-base-default
+  );
+  --color-text-alert-destructive-icon-default: var(
+    --colors-text-alert-destructive-icon-default
+  );
+  --color-text-badge-primary-base-default: var(
+    --colors-text-badge-primary-base-default
+  );
+  --color-text-badge-primary-base-hover: var(
+    --colors-text-badge-primary-base-hover
+  );
+  --color-text-badge-secondary-base-default: var(
+    --colors-text-badge-secondary-base-default
+  );
+  --color-text-badge-secondary-base-hover: var(
+    --colors-text-badge-secondary-base-hover
+  );
+  --color-text-badge-destructive-base-default: var(
+    --colors-text-badge-destructive-base-default
+  );
+  --color-text-badge-destructive-base-hover: var(
+    --colors-text-badge-destructive-base-hover
+  );
+  --color-text-badge-live-base-default: var(
+    --colors-text-badge-live-base-default
+  );
+  --color-text-badge-live-base-hover: var(--colors-text-badge-live-base-hover);
+  --color-text-badge-live-icon-default: var(
+    --colors-text-badge-live-icon-default
+  );
+  --color-text-badge-live-icon-hover: var(--colors-text-badge-live-icon-hover);
+  --color-text-badge-media-base-default: var(
+    --colors-text-badge-media-base-default
+  );
+  --color-text-badge-comments-base-default: var(
+    --colors-text-badge-comments-base-default
+  );
+  --color-text-badge-comments-base-hover: var(
+    --colors-text-badge-comments-base-hover
+  );
+  --color-text-badge-comments-icon-default: var(
+    --colors-text-badge-comments-icon-default
+  );
+  --color-text-badge-comments-icon-hover: var(
+    --colors-text-badge-comments-icon-hover
+  );
+  --color-text-button-primary-regular-base-default: var(
+    --colors-text-button-primary-regular-base-default
+  );
+  --color-text-button-primary-regular-base-hover: var(
+    --colors-text-button-primary-regular-base-hover
+  );
+  --color-text-button-primary-regular-base-active: var(
+    --colors-text-button-primary-regular-base-active
+  );
+  --color-text-button-primary-regular-base-disabled: var(
+    --colors-text-button-primary-regular-base-disabled
+  );
+  --color-text-button-primary-regular-icon-default: var(
+    --colors-text-button-primary-regular-icon-default
+  );
+  --color-text-button-primary-regular-icon-hover: var(
+    --colors-text-button-primary-regular-icon-hover
+  );
+  --color-text-button-primary-regular-icon-active: var(
+    --colors-text-button-primary-regular-icon-active
+  );
+  --color-text-button-primary-regular-icon-disabled: var(
+    --colors-text-button-primary-regular-icon-disabled
+  );
+  --color-text-button-primary-promotional-base-default: var(
+    --colors-text-button-primary-promotional-base-default
+  );
+  --color-text-button-primary-promotional-base-hover: var(
+    --colors-text-button-primary-promotional-base-hover
+  );
+  --color-text-button-primary-promotional-base-active: var(
+    --colors-text-button-primary-promotional-base-active
+  );
+  --color-text-button-primary-promotional-base-disabled: var(
+    --colors-text-button-primary-promotional-base-disabled
+  );
+  --color-text-button-primary-promotional-icon-default: var(
+    --colors-text-button-primary-promotional-icon-default
+  );
+  --color-text-button-primary-promotional-icon-hover: var(
+    --colors-text-button-primary-promotional-icon-hover
+  );
+  --color-text-button-primary-promotional-icon-active: var(
+    --colors-text-button-primary-promotional-icon-active
+  );
+  --color-text-button-primary-promotional-icon-disabled: var(
+    --colors-text-button-primary-promotional-icon-disabled
+  );
+  --color-text-button-secondary-base-default: var(
+    --colors-text-button-secondary-base-default
+  );
+  --color-text-button-secondary-base-hover: var(
+    --colors-text-button-secondary-base-hover
+  );
+  --color-text-button-secondary-base-active: var(
+    --colors-text-button-secondary-base-active
+  );
+  --color-text-button-secondary-base-disabled: var(
+    --colors-text-button-secondary-base-disabled
+  );
+  --color-text-button-secondary-icon-default: var(
+    --colors-text-button-secondary-icon-default
+  );
+  --color-text-button-secondary-icon-hover: var(
+    --colors-text-button-secondary-icon-hover
+  );
+  --color-text-button-secondary-icon-active: var(
+    --colors-text-button-secondary-icon-active
+  );
+  --color-text-button-secondary-icon-disabled: var(
+    --colors-text-button-secondary-icon-disabled
+  );
+  --color-text-button-tertiary-base-default: var(
+    --colors-text-button-tertiary-base-default
+  );
+  --color-text-button-tertiary-base-hover: var(
+    --colors-text-button-tertiary-base-hover
+  );
+  --color-text-button-tertiary-base-active: var(
+    --colors-text-button-tertiary-base-active
+  );
+  --color-text-button-tertiary-base-disabled: var(
+    --colors-text-button-tertiary-base-disabled
+  );
+  --color-text-button-tertiary-icon-default: var(
+    --colors-text-button-tertiary-icon-default
+  );
+  --color-text-button-tertiary-icon-hover: var(
+    --colors-text-button-tertiary-icon-hover
+  );
+  --color-text-button-tertiary-icon-active: var(
+    --colors-text-button-tertiary-icon-active
+  );
+  --color-text-button-tertiary-icon-disabled: var(
+    --colors-text-button-tertiary-icon-disabled
+  );
+  --color-text-carousel-default: var(--colors-text-carousel-default);
+  --color-text-carousel-hover: var(--colors-text-carousel-hover);
+  --color-text-carousel-disabled: var(--colors-text-carousel-disabled);
+  --color-text-checkbox-icon-default-default: var(
+    --colors-text-checkbox-icon-default-default
+  );
+  --color-text-checkbox-icon-default-hover: var(
+    --colors-text-checkbox-icon-default-hover
+  );
+  --color-text-checkbox-icon-default-disabled: var(
+    --colors-text-checkbox-icon-default-disabled
+  );
+  --color-text-checkbox-icon-default-read-only: var(
+    --colors-text-checkbox-icon-default-read-only
+  );
+  --color-text-checkbox-icon-checked-default: var(
+    --colors-text-checkbox-icon-checked-default
+  );
+  --color-text-checkbox-icon-checked-hover: var(
+    --colors-text-checkbox-icon-checked-hover
+  );
+  --color-text-checkbox-icon-checked-disabled: var(
+    --colors-text-checkbox-icon-checked-disabled
+  );
+  --color-text-checkbox-icon-checked-read-only: var(
+    --colors-text-checkbox-icon-checked-read-only
+  );
+  --color-text-eyebrow-regular: var(--colors-text-eyebrow-regular);
+  --color-text-eyebrow-darker: var(--colors-text-eyebrow-darker);
+  --color-text-input-base-default: var(--colors-text-input-base-default);
+  --color-text-input-base-hover: var(--colors-text-input-base-hover);
+  --color-text-input-base-focused: var(--colors-text-input-base-focused);
+  --color-text-input-base-selected: var(--colors-text-input-base-selected);
+  --color-text-input-base-disabled: var(--colors-text-input-base-disabled);
+  --color-text-input-icon-default: var(--colors-text-input-icon-default);
+  --color-text-input-icon-hover: var(--colors-text-input-icon-hover);
+  --color-text-input-icon-selected: var(--colors-text-input-icon-selected);
+  --color-text-input-icon-selected-alt: var(
+    --colors-text-input-icon-selected-alt
+  );
+  --color-text-input-icon-disabled: var(--colors-text-input-icon-disabled);
+  --color-text-link-underline-base-default: var(
+    --colors-text-link-underline-base-default
+  );
+  --color-text-link-underline-base-visited: var(
+    --colors-text-link-underline-base-visited
+  );
+  --color-text-link-underline-base-hover: var(
+    --colors-text-link-underline-base-hover
+  );
+  --color-text-link-underline-base-active: var(
+    --colors-text-link-underline-base-active
+  );
+  --color-text-link-underline-icon-default: var(
+    --colors-text-link-underline-icon-default
+  );
+  --color-text-link-underline-icon-visited: var(
+    --colors-text-link-underline-icon-visited
+  );
+  --color-text-link-underline-icon-hover: var(
+    --colors-text-link-underline-icon-hover
+  );
+  --color-text-link-underline-icon-active: var(
+    --colors-text-link-underline-icon-active
+  );
+  --color-text-link-solid-base-default: var(
+    --colors-text-link-solid-base-default
+  );
+  --color-text-link-solid-base-visited: var(
+    --colors-text-link-solid-base-visited
+  );
+  --color-text-link-solid-base-hover: var(--colors-text-link-solid-base-hover);
+  --color-text-link-solid-base-active: var(
+    --colors-text-link-solid-base-active
+  );
+  --color-text-link-solid-icon-default: var(
+    --colors-text-link-solid-icon-default
+  );
+  --color-text-link-solid-icon-visited: var(
+    --colors-text-link-solid-icon-visited
+  );
+  --color-text-link-solid-icon-hover: var(--colors-text-link-solid-icon-hover);
+  --color-text-link-solid-icon-active: var(
+    --colors-text-link-solid-icon-active
+  );
+  --color-text-link-outlined-base-default: var(
+    --colors-text-link-outlined-base-default
+  );
+  --color-text-link-outlined-base-visited: var(
+    --colors-text-link-outlined-base-visited
+  );
+  --color-text-link-outlined-base-hover: var(
+    --colors-text-link-outlined-base-hover
+  );
+  --color-text-link-outlined-base-active: var(
+    --colors-text-link-outlined-base-active
+  );
+  --color-text-link-outlined-icon-default: var(
+    --colors-text-link-outlined-icon-default
+  );
+  --color-text-link-outlined-icon-visited: var(
+    --colors-text-link-outlined-icon-visited
+  );
+  --color-text-link-outlined-icon-hover: var(
+    --colors-text-link-outlined-icon-hover
+  );
+  --color-text-link-outlined-icon-active: var(
+    --colors-text-link-outlined-icon-active
+  );
+  --color-text-menu-base-default: var(--colors-text-menu-base-default);
+  --color-text-menu-base-hover: var(--colors-text-menu-base-hover);
+  --color-text-menu-base-active: var(--colors-text-menu-base-active);
+  --color-text-menu-base-selected: var(--colors-text-menu-base-selected);
+  --color-text-navigation-base-default: var(
+    --colors-text-navigation-base-default
+  );
+  --color-text-navigation-base-hover: var(--colors-text-navigation-base-hover);
+  --color-text-navigation-base-active: var(
+    --colors-text-navigation-base-active
+  );
+  --color-text-navigation-base-selected: var(
+    --colors-text-navigation-base-selected
+  );
+  --color-text-navigation-base-expanded: var(
+    --colors-text-navigation-base-expanded
+  );
+  --color-text-navigation-icon-default: var(
+    --colors-text-navigation-icon-default
+  );
+  --color-text-navigation-icon-hover: var(--colors-text-navigation-icon-hover);
+  --color-text-navigation-icon-active: var(
+    --colors-text-navigation-icon-active
+  );
+  --color-text-navigation-icon-selected: var(
+    --colors-text-navigation-icon-selected
+  );
+  --color-text-navigation-icon-expanded: var(
+    --colors-text-navigation-icon-expanded
+  );
+  --color-text-pagination-base-default: var(
+    --colors-text-pagination-base-default
+  );
+  --color-text-pagination-base-hover: var(--colors-text-pagination-base-hover);
+  --color-text-pagination-base-active: var(
+    --colors-text-pagination-base-active
+  );
+  --color-text-pagination-base-selected: var(
+    --colors-text-pagination-base-selected
+  );
+  --color-text-pagination-icon-default: var(
+    --colors-text-pagination-icon-default
+  );
+  --color-text-pagination-icon-hover: var(--colors-text-pagination-icon-hover);
+  --color-text-pagination-icon-active: var(
+    --colors-text-pagination-icon-active
+  );
+  --color-text-slider-active: var(--colors-text-slider-active);
+  --color-text-sonner-button-base-default: var(
+    --colors-text-sonner-button-base-default
+  );
+  --color-text-sonner-button-base-hover: var(
+    --colors-text-sonner-button-base-hover
+  );
+  --color-text-sonner-button-base-active: var(
+    --colors-text-sonner-button-base-active
+  );
+  --color-text-switch-default: var(--colors-text-switch-default);
+  --color-text-tabs-base-default: var(--colors-text-tabs-base-default);
+  --color-text-tabs-base-hover: var(--colors-text-tabs-base-hover);
+  --color-text-tabs-base-active: var(--colors-text-tabs-base-active);
+  --color-text-tabs-base-selected: var(--colors-text-tabs-base-selected);
+  --color-text-tabs-icon-default: var(--colors-text-tabs-icon-default);
+  --color-text-tabs-icon-hover: var(--colors-text-tabs-icon-hover);
+  --color-text-tabs-icon-active: var(--colors-text-tabs-icon-active);
+  --color-text-tabs-icon-selected: var(--colors-text-tabs-icon-selected);
+  --color-text-toast-button-base-default: var(
+    --colors-text-toast-button-base-default
+  );
+  --color-text-toast-button-base-hover: var(
+    --colors-text-toast-button-base-hover
+  );
+  --color-text-toast-button-base-active: var(
+    --colors-text-toast-button-base-active
+  );
+  --color-text-toast-button-destructive-default: var(
+    --colors-text-toast-button-destructive-default
+  );
+  --color-text-toast-button-destructive-hover: var(
+    --colors-text-toast-button-destructive-hover
+  );
+  --color-text-toast-button-destructive-active: var(
+    --colors-text-toast-button-destructive-active
+  );
+  --color-text-toggle-base-default: var(--colors-text-toggle-base-default);
+  --color-text-toggle-base-hover: var(--colors-text-toggle-base-hover);
+  --color-text-toggle-base-active: var(--colors-text-toggle-base-active);
+  --color-text-toggle-base-selected: var(--colors-text-toggle-base-selected);
+  --color-text-toggle-base-disabled: var(--colors-text-toggle-base-disabled);
+  --color-text-toggle-icon-default: var(--colors-text-toggle-icon-default);
+  --color-text-toggle-icon-hover: var(--colors-text-toggle-icon-hover);
+  --color-text-toggle-icon-active: var(--colors-text-toggle-icon-active);
+  --color-text-toggle-icon-selected: var(--colors-text-toggle-icon-selected);
+  --color-text-toggle-icon-disabled: var(--colors-text-toggle-icon-disabled);
+  --color-border-base-primary: var(--colors-border-base-primary);
+  --color-border-base-secondary: var(--colors-border-base-secondary);
+  --color-border-base-tertiary: var(--colors-border-base-tertiary);
+  --color-border-base-_tertiary: var(--colors-border-base-_tertiary);
+  --color-border-base-_quaternary: var(--colors-border-base-_quaternary);
+  --color-border-base-success: var(--colors-border-base-success);
+  --color-border-base-warning: var(--colors-border-base-warning);
+  --color-border-base-destructive: var(--colors-border-base-destructive);
+  --color-border-base-information: var(--colors-border-base-information);
+  --color-border-base-alpha: var(--colors-border-base-alpha);
+  --color-border-focus-outer: var(--colors-border-focus-outer);
+  --color-border-focus-inner: var(--colors-border-focus-inner);
+  --color-border-alert-default-default: var(
+    --colors-border-alert-default-default
+  );
+  --color-border-alert-promotional-default: var(
+    --colors-border-alert-promotional-default
+  );
+  --color-border-alert-destructive-default: var(
+    --colors-border-alert-destructive-default
+  );
+  --color-border-badge-primary-default: var(
+    --colors-border-badge-primary-default
+  );
+  --color-border-badge-primary-hover: var(--colors-border-badge-primary-hover);
+  --color-border-badge-secondary-default: var(
+    --colors-border-badge-secondary-default
+  );
+  --color-border-badge-secondary-hover: var(
+    --colors-border-badge-secondary-hover
+  );
+  --color-border-badge-live-default: var(--colors-border-badge-live-default);
+  --color-border-badge-live-hover: var(--colors-border-badge-live-hover);
+  --color-border-badge-media-default: var(--colors-border-badge-media-default);
+  --color-border-badge-tertiary-default: var(
+    --colors-border-badge-tertiary-default
+  );
+  --color-border-badge-tertiary-hover: var(
+    --colors-border-badge-tertiary-hover
+  );
+  --color-border-badge-destructive-default: var(
+    --colors-border-badge-destructive-default
+  );
+  --color-border-badge-destructive-hover: var(
+    --colors-border-badge-destructive-hover
+  );
+  --color-border-button-primary-regular-default: var(
+    --colors-border-button-primary-regular-default
+  );
+  --color-border-button-primary-regular-hover: var(
+    --colors-border-button-primary-regular-hover
+  );
+  --color-border-button-primary-regular-active: var(
+    --colors-border-button-primary-regular-active
+  );
+  --color-border-button-primary-regular-disabled: var(
+    --colors-border-button-primary-regular-disabled
+  );
+  --color-border-button-primary-promotional-default: var(
+    --colors-border-button-primary-promotional-default
+  );
+  --color-border-button-primary-promotional-hover: var(
+    --colors-border-button-primary-promotional-hover
+  );
+  --color-border-button-primary-promotional-active: var(
+    --colors-border-button-primary-promotional-active
+  );
+  --color-border-button-primary-promotional-disabled: var(
+    --colors-border-button-primary-promotional-disabled
+  );
+  --color-border-button-secondary-default: var(
+    --colors-border-button-secondary-default
+  );
+  --color-border-button-secondary-hover: var(
+    --colors-border-button-secondary-hover
+  );
+  --color-border-button-secondary-active: var(
+    --colors-border-button-secondary-active
+  );
+  --color-border-button-secondary-disabled: var(
+    --colors-border-button-secondary-disabled
+  );
+  --color-border-button-tertiary-default: var(
+    --colors-border-button-tertiary-default
+  );
+  --color-border-button-tertiary-hover: var(
+    --colors-border-button-tertiary-hover
+  );
+  --color-border-button-tertiary-active: var(
+    --colors-border-button-tertiary-active
+  );
+  --color-border-button-tertiary-disabled: var(
+    --colors-border-button-tertiary-disabled
+  );
+  --color-border-carousel-default: var(--colors-border-carousel-default);
+  --color-border-carousel-hover: var(--colors-border-carousel-hover);
+  --color-border-carousel-disabled: var(--colors-border-carousel-disabled);
+  --color-border-checkbox-default-default: var(
+    --colors-border-checkbox-default-default
+  );
+  --color-border-checkbox-default-hover: var(
+    --colors-border-checkbox-default-hover
+  );
+  --color-border-checkbox-default-disabled: var(
+    --colors-border-checkbox-default-disabled
+  );
+  --color-border-checkbox-default-read-only: var(
+    --colors-border-checkbox-default-read-only
+  );
+  --color-border-checkbox-checked-selected: var(
+    --colors-border-checkbox-checked-selected
+  );
+  --color-border-checkbox-checked-hover: var(
+    --colors-border-checkbox-checked-hover
+  );
+  --color-border-checkbox-checked-disabled: var(
+    --colors-border-checkbox-checked-disabled
+  );
+  --color-border-checkbox-checked-read-only: var(
+    --colors-border-checkbox-checked-read-only
+  );
+  --color-border-input-default: var(--colors-border-input-default);
+  --color-border-input-hover: var(--colors-border-input-hover);
+  --color-border-input-focused: var(--colors-border-input-focused);
+  --color-border-input-selected: var(--colors-border-input-selected);
+  --color-border-input-error: var(--colors-border-input-error);
+  --color-border-input-success: var(--colors-border-input-success);
+  --color-border-input-disabled: var(--colors-border-input-disabled);
+  --color-border-link-underline-default: var(
+    --colors-border-link-underline-default
+  );
+  --color-border-link-underline-visited: var(
+    --colors-border-link-underline-visited
+  );
+  --color-border-link-underline-hover: var(
+    --colors-border-link-underline-hover
+  );
+  --color-border-link-underline-active: var(
+    --colors-border-link-underline-active
+  );
+  --color-border-link-solid-default: var(--colors-border-link-solid-default);
+  --color-border-link-solid-visited: var(--colors-border-link-solid-visited);
+  --color-border-link-solid-hover: var(--colors-border-link-solid-hover);
+  --color-border-link-solid-active: var(--colors-border-link-solid-active);
+  --color-border-link-outlined-default: var(
+    --colors-border-link-outlined-default
+  );
+  --color-border-link-outlined-visited: var(
+    --colors-border-link-outlined-visited
+  );
+  --color-border-link-outlined-hover: var(--colors-border-link-outlined-hover);
+  --color-border-link-outlined-active: var(
+    --colors-border-link-outlined-active
+  );
+  --color-border-menu-default: var(--colors-border-menu-default);
+  --color-border-menu-hover: var(--colors-border-menu-hover);
+  --color-border-menu-active: var(--colors-border-menu-active);
+  --color-border-menu-selected: var(--colors-border-menu-selected);
+  --color-border-navigation-default: var(--colors-border-navigation-default);
+  --color-border-navigation-hover: var(--colors-border-navigation-hover);
+  --color-border-navigation-active: var(--colors-border-navigation-active);
+  --color-border-navigation-selected: var(--colors-border-navigation-selected);
+  --color-border-navigation-expanded: var(--colors-border-navigation-expanded);
+  --color-border-pagination-default: var(--colors-border-pagination-default);
+  --color-border-pagination-hover: var(--colors-border-pagination-hover);
+  --color-border-pagination-selected: var(--colors-border-pagination-selected);
+  --color-border-separator-default: var(--colors-border-separator-default);
+  --color-border-separator-darker: var(--colors-border-separator-darker);
+  --color-border-slider-active: var(--colors-border-slider-active);
+  --color-border-tabs-default: var(--colors-border-tabs-default);
+  --color-border-tabs-hover: var(--colors-border-tabs-hover);
+  --color-border-tabs-active: var(--colors-border-tabs-active);
+  --color-border-tabs-selected: var(--colors-border-tabs-selected);
+  --color-border-toast-button-base-default: var(
+    --colors-border-toast-button-base-default
+  );
+  --color-border-toast-button-base-hover: var(
+    --colors-border-toast-button-base-hover
+  );
+  --color-border-toast-button-base-active: var(
+    --colors-border-toast-button-base-active
+  );
+  --color-border-toast-button-destructive-default: var(
+    --colors-border-toast-button-destructive-default
+  );
+  --color-border-toast-button-destructive-hover: var(
+    --colors-border-toast-button-destructive-hover
+  );
+  --color-border-toast-button-destructive-active: var(
+    --colors-border-toast-button-destructive-active
+  );
+  --color-border-toggle-default: var(--colors-border-toggle-default);
+  --color-border-toggle-hover: var(--colors-border-toggle-hover);
+  --color-border-toggle-active: var(--colors-border-toggle-active);
+  --color-border-toggle-selected: var(--colors-border-toggle-selected);
+  --color-border-toggle-disabled: var(--colors-border-toggle-disabled);
+  --color-gradient-overlay-primary-stop-1: var(
+    --gradient-overlay-primary-stop-1
+  );
+  --color-gradient-overlay-primary-stop-2: var(
+    --gradient-overlay-primary-stop-2
+  );
+  --color-gradient-bg-archive_primary-stop-1: var(
+    --gradient-bg-archive_primary-stop-1
+  );
+  --color-gradient-bg-archive_primary-stop-2: var(
+    --gradient-bg-archive_primary-stop-2
+  );
+  --color-gradient-bg-archive_primary-stop-3: var(
+    --gradient-bg-archive_primary-stop-3
+  );
+
+  /* Font weights */
+  --font-weight-display-regular: var(--font-weight-display-regular);
+  --font-weight-heading-regular: var(--font-weight-heading-regular);
+  --font-weight-heading-medium: var(--font-weight-heading-medium);
+  --font-weight-body-regular: var(--font-weight-body-regular);
+  --font-weight-body-regular-italic: var(--font-weight-body-regular-italic);
+  --font-weight-body-medium: var(--font-weight-body-medium);
+  --font-weight-body-medium-italic: var(--font-weight-body-medium-italic);
+  --font-weight-body-bold: var(--font-weight-body-bold);
+  --font-weight-body-bold-italic: var(--font-weight-body-bold-italic);
+  --font-weight-label-regular: var(--font-weight-label-regular);
+  --font-weight-label-regular-italic: var(--font-weight-label-regular-italic);
+  --font-weight-label-medium: var(--font-weight-label-medium);
+  --font-weight-eyebrow-regular: var(--font-weight-eyebrow-regular);
+  --font-weight-eyebrow-medium: var(--font-weight-eyebrow-medium);
+  --font-weight-quote-regular: var(--font-weight-quote-regular);
+
+  /* Font families */
+  --font-display: var(--font-family-display);
+  --font-heading: var(--font-family-heading);
+  --font-body: var(--font-family-body);
+  --font-label: var(--font-family-label);
+  --font-label-italic: var(--font-family-label-italic);
+  --font-eyebrow: var(--font-family-eyebrow);
+  --font-quote: var(--font-family-quote);
+
+  /* Font sizes */
+  --text-display-2xl: var(--font-size-display-2xl);
+  --text-display-xl: var(--font-size-display-xl);
+  --text-display-lg: var(--font-size-display-lg);
+  --text-display-md: var(--font-size-display-md);
+  --text-display-sm: var(--font-size-display-sm);
+  --text-heading-2xl: var(--font-size-heading-2xl);
+  --text-heading-xl: var(--font-size-heading-xl);
+  --text-heading-lg: var(--font-size-heading-lg);
+  --text-heading-md: var(--font-size-heading-md);
+  --text-heading-sm: var(--font-size-heading-sm);
+  --text-heading-xs: var(--font-size-heading-xs);
+  --text-heading-2xs: var(--font-size-heading-2xs);
+  --text-body-lg: var(--font-size-body-lg);
+  --text-body-md: var(--font-size-body-md);
+  --text-body-sm: var(--font-size-body-sm);
+  --text-body-xs: var(--font-size-body-xs);
+  --text-label-lg: var(--font-size-label-lg);
+  --text-label-md: var(--font-size-label-md);
+  --text-label-sm: var(--font-size-label-sm);
+  --text-eyebrow-md: var(--font-size-eyebrow-md);
+  --text-eyebrow-sm: var(--font-size-eyebrow-sm);
+  --text-quote-lg: var(--font-size-quote-lg);
+  --text-quote-md: var(--font-size-quote-md);
+  --text-quote-sm: var(--font-size-quote-sm);
+
+  /* Line heights */
+  --leading-display-2xl: var(--line-height-display-2xl);
+  --leading-display-xl: var(--line-height-display-xl);
+  --leading-display-lg: var(--line-height-display-lg);
+  --leading-display-md: var(--line-height-display-md);
+  --leading-display-sm: var(--line-height-display-sm);
+  --leading-heading-2xl: var(--line-height-heading-2xl);
+  --leading-heading-xl: var(--line-height-heading-xl);
+  --leading-heading-lg: var(--line-height-heading-lg);
+  --leading-heading-md: var(--line-height-heading-md);
+  --leading-heading-sm: var(--line-height-heading-sm);
+  --leading-heading-xs: var(--line-height-heading-xs);
+  --leading-heading-2xs: var(--line-height-heading-2xs);
+  --leading-body-lg: var(--line-height-body-lg);
+  --leading-body-md: var(--line-height-body-md);
+  --leading-body-sm: var(--line-height-body-sm);
+  --leading-body-xs: var(--line-height-body-xs);
+  --leading-label-lg: var(--line-height-label-lg);
+  --leading-label-md: var(--line-height-label-md);
+  --leading-label-sm: var(--line-height-label-sm);
+  --leading-eyebrow-md: var(--line-height-eyebrow-md);
+  --leading-eyebrow-sm: var(--line-height-eyebrow-sm);
+  --leading-quote-lg: var(--line-height-quote-lg);
+  --leading-quote-md: var(--line-height-quote-md);
+  --leading-quote-sm: var(--line-height-quote-sm);
+
+  /* Letter spacings */
+  --tracking-display-2xl: var(--letter-spacing-display-2xl);
+  --tracking-display-xl: var(--letter-spacing-display-xl);
+  --tracking-display-lg: var(--letter-spacing-display-lg);
+  --tracking-display-md: var(--letter-spacing-display-md);
+  --tracking-display-sm: var(--letter-spacing-display-sm);
+  --tracking-heading-2xl: var(--letter-spacing-heading-2xl);
+  --tracking-heading-xl: var(--letter-spacing-heading-xl);
+  --tracking-heading-lg: var(--letter-spacing-heading-lg);
+  --tracking-heading-md: var(--letter-spacing-heading-md);
+  --tracking-heading-sm: var(--letter-spacing-heading-sm);
+  --tracking-heading-xs: var(--letter-spacing-heading-xs);
+  --tracking-heading-2xs: var(--letter-spacing-heading-2xs);
+  --tracking-body-lg: var(--letter-spacing-body-lg);
+  --tracking-body-md: var(--letter-spacing-body-md);
+  --tracking-body-sm: var(--letter-spacing-body-sm);
+  --tracking-body-xs: var(--letter-spacing-body-xs);
+  --tracking-label-lg: var(--letter-spacing-label-lg);
+  --tracking-label-lg-all-caps: var(--letter-spacing-label-lg-all-caps);
+  --tracking-label-md: var(--letter-spacing-label-md);
+  --tracking-label-md-all-caps: var(--letter-spacing-label-md-all-caps);
+  --tracking-label-sm: var(--letter-spacing-label-sm);
+  --tracking-label-sm-all-caps: var(--letter-spacing-label-sm-all-caps);
+  --tracking-eyebrow-md: var(--letter-spacing-eyebrow-md);
+  --tracking-eyebrow-sm: var(--letter-spacing-eyebrow-sm);
+  --tracking-quote-lg: var(--letter-spacing-quote-lg);
+  --tracking-quote-md: var(--letter-spacing-quote-md);
+  --tracking-quote-sm: var(--letter-spacing-quote-sm);
+
+  /* Border radii */
+  --radius-none: var(--border-radius-none);
+  --radius-sm: var(--border-radius-sm);
+  --radius-base: var(--border-radius-base);
+  --radius-md: var(--border-radius-md);
+  --radius-lg: var(--border-radius-lg);
+  --radius-xl: var(--border-radius-xl);
+  --radius-2xl: var(--border-radius-2xl);
+  --radius-3xl: var(--border-radius-3xl);
+  --radius-full: var(--border-radius-full);
+
+  /* Border widths */
+  --border-width-none: var(--border-width-none);
+  --border-width-thin: var(--border-width-thin);
+  --border-width-thick: var(--border-width-thick);
+  --border-width-thickest: var(--border-width-thickest);
+
+  /* Box shadows */
+  --shadow-sm: var(--box-shadow-sm);
+  --shadow-base: var(--box-shadow-base);
+  --shadow-md: var(--box-shadow-md);
+  --shadow-lg: var(--box-shadow-lg);
+  --shadow-xl: var(--box-shadow-xl);
+  --shadow-2xl: var(--box-shadow-2xl);
+
+  /* Sizes */
+  --size-icon-xs: var(--size-icon-xs);
+  --size-icon-sm: var(--size-icon-sm);
+  --size-icon-md: var(--size-icon-md);
+  --size-icon-lg: var(--size-icon-lg);
+  --size-button-height-2xs: var(--size-button-height-2xs);
+  --size-button-height-xs: var(--size-button-height-xs);
+  --size-button-height-sm: var(--size-button-height-sm);
+  --size-button-height-md: var(--size-button-height-md);
+  --size-button-height-lg: var(--size-button-height-lg);
+}

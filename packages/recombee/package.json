@@ -1,0 +1,46 @@
+{
+  "name": "@nr/recombee",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./add-detail-view": "./src/add-detail-view.ts",
+    "./add-purchase": "./src/add-purchase.ts",
+    "./client": "./src/client.ts",
+    "./content-types": "./src/content-types.ts",
+    "./item-properties": "./src/item-properties.ts",
+    "./item-values": "./src/item-values.ts",
+    "./map-article": "./src/map-article.ts",
+    "./map-event": "./src/map-event.ts",
+    "./map-magazine-issue": "./src/map-magazine-issue.ts",
+    "./map-person": "./src/map-person.ts",
+    "./map-series": "./src/map-series.ts",
+    "./map-taxonomy": "./src/map-taxonomy.ts",
+    "./recommend-articles": "./src/recommend-articles.ts",
+    "./recommend-high-density-item-ids": "./src/recommend-high-density-item-ids.ts",
+    "./recommend-item-ids": "./src/recommend-item-ids.ts",
+    "./recommend-item-segments": "./src/recommend-item-segments.ts",
+    "./search-item-ids": "./src/search-item-ids.ts",
+    "./sync-item": "./src/sync-item.ts",
+    "./user-properties": "./src/user-properties.ts",
+    "./users": "./src/users.ts"
+  },
+  "scripts": {
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@nr/shared": "workspace:*",
+    "@nr/sanity": "workspace:*",
+    "recombee-api-client": "catalog:"
+  },
+  "devDependencies": {
+    "@nr/eslint-config": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

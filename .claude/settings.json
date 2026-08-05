@@ -1,0 +1,67 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.claude/scripts/random-port.sh)",
+      "Bash(PORT=* pnpm dev)",
+      "Bash(pnpm --filter web exec storybook dev -p *)",
+      "Bash(.claude/scripts/open-when-ready.sh *)",
+      "Bash(pkill -f storybook dev*)",
+      "Bash(pkill -f \"storybook dev\"*)",
+      "Bash(pkill -f next dev*)",
+      "Bash(pkill -f next-server*)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Read(**/.env)",
+      "Read(.env.*)",
+      "Read(**/.env.*)",
+      "Read(*.pem)",
+      "Read(**/*.pem)",
+      "Read(*.key)",
+      "Read(**/*.key)",
+      "Read(*.p12)",
+      "Read(**/*.p12)",
+      "Read(*.pfx)",
+      "Read(**/*.pfx)",
+      "Read(*.keystore)",
+      "Read(**/*.keystore)",
+      "Read(id_rsa*)",
+      "Read(**/id_rsa*)",
+      "Read(id_ed25519*)",
+      "Read(**/id_ed25519*)",
+      "Read(*.cert)",
+      "Read(**/*.cert)",
+      "Read(secrets/**)",
+      "Read(**/secrets/**)",
+      "Read(secrets.*)",
+      "Read(**/secrets.*)",
+      "Read(credentials.json)",
+      "Read(**/credentials.json)",
+      "Read(service-account*.json)",
+      "Read(**/service-account*.json)",
+      "Read(gha-creds-*.json)",
+      "Read(**/gha-creds-*.json)",
+      "Read(application_default_credentials.json)",
+      "Read(**/application_default_credentials.json)",
+      "Read(.npmrc.local)",
+      "Read(**/.npmrc.local)"
+    ]
+  },
+  "hooks": {
+    "WorktreeCreate": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/worktree-create.sh",
+            "timeout": 300,
+            "statusMessage": "Setting up worktree (deps + env files)..."
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "sanity@claude-plugins-official": true
+  }
+}

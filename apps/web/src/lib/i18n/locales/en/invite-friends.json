@@ -1,0 +1,24 @@
+{
+  "heading": "Help spread the news",
+  "cardTitle": "Share 1 month free access to National Review",
+  "cardDescription": "Enter each friend's email to send invites for subscriber benefits",
+  "emailLabel": "Email {{index}}",
+  "emailPlaceholder": "Enter the Email",
+  "emailClearLabel": "Clear email {{index}}",
+  "emailError": "Please enter a valid email address",
+  "inviteMore": "Invite More",
+  "moreEmailsAdded_one": "{{count}} more email field added.",
+  "moreEmailsAdded_other": "{{count}} more email fields added.",
+  "sendInvites": "Send Invites",
+  "sendInvitesError": "Failed to send invites.",
+  "sendInvitesValidationError": "One or more emails couldn't be sent. Please check and try again.",
+  "sendInvitesAuthError": "Please sign in again to send invites.",
+  "sendInvitesServiceUnavailable": "Invite service unavailable.",
+  "skip": "Skip",
+  "errors": {
+    "validationFailed": "Please check the email addresses and try again.",
+    "unauthenticated": "You must be signed in to send invites.",
+    "notConfigured": "Invites are not available right now. Please try again later.",
+    "inviterEmailMissing": "Your account must have an email address to send invites."
+  }
+}

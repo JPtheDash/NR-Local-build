@@ -1,0 +1,31 @@
+{
+  "name": "@nr/migrations",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "migrate": "dotenvx run --ignore=MISSING_ENV_FILE -f ../../.env.development -f ../../.env -- tsx src/migrate.ts",
+    "migrate:test-data": "dotenvx run --ignore=MISSING_ENV_FILE -f ../../.env.test -f ../../.env -- tsx src/migrate.ts",
+    "migrate:prod-data": "dotenvx run --ignore=MISSING_ENV_FILE -f ../../.env.production -f ../../.env -- tsx src/migrate.ts",
+    "convert-taxonomy-csv": "tsx scripts/convert-taxonomy-csv.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@nr/wordpress-to-sanity": "workspace:*",
+    "@nr/sanity": "workspace:*",
+    "@nr/shared": "workspace:*",
+    "@sanity/client": "catalog:",
+    "@sanity/types": "catalog:",
+    "@t3-oss/env-core": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@dotenvx/dotenvx": "catalog:",
+    "@types/node": "catalog:",
+    "csv-parse": "^7.0.1",
+    "tsx": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

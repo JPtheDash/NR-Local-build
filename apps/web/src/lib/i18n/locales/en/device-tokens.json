@@ -1,0 +1,8 @@
+{
+  "errors": {
+    "validationError": "The request could not be validated.",
+    "unauthenticated": "You must be signed in to do that.",
+    "rateLimited": "Too many requests. Please try again later.",
+    "notConfigured": "This feature is not available right now."
+  }
+}

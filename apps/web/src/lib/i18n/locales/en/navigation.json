@@ -1,0 +1,42 @@
+{
+  "browseAllSections": {
+    "open": "Browse all sections",
+    "close": "Close browse all sections",
+    "openAria": "Browse all sections",
+    "closeAria": "Close browse all sections"
+  },
+  "mobileMenu": {
+    "open": "Open main menu",
+    "close": "Close main menu",
+    "panel": "Main menu"
+  },
+  "authors": {
+    "viewAll": "All Authors"
+  },
+  "search": {
+    "label": "Search",
+    "placeholder": "Search"
+  },
+  "account": {
+    "signIn": "Sign in",
+    "greeting": "Hi, {{name}}",
+    "accountAria": "Account",
+    "accountForAria": "Account for {{name}}",
+    "cartAria": "Go to cart",
+    "menuAria": "Account menu"
+  },
+  "featured": {
+    "heading": "Featured",
+    "magazineHeading": "The Magazine",
+    "readNow": "Read Now"
+  },
+  "primaryNav": {
+    "viewAll": "View all"
+  },
+  "mobileSections": {
+    "columnsHeading": "Columns"
+  },
+  "utilityNav": {
+    "aria": "Utility navigation"
+  }
+}

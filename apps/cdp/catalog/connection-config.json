@@ -1,0 +1,13 @@
+{
+  "track": {
+    "allowUnplannedEvents": "true",
+    "unplannedProperties": "forward",
+    "anyOtherViolation": "forward",
+    "propagateValidationErrors": "true"
+  },
+  "identify": {
+    "unplannedProperties": "forward",
+    "anyOtherViolation": "forward",
+    "propagateValidationErrors": "true"
+  }
+}

@@ -1,0 +1,1 @@
+export const MAX_FRIEND_INVITES_PER_REQUEST = 12;

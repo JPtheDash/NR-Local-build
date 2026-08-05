@@ -1,0 +1,130 @@
+import { defineType, defineField, defineArrayMember } from "sanity";
+
+export const events = defineType({
+  type: "document",
+  name: "events",
+  title: "Events",
+  fields: [
+    defineField({
+      type: "string",
+      name: "externalId",
+      title: "External Id",
+      description: "The ID in the events app",
+      validation: (e) => e.required(),
+    }),
+    defineField({
+      type: "string",
+      name: "externalSlug",
+      title: "External Slug",
+      description: "The slug in the events app",
+      validation: (e) => e.required(),
+    }),
+    defineField({
+      type: "string",
+      name: "name",
+      title: "Name",
+      description: "The event title",
+      validation: (e) => e.required(),
+    }),
+    defineField({ type: "text", name: "subtitle", title: "Subtitle" }),
+    defineField({
+      type: "text",
+      name: "description",
+      title: "Description",
+      description: "Called description_md in the events app",
+    }),
+    defineField({ type: "string", name: "location", title: "Location" }),
+    defineField({ type: "string", name: "venue", title: "Venue" }),
+    defineField({ type: "date", name: "startAt", title: "Start At" }),
+    defineField({ type: "date", name: "endAt", title: "End At" }),
+    defineField({
+      type: "boolean",
+      name: "isPublished",
+      title: "Is Published",
+    }),
+    defineField({
+      type: "date",
+      name: "registrationOpenAt",
+      title: "Registration Open At",
+    }),
+    defineField({
+      type: "date",
+      name: "registrationCloseAt",
+      title: "Registration Close At",
+    }),
+    defineField({
+      type: "string",
+      name: "allowedPaymentMethods",
+      title: "Allowed Payment Methods",
+    }),
+    defineField({
+      type: "text",
+      name: "eventEndedMessage",
+      title: "Event Ended Message",
+    }),
+    defineField({
+      type: "boolean",
+      name: "requiresApproval",
+      title: "Requires Approval",
+    }),
+    defineField({
+      type: "text",
+      name: "approvalEmailTemplate",
+      title: "Approval Email Template",
+    }),
+    defineField({ type: "string", name: "campaignId", title: "Campaign Id" }),
+    defineField({ type: "boolean", name: "isPublic", title: "Is Public" }),
+    defineField({ type: "string", name: "timeZone", title: "Timezone" }),
+    defineField({
+      type: "text",
+      name: "registrationFields",
+      title: "Registration Fields",
+    }),
+    defineField({ type: "string", name: "theme", title: "Theme" }),
+    defineField({ type: "text", name: "themeConfig", title: "Theme Config" }),
+    defineField({
+      type: "string",
+      name: "confirmationEmailSubject",
+      title: "Confirmation Email Subject",
+    }),
+    defineField({
+      type: "text",
+      name: "confirmationEmailBody",
+      title: "Confirmation Email Body",
+    }),
+    defineField({
+      type: "string",
+      name: "notificationEmail",
+      title: "Notification Email",
+    }),
+    defineField({
+      type: "boolean",
+      name: "hideModifyRegistrationLinks",
+      title: "Hide Modify Registration Links",
+    }),
+    defineField({
+      type: "array",
+      name: "registrationOptions",
+      title: "Registration Options",
+      of: [defineArrayMember({ type: "eventRegistrationOption" })],
+    }),
+    defineField({
+      type: "array",
+      name: "customRegistrationFields",
+      title: "Custom Registration Fields",
+      of: [defineArrayMember({ type: "eventRegistrationField" })],
+    }),
+    defineField({
+      type: "array",
+      name: "landingPageContent",
+      title: "Landing Page Content",
+      of: [defineArrayMember({ type: "eventLandingPageContent" })],
+    }),
+    defineField({
+      type: "array",
+      name: "confirmationEmailAttachments",
+      title: "Confirmation Email Attachments",
+      of: [defineArrayMember({ type: "eventConfirmationEmailAttachments" })],
+    }),
+  ],
+});

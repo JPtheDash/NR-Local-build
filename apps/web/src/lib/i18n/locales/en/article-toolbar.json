@@ -1,0 +1,27 @@
+{
+  "gift": "Gift",
+  "pdf": "PDF",
+  "readInApp": "Read in App",
+  "upgradeToListen": "Upgrade to Listen",
+  "saveArticle": "Save article",
+  "savedArticle": "Saved article",
+  "comments": "comments",
+  "errors": {
+    "articleGiftRequiresNrPlus": "An active NR Plus subscription is required to gift articles.",
+    "articleGiftQuotaExceeded": "You have reached the limit of 5 gifted articles this month.",
+    "articleGiftInvalidArticle": "This article can't be gifted right now.",
+    "pdfDownloadFailed": "Couldn't download the PDF. Please try again."
+  },
+  "giftDialog": {
+    "title": "Gift this article",
+    "description": "Share this article with a friend or family member — they can read it for free.",
+    "emailLabel": "Recipient's email",
+    "send": "Send gift",
+    "sending": "Sending…",
+    "cancel": "Cancel",
+    "successTitle": "Gift sent",
+    "successDescription": "We sent a gift link to {{email}}.",
+    "done": "Done",
+    "genericError": "Something went wrong. Please try again."
+  }
+}

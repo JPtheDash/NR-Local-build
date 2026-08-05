@@ -1,0 +1,10 @@
+{
+  "videoBadgeLabel": "Video, {{spokenDuration}}",
+  "audioBadgeLabel": "Audio, {{spokenDuration}}",
+  "durationHour_one": "{{count}} hour",
+  "durationHour_other": "{{count}} hours",
+  "durationMinute_one": "{{count}} minute",
+  "durationMinute_other": "{{count}} minutes",
+  "durationSecond_one": "{{count}} second",
+  "durationSecond_other": "{{count}} seconds"
+}

@@ -1,0 +1,11 @@
+{
+  "pageTitle": "Welcome to National Review",
+  "signingIn": "Signing you in…",
+  "expiredTitle": "Your sign-in link has expired",
+  "expiredDescription": "Enter the email address where you received your gift or subscription confirmation and we will send you a new sign-in link.",
+  "emailLabel": "Email*",
+  "resendButton": "Send sign-in link",
+  "resendSuccess": "Check your email for a new sign-in link.",
+  "resendError": "We couldn't send a sign-in link. Please try again.",
+  "genericError": "Something went wrong. Please try again."
+}

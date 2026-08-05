@@ -1,0 +1,13 @@
+{
+  "heading": "Make a donation",
+  "freeBookTitle": "Free book with a donation of $50 or more",
+  "amountsGroupLabel": "Donation amount",
+  "orSeparator": "or",
+  "inputPlaceholder": "Enter donation amount",
+  "inputClearLabel": "Clear donation amount",
+  "inputAriaLabel": "Custom donation amount in dollars",
+  "donateButton": "Donate",
+  "skipButton": "Skip",
+  "validationError": "Please enter a valid donation amount (numbers only)",
+  "legalText": "By purchasing, you agree to our <1>Terms of Sale</1>, <2>Terms of Service</2>, and <3>Privacy Policy</3>"
+}

@@ -1,0 +1,142 @@
+# Implemented via https://snyk.io/articles/defending-against-glassworm/
+# Glob broadened from '.cursor/skills/**/*' to '{.cursor,.claude}/skills/**/*'
+# so it covers both Cursor and Claude Code agent skills. (Tested: a generic
+# '**/skills/**/*' does NOT descend into dot-directories, so the dirs must be
+# named explicitly via brace expansion.)
+name: Unicode Security Scan
+
+on:
+  pull_request:
+  push:
+    branches: [main, develop]
+
+jobs:
+  scan-invisible-chars:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Scan for invisible Unicode attacks
+        id: scan
+        run: |
+          set +e
+          npx --yes anti-trojan-source --files='{.cursor,.claude}/skills/**/*' --json > scan-output.txt 2>npx-stderr.txt
+          EC=$?
+          echo "exit_code=$EC" >> $GITHUB_OUTPUT
+          cat scan-output.txt
+
+      - name: Comment PR with scan output
+        if: github.event_name == 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const marker = '<!-- unicode-security-scan -->';
+            const raw = fs.readFileSync('scan-output.txt', 'utf8').trim();
+            const ec = '${{ steps.scan.outputs.exit_code }}';
+
+            function formatBody() {
+              let data;
+              try {
+                data = raw ? JSON.parse(raw) : null;
+              } catch {
+                const status =
+                  ec === '0'
+                    ? '✅ No Unicode security issues detected'
+                    : '❌ Unicode security scan reported issues';
+                const extra = raw
+                  ? `\n\n<details><summary>Raw output</summary>\n\n\`\`\`\n${raw}\n\`\`\`\n\n</details>`
+                  : '';
+                return `${marker}\n## Unicode Security Scan\n\n${status}${extra}`;
+              }
+
+              const pass =
+                ec === '0' &&
+                (Array.isArray(data)
+                  ? data.length === 0
+                  : data &&
+                    typeof data === 'object' &&
+                    data.success === true);
+
+              if (pass) {
+                return `${marker}\n## Unicode Security Scan\n\n✅ No Unicode security issues detected`;
+              }
+
+              let detail = '';
+              if (
+                data &&
+                typeof data === 'object' &&
+                !Array.isArray(data) &&
+                typeof data.message === 'string' &&
+                data.success !== true
+              ) {
+                detail = `\n\n${data.message}`;
+              } else if (Array.isArray(data)) {
+                const blocks = [];
+                for (const entry of data) {
+                  if (!entry || typeof entry !== 'object') continue;
+                  if (entry.file && Array.isArray(entry.findings)) {
+                    const lines = [`**${entry.file}**`];
+                    for (const f of entry.findings) {
+                      const loc =
+                        f.line != null && f.column != null
+                          ? `Line ${f.line}, column ${f.column}`
+                          : f.line != null
+                            ? `Line ${f.line}`
+                            : '';
+                      const bits = [f.codePoint, f.name].filter(Boolean);
+                      const core = bits.join(' — ');
+                      lines.push(
+                        loc ? `- ${loc}: ${core}` : `- ${core}`,
+                      );
+                    }
+                    blocks.push(lines.join('\n'));
+                  }
+                }
+                if (blocks.length) detail = '\n\n' + blocks.join('\n\n');
+              }
+
+              return `${marker}\n## Unicode Security Scan\n\n❌ Unicode security scan reported issues${detail}`;
+            }
+
+            const body = formatBody();
+
+            const { data: comments } = await github.rest.issues.listComments({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+            });
+
+            const existing = comments.find(c => c.body && c.body.includes(marker));
+
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: existing.id,
+                body,
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                body,
+              });
+            }
+
+      - name: Fail on detection
+        if: steps.scan.outputs.exit_code != '0'
+        run: |
+          echo "::error::Invisible Unicode characters detected in source code"
+          echo "::error::This could indicate a Trojan Source or Glassworm-style attack"
+          echo "::error::To investigate, run 'npx anti-trojan-source --files='{.cursor,.claude}/skills/**/*' --json'"
+          exit 1

@@ -1,0 +1,24 @@
+{
+  "brandLabels": {
+    "visa": "Visa",
+    "mastercard": "Mastercard",
+    "amex": "American Express",
+    "discover": "Discover",
+    "applePay": "Apple Pay",
+    "googlePay": "Google Pay",
+    "paypal": "PayPal",
+    "amazonPay": "Amazon Pay"
+  },
+  "errors": {
+    "unauthenticated": "Sign in to continue.",
+    "notConfigured": "Billing is not configured.",
+    "threeDSecureRequired": "Additional authentication is required.",
+    "paymentRetryable": "Payment could not be processed. Please try again.",
+    "paymentDeclined": "Payment was declined.",
+    "notFound": "Resource not found.",
+    "validationError": "Invalid request.",
+    "invalidPaymentToken": "Payment token is invalid or expired.",
+    "rateLimited": "Too many requests. Please try again later.",
+    "internal": "Something went wrong. Please try again."
+  }
+}

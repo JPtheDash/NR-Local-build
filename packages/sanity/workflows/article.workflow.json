@@ -1,0 +1,100 @@
+{
+  "_id": "workflow.definition.article",
+  "_type": "workflow.definition",
+  "title": "Article workflow",
+  "slug": { "_type": "slug", "current": "article" },
+  "documentType": "article",
+  "forwardOnly": false,
+  "roles": [
+    {
+      "_type": "workflow.role",
+      "_key": "role-author",
+      "label": "Author",
+      "slug": { "_type": "slug", "current": "author" },
+      "projectRoles": ["contributor"]
+    },
+    {
+      "_type": "workflow.role",
+      "_key": "role-editor",
+      "label": "Editor",
+      "slug": { "_type": "slug", "current": "editor" },
+      "projectRoles": ["editor", "administrator"]
+    },
+    {
+      "_type": "workflow.role",
+      "_key": "role-producer",
+      "label": "Producer",
+      "slug": { "_type": "slug", "current": "producer" },
+      "projectRoles": ["editor"]
+    }
+  ],
+  "stages": [
+    {
+      "_type": "workflow.stage",
+      "_key": "stage-draft",
+      "label": "Draft",
+      "slug": { "_type": "slug", "current": "draft" },
+      "color": "#9CA3AF",
+      "icon": "pencil",
+      "enablePublishing": false,
+      "enableCompletionGating": false,
+      "allowedRoles": ["author", "editor"]
+    },
+    {
+      "_type": "workflow.stage",
+      "_key": "stage-review",
+      "label": "Review",
+      "slug": { "_type": "slug", "current": "review" },
+      "color": "#3B82F6",
+      "icon": "eye",
+      "enablePublishing": false,
+      "enableCompletionGating": false,
+      "allowedRoles": ["editor"]
+    },
+    {
+      "_type": "workflow.stage",
+      "_key": "stage-scheduled",
+      "label": "Scheduled",
+      "slug": { "_type": "slug", "current": "scheduled" },
+      "color": "#14B8A6",
+      "icon": "calendar-clock",
+      "enablePublishing": false,
+      "enableCompletionGating": false,
+      "allowedRoles": ["editor", "producer"]
+    },
+    {
+      "_type": "workflow.stage",
+      "_key": "stage-proof",
+      "label": "Proof",
+      "slug": { "_type": "slug", "current": "proof" },
+      "color": "#8B5CF6",
+      "icon": "spell-check",
+      "enablePublishing": false,
+      "enableCompletionGating": false,
+      "allowedRoles": ["editor"]
+    },
+    {
+      "_type": "workflow.stage",
+      "_key": "stage-final-production",
+      "label": "Ready for Final Production",
+      "slug": { "_type": "slug", "current": "final-production" },
+      "color": "#F59E0B",
+      "icon": "image",
+      "enablePublishing": true,
+      "enableCompletionGating": false,
+      "allowedRoles": ["producer", "editor"]
+    },
+    {
+      "_type": "workflow.stage",
+      "_key": "stage-published",
+      "label": "Published",
+      "slug": { "_type": "slug", "current": "published" },
+      "color": "#10B981",
+      "icon": "check-circle-2",
+      "enablePublishing": true,
+      "enableCompletionGating": false,
+      "allowedRoles": ["producer", "editor"]
+    }
+  ],
+  "offRamps": []
+}

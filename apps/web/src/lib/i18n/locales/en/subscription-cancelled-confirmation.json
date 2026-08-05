@@ -1,0 +1,12 @@
+{
+  "heading": "Subscription Cancelled",
+  "accessContinuesUntil": "Your Premium access continues until {{date}}.",
+  "summaryHeading": "Cancellation Summary",
+  "plan": "Plan",
+  "accessUntil": "Access until",
+  "finalCharge": "Final charge",
+  "reactivation": "Reactivation",
+  "confirmationSent": "A confirmation has been sent to <email />. Your reading history and bookmarks are preserved if you ever return.",
+  "backToDashboard": "Back to Dashboard",
+  "reactivate": "Reactivate"
+}

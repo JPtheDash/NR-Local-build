@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "./ds.css";
+
+@import "./ds-typography-utils-custom.css";
+@import "./ds-grid-custom.css";
+@import "./ds-utilities.css";
+@import "./ds-animations.css";
+@import "./ds-typography-custom.css";
+@import "./viafoura.css";
+
+/* Configure content scanning for Tailwind */
+@source "./**/*.{js,jsx,ts,tsx,mdx}";
+@source "../components/**/*.{js,jsx,ts,tsx}";

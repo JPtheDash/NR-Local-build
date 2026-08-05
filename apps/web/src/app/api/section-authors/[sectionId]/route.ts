@@ -1,0 +1,38 @@
+import { getT, initServerI18next } from "next-i18next/server";
+import { NextResponse } from "next/server";
+import type { NextRequest } from "next/server";
+import { z } from "zod";
+
+import { apiError } from "@/lib/api/error";
+import i18nConfig from "@/lib/i18n/config";
+import { fetchSectionAuthorsPage } from "@/lib/section-authors/section-authors";
+
+initServerI18next(i18nConfig);
+
+const sectionIdSchema = z.string().min(1).max(200);
+
+const requestSchema = z.object({
+  page: z.coerce.number().int().min(0).max(500).default(0),
+});
+
+export async function GET(
+  request: NextRequest,
+  { params }: { params: Promise<{ sectionId: string }> },
+) {
+  const { t } = await getT("content-listing", { lng: "en" });
+
+  const { sectionId: rawSectionId } = await params;
+  const sectionId = sectionIdSchema.safeParse(rawSectionId);
+  const parsed = requestSchema.safeParse(
+    Object.fromEntries(request.nextUrl.searchParams),
+  );
+  if (!sectionId.success || !parsed.success) {
+    return apiError("VALIDATION_ERROR", t("errors.validationError"), 400, {
+      ...(parsed.success ? {} : { issues: z.treeifyError(parsed.error) }),
+    });
+  }
+
+  return NextResponse.json(
+    await fetchSectionAuthorsPage(sectionId.data, parsed.data.page),
+  );
+}

@@ -1,0 +1,48 @@
+# Template for terraform/envs/<env>.tfvars (copy to dev.tfvars / prod.tfvars and
+# fill in). Both environments use the SAME keys with environment-specific values.
+# Real files (envs/*.tfvars) are gitignored — CI reassembles them from SSM
+# Parameter Store (/cdp-config/<env>/tfvars/<variable_name>).
+#
+# Four values are NOT kept in tfvars; they live in their own SSM parameters and
+# reach Terraform as TF_VAR_* environment variables (CI does this automatically):
+#
+#   export TF_VAR_snowflake_cdp_private_key="$(aws ssm get-parameter \
+#     --region us-east-1 --name /cdp-config/dev/snowflake-private-key \
+#     --with-decryption --query Parameter.Value --output text)"
+#   export TF_VAR_web_app_base_url=...          # /cdp-config/<env>/web-app-base-url
+#   export TF_VAR_cdp_content_relay_secret=...  # /cdp-config/<env>/cdp-content-relay-secret
+#   export TF_VAR_vercel_auth_bypass=...        # /cdp-config/<env>/vercel-auth-bypass
+
+# --- Sanity webhook destination ---
+sanity_project_id  = "<sanity project id>"
+sanity_dataset     = "production" # dev should use a separate dataset
+sanity_write_token = "<sanity write token>"
+
+# --- Postgres mirror webhook destination ---
+cdp_mirror_url           = "https://<env nri-events host>/api/internal/event-mirror"
+cdp_mirror_shared_secret = "<shared secret; must match the app's CDP_MIRROR_SHARED_SECRET>"
+
+# --- Virtuous CRM webhook destination (registration import) ---
+virtuous_api_key = "<Virtuous API key; static 15-year bearer>"
+# optional override: virtuous_api_base_url (default https://api.virtuoussoftware.com)
+
+# --- Snowflake CDP warehouse ---
+snowflake_cdp_account   = "<account>"
+snowflake_cdp_database  = "<database>"
+snowflake_cdp_warehouse = "RUDDER_WAREHOUSE"
+snowflake_cdp_user      = "<user>"
+snowflake_cdp_role      = "<role>"
+snowflake_cdp_namespace = "RUDDER_DATA"
+# optional overrides: snowflake_cdp_sync_frequency (1440), snowflake_cdp_sync_start_at (15:45)
+
+# --- Clerk Snowflake warehouse (Clerk auth events) ---
+# Reuses every snowflake_cdp_* connection detail; only the schema differs. Dev and
+# prod share one Snowflake account+database, so this MUST differ between them
+# (prod: CLERK_DATA, dev: CLERK_DATA_STAGING) to avoid writing to the same schema.
+clerk_snowflake_namespace = "CLERK_DATA_STAGING"
+
+# --- Web SDK Snowflake warehouse (browser analytics from the JavaScript SDK) ---
+# Reuses every snowflake_cdp_* connection detail; only the schema differs. Dev and
+# prod share one Snowflake account+database, so this MUST differ between them
+# (prod: WEB_APP_SDK, dev: WEB_APP_SDK_STAGING) to avoid writing to the same schema.
+web_sdk_snowflake_namespace = "WEB_APP_SDK_STAGING"

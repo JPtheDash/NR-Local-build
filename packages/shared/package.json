@@ -1,0 +1,54 @@
+{
+  "name": "@nr/shared",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./embed": "./src/embed.ts",
+    "./flat-map-defined": "./src/flat-map-defined.ts",
+    "./is-record": "./src/is-record.ts",
+    "./trim-to-optional": "./src/trim-to-optional.ts",
+    "./env/algolia": "./src/env/algolia.ts",
+    "./env/apple-news": "./src/env/apple-news.ts",
+    "./env/application": "./src/env/application.ts",
+    "./env/clerk": "./src/env/clerk.ts",
+    "./env/customerio": "./src/env/customerio.ts",
+    "./env/freestar": "./src/env/freestar.ts",
+    "./env/migration": "./src/env/migration.ts",
+    "./env/migration-mysql": "./src/env/migration-mysql.ts",
+    "./env/on-validation-error": "./src/env/on-validation-error.ts",
+    "./env/recombee": "./src/env/recombee.ts",
+    "./env/recurly": "./src/env/recurly.ts",
+    "./env/rudderstack": "./src/env/rudderstack.ts",
+    "./env/sanity": "./src/env/sanity.ts",
+    "./env/slack": "./src/env/slack.ts",
+    "./env/valkey": "./src/env/valkey.ts",
+    "./env/workflow": "./src/env/workflow.ts",
+    "./newsletter-ids": "./src/newsletter-ids.ts",
+    "./media-duration": "./src/media-duration.ts",
+    "./oembed-providers": "./src/oembed-providers.ts",
+    "./redirect": "./src/redirect.ts",
+    "./supported-platforms": "./src/supported-platforms.ts",
+    "./validation": "./src/validation.ts",
+    "./video-embed": "./src/video-embed.ts",
+    "./video-orientation": "./src/video-orientation.ts",
+    "./date": "./src/date.ts"
+  },
+  "scripts": {
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@t3-oss/env-core": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@nr/eslint-config": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

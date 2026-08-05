@@ -1,0 +1,78 @@
+{
+  "name": "national-review",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm typegen && pnpm --filter web dev",
+    "dev:test-data": "pnpm typegen && pnpm --filter web dev:test-data",
+    "dev:prod-data": "pnpm typegen && pnpm --filter web dev:prod-data",
+    "build": "pnpm -r --parallel build",
+    "build:test-data": "pnpm typegen && pnpm --filter web build:test-data",
+    "start": "pnpm --filter web start",
+    "lint": "pnpm -r --parallel lint",
+    "lint:fix": "pnpm -r --parallel lint:fix",
+    "typecheck": "pnpm -r --parallel typecheck",
+    "format": "prettier --ignore-unknown --check .",
+    "format:fix": "prettier --ignore-unknown --write .",
+    "prepare": "husky",
+    "storybook": "pnpm --filter web storybook",
+    "build-storybook": "pnpm --filter web build-storybook",
+    "test": "pnpm -r --parallel test",
+    "test:watch": "pnpm --filter web test:watch",
+    "test:coverage": "pnpm --filter web test:coverage",
+    "e2e": "pnpm --filter web e2e",
+    "e2e:ui": "pnpm --filter web e2e:ui",
+    "e2e:show-report": "pnpm --filter web e2e:show-report",
+    "typegen": "pnpm --filter @nr/sanity typegen",
+    "next-typegen": "pnpm --filter web next-typegen",
+    "migrate": "pnpm --filter @nr/migrations migrate",
+    "migrate:test-data": "pnpm --filter @nr/migrations migrate:test-data",
+    "migrate:prod-data": "pnpm --filter @nr/migrations migrate:prod-data",
+    "recombee:sync-properties": "pnpm --filter recombee sync-properties",
+    "algolia:configure-articles": "pnpm --filter algolia-scripts configure:articles",
+    "algolia:configure-articles:test-data": "pnpm --filter algolia-scripts configure:articles:test-data",
+    "algolia:configure-articles:prod-data": "pnpm --filter algolia-scripts configure:articles:prod-data",
+    "algolia:reindex-articles": "pnpm --filter algolia-scripts reindex:articles",
+    "algolia:reindex-articles:test-data": "pnpm --filter algolia-scripts reindex:articles:test-data",
+    "algolia:reindex-articles:prod-data": "pnpm --filter algolia-scripts reindex:articles:prod-data"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^17.2.0",
+    "prettier": "3.9.5",
+    "prettier-plugin-tailwindcss": "^0.8.1"
+  },
+  "packageManager": "pnpm@11.1.1",
+  "lint-staged": {
+    "*": [
+      "pnpm format:fix"
+    ],
+    "apps/web/**/*.{ts,tsx,mjs,js,jsx}": [
+      "pnpm --filter web lint --max-warnings 0 --no-warn-ignored"
+    ],
+    "apps/algolia-scripts/**/*.{ts,mjs,js,cjs}": [
+      "pnpm --filter algolia-scripts lint --max-warnings 0 --no-warn-ignored"
+    ],
+    "apps/cdp/**/*.{ts,mjs,js,cjs}": [
+      "pnpm --filter cdp lint --max-warnings 0 --no-warn-ignored"
+    ],
+    "apps/recombee/**/*.{ts,mjs,js,cjs}": [
+      "pnpm --filter recombee lint --max-warnings 0 --no-warn-ignored"
+    ],
+    "packages/algolia/**/*.{ts,mjs,js,cjs}": [
+      "pnpm --filter @nr/algolia lint --max-warnings 0 --no-warn-ignored"
+    ],
+    "packages/recombee/**/*.{ts,mjs,js,cjs}": [
+      "pnpm --filter @nr/recombee lint --max-warnings 0 --no-warn-ignored"
+    ],
+    "packages/sanity/**/*.{ts,tsx,mjs,js,cjs}": [
+      "pnpm --filter @nr/sanity lint --max-warnings 0 --no-warn-ignored"
+    ],
+    "packages/shared/**/*.{ts,mjs,js,cjs}": [
+      "pnpm --filter @nr/shared lint --max-warnings 0 --no-warn-ignored"
+    ],
+    "packages/eslint-config/**/*.{ts,mjs,js,cjs}": [
+      "pnpm --filter @nr/eslint-config lint --max-warnings 0 --no-warn-ignored"
+    ]
+  }
+}

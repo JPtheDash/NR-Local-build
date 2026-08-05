@@ -1,0 +1,9 @@
+{
+  "defaultFeaturedHeader": "Featured",
+  "defaultSocialHeader": "From Social",
+  "defaultMediaHeader": "More from {{name}}",
+  "defaultStoriesHeader": "Stories",
+  "defaultVoicesHeader": "Our Voices",
+  "podcastFallbackEyebrow": "Podcast",
+  "videoFallbackEyebrow": "Video"
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nationalreview.app",
+      "sha256_cert_fingerprints": [
+        "1D:03:8F:3F:08:08:BA:0C:F7:CC:BF:28:40:AE:2D:7D:57:C3:A0:B0:12:AE:C9:FF:10:83:20:B8:F9:1D:F9:D8"
+      ]
+    }
+  }
+]

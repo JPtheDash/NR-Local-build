@@ -1,0 +1,16 @@
+{
+  "accountSummary": "Account Summary",
+  "savedArticles": "Saved Articles",
+  "manageProfile": "Manage Profile",
+  "manageSubscription": "Manage Subscription",
+  "managePersonalization": "Manage Personalization",
+  "giveAGift": "Give a Gift",
+  "reportMissingIssue": "Report Missing Issue",
+  "faq": "FAQ",
+  "contactCustomerService": "Contact Customer Service",
+  "logOut": "Log Out",
+  "memberSince": "Member since {{date}}",
+  "menuAria": "Account menu",
+  "openMenuAria": "Open account menu",
+  "closeMenuAria": "Close account menu"
+}

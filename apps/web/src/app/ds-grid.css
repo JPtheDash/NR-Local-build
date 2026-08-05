@@ -1,0 +1,25 @@
+/* WARNING: THIS FILE IS AUTO-GENERATED. DO NOT EDIT IT DIRECTLY.
+ * ANY CHANGES MADE TO THIS FILE WILL BE OVERWRITTEN!
+ */
+
+@theme inline {
+  /* breakpoints (from tokens/Grid.*.json) */
+  --breakpoint-sm: 20rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 90rem;
+}
+
+:root {
+  --grid-gutter: clamp(
+    var(--spacing-4),
+    0.6429rem + 1.7857dvi,
+    var(--spacing-9)
+  );
+  --grid-margin: clamp(var(--spacing-5), 0.4286rem + 4.1071dvi, 4.125rem);
+  --grid-vertical-spacing: clamp(
+    var(--spacing-6),
+    1.0455rem + 2.2727dvi,
+    var(--spacing-10)
+  );
+}

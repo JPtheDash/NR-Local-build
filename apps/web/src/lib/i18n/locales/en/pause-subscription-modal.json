@@ -1,0 +1,10 @@
+{
+  "title": "Pause your subscription",
+  "description": "Your access continues through the end of your current billing period. Select a pause duration.",
+  "durationLabel_one": "{{count}} month",
+  "durationLabel_other": "{{count}} months",
+  "durationGroupLabel": "Pause duration",
+  "confirmPause": "Confirm Pause",
+  "neverMind": "Never mind",
+  "closeLabel": "Close"
+}

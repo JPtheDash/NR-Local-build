@@ -1,0 +1,10 @@
+{
+  "playVideo": "Play video",
+  "playVideoWithTitle": "Play video: {{title}}",
+  "pauseVideo": "Pause video",
+  "togglePlayback": "Play or pause video",
+  "muteVideo": "Mute video",
+  "unmuteVideo": "Unmute video",
+  "seekProgress": "Seek video progress",
+  "videoFrameTitle": "Video player"
+}

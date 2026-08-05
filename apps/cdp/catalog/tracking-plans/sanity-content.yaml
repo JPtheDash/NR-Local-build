@@ -1,0 +1,39 @@
+# Tracking plan for the "Sanity Content" HTTP source.
+#
+# Validation stance: STRICT everywhere (additional_properties: false) — unlike
+# nri-events there are no raw DB rows riding along; the whole payload is a
+# five-field envelope owned by the GROQ projection on the Sanity webhook, so
+# any new key is a deliberate contract change that lands here first.
+#
+# How this plan reaches the source: catalog/sync.sh links every plan in the
+# LINKS list to its source through the Data Catalog API (rudder-cli cannot
+# manage HTTP sources) using the violation settings in connection-config.json.
+version: rudder/v1
+kind: tracking-plan
+metadata:
+  name: sanity-content-tracking-plan
+spec:
+  id: sanity_content
+  display_name: Sanity Content
+  description: >-
+    Contract for the thin change events the Sanity webhook emits to the Sanity
+    Content HTTP source. Consumers are the content relay endpoints (Recombee
+    today), which re-fetch the document from Sanity on delivery.
+  rules:
+    # 'Article Changed' — delete carries the same envelope as upsert (the slug
+    # may be absent if the document never had one).
+    - id: article_changed_rule
+      type: event_rule
+      event: "#event:article_changed"
+      additional_properties: false
+      properties:
+        - property: "#property:article_id"
+          required: true
+        - property: "#property:operation"
+          required: true
+        - property: "#property:content_document_type"
+          required: false
+        - property: "#property:article_slug"
+          required: false
+        - property: "#property:article_updated_at"
+          required: true

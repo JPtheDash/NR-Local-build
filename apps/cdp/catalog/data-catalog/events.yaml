@@ -1,0 +1,32 @@
+# Event definitions for the NRI Events data catalog.
+#
+# These are the two track events nri-events emits (lib/cdp/events.ts) plus the
+# identify it pairs with a registration. Event `name` is the literal event name
+# on the wire; `id` is referenced from tracking-plans/nri-events.yaml as
+# "#event:<id>". An identify has no name by definition — the spec rejects one.
+version: rudder/v1
+kind: events
+metadata:
+  name: nri-events-events
+spec:
+  events:
+    - id: event_changed
+      event_type: track
+      name: Event Changed
+      description: >-
+        The full event aggregate (entity/state), emitted on every event
+        create/update/delete in nri-events. Fans out to Sanity, the Postgres
+        mirror, and the warehouses; each destination's transform reshapes the
+        raw aggregate.
+    - id: event_registration
+      event_type: track
+      name: Event Registration
+      description: >-
+        A registrant's link to an event (behavioral), emitted on registration
+        create/update/status-change/delete. Carries the raw registration row for
+        the mirror and, once approved, the self-contained virtuous import block.
+    - id: registrant_identified
+      event_type: identify
+      description: >-
+        Person identity for a registrant, keyed on normalized email (the
+        cross-source join key). Sent alongside every Event Registration upsert.

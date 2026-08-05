@@ -1,0 +1,34 @@
+{
+  "title": "Your PDF article bundle",
+  "description": "A personalized collection of archival articles you haven't read, picked for the authors and topics you follow. Buy it once and keep it forever as a PDF.",
+  "articleCount_one": "{{count}} article",
+  "articleCount_other": "{{count}} articles",
+  "empty": "We couldn't put a bundle together for you right now. Check back soon.",
+  "eligibility": {
+    "checking": "Checking your saved payment methods…",
+    "addPaymentMethod": "Add a payment method to your account to buy this bundle with one click."
+  },
+  "cta": {
+    "buy": "Buy as PDF",
+    "preparing": "Preparing your order…"
+  },
+  "confirm": {
+    "title": "Confirm your purchase",
+    "total": "Total",
+    "chargedTo": "Charged to {{label}}",
+    "cardEndingIn": "{{brand}} ending in {{last4}}",
+    "confirm": "Confirm purchase",
+    "processing": "Processing…",
+    "cancel": "Cancel"
+  },
+  "success": {
+    "title": "Your bundle is ready",
+    "description": "We've emailed you a download link, and you can download it right now.",
+    "download": "Download your PDF"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "threeDSecure": "Your bank requires extra verification for this card, which one-click checkout doesn't support yet. Please use another payment method.",
+    "paymentDeclined": "Your payment was declined. Please use another payment method."
+  }
+}

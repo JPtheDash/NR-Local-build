@@ -1,0 +1,7 @@
+pnpm-lock.yaml
+node_modules
+.next
+.git
+next-env.d.ts
+public
+.claude/worktrees

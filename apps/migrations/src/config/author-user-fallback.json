@@ -1,0 +1,764 @@
+[
+  {
+    "slug": "aanthony",
+    "firstName": "Abigail",
+    "lastName": "Anthony",
+    "displayNameByline": "aanthony"
+  },
+  {
+    "slug": "ablaff",
+    "firstName": "Ari",
+    "lastName": "Blaff",
+    "displayNameByline": "Ari Blaff"
+  },
+  {
+    "slug": "adesanctis",
+    "firstName": "Alexandra",
+    "lastName": "DeSanctis",
+    "displayNameByline": "Alexandra DeSanctis"
+  },
+  {
+    "slug": "afahlberg",
+    "firstName": "Audrey",
+    "lastName": "Fahlberg",
+    "displayNameByline": "Audrey Fahlberg"
+  },
+  {
+    "slug": "andrew-mccarthy",
+    "firstName": "Andrew",
+    "lastName": "McCarthy",
+    "displayNameByline": "Andrew McCarthy"
+  },
+  {
+    "slug": "aravin",
+    "firstName": "Aron",
+    "lastName": "Ravin",
+    "displayNameByline": "Aron Ravin"
+  },
+  {
+    "slug": "arebucci",
+    "firstName": "Alessandro",
+    "lastName": "Rebucci",
+    "displayNameByline": "Alessandro Rebucci"
+  },
+  {
+    "slug": "aroy",
+    "firstName": "Avik",
+    "lastName": "Roy",
+    "displayNameByline": "Avik Roy"
+  },
+  {
+    "slug": "asingh",
+    "firstName": "Arjun",
+    "lastName": "Singh",
+    "displayNameByline": "Arjun Singh"
+  },
+  {
+    "slug": "astuttaford",
+    "firstName": "Andrew",
+    "lastName": "Stuttaford",
+    "displayNameByline": "Andrew Stuttaford"
+  },
+  {
+    "slug": "awelz",
+    "firstName": "Alexander",
+    "lastName": "Welz",
+    "displayNameByline": "Alex Welz"
+  },
+  {
+    "slug": "bbernstein",
+    "firstName": "Brittany",
+    "lastName": "Bernstein",
+    "displayNameByline": "Brittany Bernstein"
+  },
+  {
+    "slug": "bmiller",
+    "firstName": "Bobby",
+    "lastName": "Miller",
+    "displayNameByline": "Bobby Miller"
+  },
+  {
+    "slug": "cdowney",
+    "firstName": "Caroline",
+    "lastName": "Downey",
+    "displayNameByline": "Caroline Downey"
+  },
+  {
+    "slug": "chajjar",
+    "firstName": "Carine",
+    "lastName": "Hajjar",
+    "displayNameByline": "Carine Hajjar"
+  },
+  {
+    "slug": "charles-cooke",
+    "firstName": "Charles",
+    "lastName": "Cooke",
+    "displayNameByline": "Charles Cooke"
+  },
+  {
+    "slug": "childitch",
+    "firstName": "Cameron",
+    "lastName": "Hilditch",
+    "displayNameByline": "Cameron Hilditch"
+  },
+  {
+    "slug": "chilu",
+    "firstName": "Charles",
+    "lastName": "Hilu",
+    "displayNameByline": "Charles Hilu"
+  },
+  {
+    "slug": "chris-mcevoy",
+    "firstName": "Chris",
+    "lastName": "McEvoy",
+    "displayNameByline": "Chris McEvoy"
+  },
+  {
+    "slug": "clukas",
+    "firstName": "Carrie",
+    "lastName": "Lukas",
+    "displayNameByline": "Carrie Lukas"
+  },
+  {
+    "slug": "crapp",
+    "firstName": "Christopher",
+    "lastName": "Rapp",
+    "displayNameByline": "Christopher Rapp"
+  },
+  {
+    "slug": "cseverino",
+    "firstName": "Frank",
+    "lastName": "Scaturro",
+    "displayNameByline": "Carrie Severino"
+  },
+  {
+    "slug": "cthompson",
+    "firstName": "Claude",
+    "lastName": "Thompson",
+    "displayNameByline": "Claude Thompson"
+  },
+  {
+    "slug": "dfrench",
+    "firstName": "David",
+    "lastName": "French",
+    "displayNameByline": "David French"
+  },
+  {
+    "slug": "dglebova",
+    "firstName": "Diana",
+    "lastName": "Glebova",
+    "displayNameByline": "Diana Glebova"
+  },
+  {
+    "slug": "dharsanyi",
+    "firstName": "David",
+    "lastName": "Harsanyi",
+    "displayNameByline": "David Harsanyi"
+  },
+  {
+    "slug": "dmclaughlin",
+    "firstName": "Dan",
+    "lastName": "McLaughlin",
+    "displayNameByline": "Dan McLaughlin"
+  },
+  {
+    "slug": "dpino",
+    "firstName": "Dominic",
+    "lastName": "Pino",
+    "displayNameByline": "Dominic Pino"
+  },
+  {
+    "slug": "dtenreiro",
+    "firstName": "Daniel",
+    "lastName": "Tenreiro",
+    "displayNameByline": "Daniel Tenreiro"
+  },
+  {
+    "slug": "dwitt",
+    "firstName": "Debby",
+    "lastName": "Witt",
+    "displayNameByline": "Debby Witt"
+  },
+  {
+    "slug": "dzimmermann",
+    "firstName": "David",
+    "lastName": "Zimmermann",
+    "displayNameByline": "David Zimmermann"
+  },
+  {
+    "slug": "emyers",
+    "firstName": "Evan",
+    "lastName": "Myers",
+    "displayNameByline": "Evan Myers"
+  },
+  {
+    "slug": "epinto",
+    "firstName": "Edward",
+    "lastName": "Pinto",
+    "displayNameByline": "Edward Pinto"
+  },
+  {
+    "slug": "ewhelan",
+    "firstName": "Martin",
+    "lastName": "Whelan",
+    "displayNameByline": "Ed Whelan"
+  },
+  {
+    "slug": "fschwarz",
+    "firstName": "Fred",
+    "lastName": "Schwarz",
+    "displayNameByline": "Fred Schwarz"
+  },
+  {
+    "slug": "gleef",
+    "firstName": "George",
+    "lastName": "Leef",
+    "displayNameByline": "George Leef"
+  },
+  {
+    "slug": "holsen",
+    "firstName": "Henry",
+    "lastName": "Olsen",
+    "displayNameByline": "Henry Olsen"
+  },
+  {
+    "slug": "imurray",
+    "firstName": "Iain",
+    "lastName": "Murray",
+    "displayNameByline": "Iain Murray"
+  },
+  {
+    "slug": "ischorr",
+    "firstName": "Isaac",
+    "lastName": "Schorr",
+    "displayNameByline": "Isaac Schorr"
+  },
+  {
+    "slug": "jadler",
+    "firstName": "Jonathan",
+    "lastName": "Adler",
+    "displayNameByline": "Jonathan Adler"
+  },
+  {
+    "slug": "jason-steorts",
+    "firstName": "Jason",
+    "lastName": "Steorts",
+    "displayNameByline": "Jason Steorts"
+  },
+  {
+    "slug": "jberger",
+    "firstName": "Judson",
+    "lastName": "Berger",
+    "displayNameByline": "Judson Berger"
+  },
+  {
+    "slug": "jbutler",
+    "firstName": "Jack",
+    "lastName": "Butler",
+    "displayNameByline": "Jack Butler"
+  },
+  {
+    "slug": "jcarl",
+    "firstName": "Jeremy",
+    "lastName": "Carl",
+    "displayNameByline": "Jeremy Carl"
+  },
+  {
+    "slug": "jcrowe",
+    "firstName": "Jack",
+    "lastName": "Crowe",
+    "displayNameByline": "Jack Crowe"
+  },
+  {
+    "slug": "jevans",
+    "firstName": "Jessica",
+    "lastName": "Evans",
+    "displayNameByline": "Jessica Hornik Evans"
+  },
+  {
+    "slug": "jfowler",
+    "firstName": "Jack",
+    "lastName": "Fowler",
+    "displayNameByline": "Jack Fowler"
+  },
+  {
+    "slug": "jfund",
+    "firstName": "John",
+    "lastName": "Fund",
+    "displayNameByline": "John Fund"
+  },
+  {
+    "slug": "jgeraghty",
+    "firstName": "Jim",
+    "lastName": "Geraghty",
+    "displayNameByline": "Jim Geraghty"
+  },
+  {
+    "slug": "jgoldberg",
+    "firstName": "Jonah",
+    "lastName": "Goldberg",
+    "displayNameByline": "Jonah Goldberg"
+  },
+  {
+    "slug": "jhirschauer",
+    "firstName": "John",
+    "lastName": "Hirschauer",
+    "displayNameByline": "John Hirschauer"
+  },
+  {
+    "slug": "jhood",
+    "firstName": "John",
+    "lastName": "Hood",
+    "displayNameByline": "John Hood"
+  },
+  {
+    "slug": "jkhan",
+    "firstName": "Jibran",
+    "lastName": "Khan",
+    "displayNameByline": "Jibran Khan"
+  },
+  {
+    "slug": "jloftus",
+    "firstName": "John",
+    "lastName": "Loftus",
+    "displayNameByline": "John Loftus"
+  },
+  {
+    "slug": "jmiller",
+    "firstName": "John",
+    "lastName": "Miller",
+    "displayNameByline": "John J. Miller"
+  },
+  {
+    "slug": "jnoonan",
+    "firstName": "John",
+    "lastName": "Noonan",
+    "displayNameByline": "John Noonan"
+  },
+  {
+    "slug": "jnordlinger",
+    "firstName": "Heather",
+    "lastName": "Wolf",
+    "displayNameByline": "Heather Wolf"
+  },
+  {
+    "slug": "johnmccormack",
+    "firstName": "John",
+    "lastName": "McCormack",
+    "displayNameByline": "John McCormack"
+  },
+  {
+    "slug": "jos",
+    "firstName": "John",
+    "lastName": "O'Sullivan",
+    "displayNameByline": "John O'Sullivan"
+  },
+  {
+    "slug": "jquinn",
+    "firstName": "Jimmy",
+    "lastName": "Quinn",
+    "displayNameByline": "Jimmy Quinn"
+  },
+  {
+    "slug": "jwolfsohn",
+    "firstName": "Jack",
+    "lastName": "Wolfsohn",
+    "displayNameByline": "Jack Wolfsohn"
+  },
+  {
+    "slug": "kbartsch",
+    "firstName": "Kayla",
+    "lastName": "Bartsch",
+    "displayNameByline": "Kayla Bartsch"
+  },
+  {
+    "slug": "kdwilliamson",
+    "firstName": "Kevin",
+    "lastName": "Williamson",
+    "displayNameByline": "Kevin Williamson"
+  },
+  {
+    "slug": "khowell",
+    "firstName": "Katherine",
+    "lastName": "Howell",
+    "displayNameByline": "Katherine Howell"
+  },
+  {
+    "slug": "kjlopez",
+    "firstName": "Kathryn Jean",
+    "lastName": "Lopez",
+    "displayNameByline": "Kathryn Jean Lopez"
+  },
+  {
+    "slug": "ksmith",
+    "firstName": "Kyle",
+    "lastName": "Smith",
+    "displayNameByline": "Kyle Smith"
+  },
+  {
+    "slug": "label",
+    "firstName": "Luther",
+    "lastName": "Ray Abel",
+    "displayNameByline": "Luther Ray Abel"
+  },
+  {
+    "slug": "lwarner",
+    "firstName": "Liam",
+    "lastName": "Warner",
+    "displayNameByline": "Liam Warner"
+  },
+  {
+    "slug": "mark-wright",
+    "firstName": "Mark",
+    "lastName": "Wright",
+    "displayNameByline": "Mark Wright"
+  },
+  {
+    "slug": "mauslin",
+    "firstName": "Michael",
+    "lastName": "Auslin",
+    "displayNameByline": "Michael Auslin"
+  },
+  {
+    "slug": "mcharen",
+    "firstName": "Mona",
+    "lastName": "Charen",
+    "displayNameByline": "Mona Charen"
+  },
+  {
+    "slug": "mdougherty",
+    "firstName": "Michael Brendan",
+    "lastName": "Dougherty",
+    "displayNameByline": "Michael Brendan Dougherty"
+  },
+  {
+    "slug": "mfranck",
+    "firstName": "Matthew",
+    "lastName": "Franck",
+    "displayNameByline": "Matthew Franck"
+  },
+  {
+    "slug": "mike-potemra",
+    "firstName": "Mike",
+    "lastName": "Potemra",
+    "displayNameByline": "Mike Potemra"
+  },
+  {
+    "slug": "mkearns",
+    "firstName": "Madeleine",
+    "lastName": "Kearns",
+    "displayNameByline": "Madeleine Kearns"
+  },
+  {
+    "slug": "mkrikorian",
+    "firstName": "Mark",
+    "lastName": "Krikorian",
+    "displayNameByline": "Mark Krikorian"
+  },
+  {
+    "slug": "mloyola",
+    "firstName": "Mario",
+    "lastName": "Loyola",
+    "displayNameByline": "Mario Loyola"
+  },
+  {
+    "slug": "mmcardle",
+    "firstName": "Mairead",
+    "lastName": "McArdle",
+    "displayNameByline": "Mairead McArdle"
+  },
+  {
+    "slug": "mpowell",
+    "firstName": "Molly",
+    "lastName": "Powell",
+    "displayNameByline": "Molly Powell"
+  },
+  {
+    "slug": "mrstrain",
+    "firstName": "Michael",
+    "lastName": "Strain",
+    "displayNameByline": "Michael R. Strain"
+  },
+  {
+    "slug": "msafi",
+    "firstName": "Marlo",
+    "lastName": "Safi",
+    "displayNameByline": "Marlo Safi"
+  },
+  {
+    "slug": "mspaulsen",
+    "firstName": "Michael Stokes",
+    "lastName": "Paulsen",
+    "displayNameByline": "Michael Stokes Paulsen"
+  },
+  {
+    "slug": "mspencer",
+    "firstName": "Mary",
+    "lastName": "Spencer",
+    "displayNameByline": "Mary Spencer"
+  },
+  {
+    "slug": "mxwilson",
+    "firstName": "Matthew X.",
+    "lastName": "Wilson",
+    "displayNameByline": "Matthew X. Wilson"
+  },
+  {
+    "slug": "nbrown",
+    "firstName": "Nat",
+    "lastName": "Brown",
+    "displayNameByline": "Nat Brown"
+  },
+  {
+    "slug": "nehrenreich",
+    "firstName": "Natan",
+    "lastName": "Ehrenreich",
+    "displayNameByline": "Natan Ehrenreich"
+  },
+  {
+    "slug": "nfrankovich",
+    "firstName": "Nicholas",
+    "lastName": "Frankovich",
+    "displayNameByline": "Nicholas Frankovich"
+  },
+  {
+    "slug": "nfreeman",
+    "firstName": "Neal",
+    "lastName": "Freeman",
+    "displayNameByline": "Neal Freeman"
+  },
+  {
+    "slug": "nhochman",
+    "firstName": "Nate",
+    "lastName": "Hochman",
+    "displayNameByline": "Nate Hochman"
+  },
+  {
+    "slug": "nrstaff",
+    "firstName": null,
+    "lastName": null,
+    "displayNameByline": "NR Staff"
+  },
+  {
+    "slug": "ntomaino",
+    "firstName": "Nick",
+    "lastName": "Tomaino",
+    "displayNameByline": "Nick Tomaino"
+  },
+  {
+    "slug": "phil-devoe",
+    "firstName": "Philip",
+    "lastName": "DeVoe",
+    "displayNameByline": "Philip DeVoe"
+  },
+  {
+    "slug": "philjeffery",
+    "firstName": "Phil",
+    "lastName": "Jeffery",
+    "displayNameByline": "Phil Jeffery"
+  },
+  {
+    "slug": "pkirsanow",
+    "firstName": "Peter",
+    "lastName": "Kirsanow",
+    "displayNameByline": "Peter Kirsanow"
+  },
+  {
+    "slug": "pklein",
+    "firstName": "Philip",
+    "lastName": "Klein",
+    "displayNameByline": "Philip Klein"
+  },
+  {
+    "slug": "probinson",
+    "firstName": "Peter",
+    "lastName": "Robinson",
+    "displayNameByline": "Peter Robinson"
+  },
+  {
+    "slug": "pspiliakos",
+    "firstName": "Peter",
+    "lastName": "Spiliakos",
+    "displayNameByline": "Peter Spiliakos"
+  },
+  {
+    "slug": "qhillyer",
+    "firstName": "Quin",
+    "lastName": "Hillyer",
+    "displayNameByline": "Quin Hillyer"
+  },
+  {
+    "slug": "ralt",
+    "firstName": "Robert",
+    "lastName": "Alt",
+    "displayNameByline": "Robert Alt"
+  },
+  {
+    "slug": "rclegg",
+    "firstName": "Roger",
+    "lastName": "Clegg",
+    "displayNameByline": "Roger Clegg"
+  },
+  {
+    "slug": "reihan",
+    "firstName": "Reihan",
+    "lastName": "Salam",
+    "displayNameByline": "Reihan Salam"
+  },
+  {
+    "slug": "rkrishnan",
+    "firstName": "Rohan",
+    "lastName": "Krishnan",
+    "displayNameByline": "Rohan Krishnan"
+  },
+  {
+    "slug": "rlowry",
+    "firstName": "Rich",
+    "lastName": "Lowry",
+    "displayNameByline": "Rich Lowry"
+  },
+  {
+    "slug": "rmills",
+    "firstName": "Ryan",
+    "lastName": "Mills",
+    "displayNameByline": "Ryan Mills"
+  },
+  {
+    "slug": "rponnuru",
+    "firstName": "Ramesh",
+    "lastName": "Ponnuru",
+    "displayNameByline": "Ramesh Ponnuru"
+  },
+  {
+    "slug": "rverbruggen",
+    "firstName": "Robert",
+    "lastName": "A VerBruggen",
+    "displayNameByline": "Robert A VerBruggen"
+  },
+  {
+    "slug": "samlehman",
+    "firstName": "Samantha",
+    "lastName": "Lehman",
+    "displayNameByline": "Samantha Lehman"
+  },
+  {
+    "slug": "showard",
+    "firstName": "Scott",
+    "lastName": "Howard",
+    "displayNameByline": "Scott Howard"
+  },
+  {
+    "slug": "simmergut",
+    "firstName": "Scott",
+    "lastName": "Immergut",
+    "displayNameByline": "Scott Immergut"
+  },
+  {
+    "slug": "skurtz",
+    "firstName": "Stanley",
+    "lastName": "Kurtz",
+    "displayNameByline": "Stanley Kurtz"
+  },
+  {
+    "slug": "smpigeon",
+    "firstName": "Sean-Michael",
+    "lastName": "Pigeon",
+    "displayNameByline": "Sean-Michael Pigeon"
+  },
+  {
+    "slug": "sschutte",
+    "firstName": "Sarah",
+    "lastName": "Schutte",
+    "displayNameByline": "Sarah Colleen Schutte"
+  },
+  {
+    "slug": "swcoffin",
+    "firstName": "Shannen",
+    "lastName": "Coffin",
+    "displayNameByline": "Shannen Coffin"
+  },
+  {
+    "slug": "sweaver",
+    "firstName": "Sarah",
+    "lastName": "Weaver",
+    "displayNameByline": "Sarah Weaver"
+  },
+  {
+    "slug": "swright",
+    "firstName": "Scott",
+    "lastName": "Wright",
+    "displayNameByline": "Scott Wright"
+  },
+  {
+    "slug": "thoonhout",
+    "firstName": "Tobias",
+    "lastName": "Hoonhout",
+    "displayNameByline": "Tobias Hoonhout"
+  },
+  {
+    "slug": "tjipping",
+    "firstName": "Thomas",
+    "lastName": "Jipping",
+    "displayNameByline": "Thomas Jipping"
+  },
+  {
+    "slug": "tkupfer",
+    "firstName": "Theodore",
+    "lastName": "Kupfer",
+    "displayNameByline": "Theodore Kupfer"
+  },
+  {
+    "slug": "tmckenna",
+    "firstName": "Thomas",
+    "lastName": "McKenna",
+    "displayNameByline": "Thomas McKenna"
+  },
+  {
+    "slug": "vdrugy",
+    "firstName": "Veronique",
+    "lastName": "de Rugy",
+    "displayNameByline": "Veronique de Rugy"
+  },
+  {
+    "slug": "vmarshall",
+    "firstName": "Victoria",
+    "lastName": "Marshall",
+    "displayNameByline": "Victoria Marshall"
+  },
+  {
+    "slug": "whitt",
+    "firstName": "Wister",
+    "lastName": "Hitt",
+    "displayNameByline": "Wister Hitt"
+  },
+  {
+    "slug": "wjsmith",
+    "firstName": "Wesley",
+    "lastName": "Smith",
+    "displayNameByline": "Wesley Smith"
+  },
+  {
+    "slug": "wnardi",
+    "firstName": "William",
+    "lastName": "Nardi",
+    "displayNameByline": "William Nardi"
+  },
+  {
+    "slug": "ylevin",
+    "firstName": "Yuval",
+    "lastName": "Levin",
+    "displayNameByline": "Yuval Levin"
+  },
+  {
+    "slug": "zevans",
+    "firstName": "Zachary",
+    "lastName": "Evans",
+    "displayNameByline": "Zachary Evans"
+  },
+  {
+    "slug": "zkessel",
+    "firstName": "Zach",
+    "lastName": "Kessel",
+    "displayNameByline": "Zach Kessel"
+  }
+]

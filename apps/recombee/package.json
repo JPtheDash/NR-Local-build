@@ -1,0 +1,28 @@
+{
+  "name": "recombee",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync-properties": "dotenvx run --ignore=MISSING_ENV_FILE -f ../../.env.development -f ../../.env -- tsx src/sync-properties.ts",
+    "sync-user-properties": "dotenvx run --ignore=MISSING_ENV_FILE -f ../../.env.development -f ../../.env -- tsx src/sync-user-properties.ts",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@nr/recombee": "workspace:*",
+    "@nr/shared": "workspace:*",
+    "@t3-oss/env-core": "catalog:",
+    "recombee-api-client": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@dotenvx/dotenvx": "catalog:",
+    "@nr/eslint-config": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "tsx": "catalog:",
+    "typescript": "catalog:"
+  }
+}

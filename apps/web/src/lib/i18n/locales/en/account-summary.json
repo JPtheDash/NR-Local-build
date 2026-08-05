@@ -1,0 +1,18 @@
+{
+  "heading": "Account Summary",
+  "renewsOn": "<secondary>Renews on </secondary><date /><secondary> · <price /></secondary>",
+  "changePlan": "Change plan",
+  "updatePayment": "Update payment",
+  "pauseOrCancel": "Pause or cancel",
+  "status": {
+    "active": "Active",
+    "canceled": "Canceled",
+    "expired": "Expired"
+  },
+  "errors": {
+    "unauthenticated": "Sign in to continue.",
+    "notConfigured": "Billing is not configured.",
+    "billingInfoMissing": "We couldn't find your billing information. Please contact support.",
+    "internal": "Something went wrong. Please try again."
+  }
+}

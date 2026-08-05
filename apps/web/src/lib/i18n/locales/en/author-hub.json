@@ -1,0 +1,10 @@
+{
+  "title": "Our Authors",
+  "eyebrow": "About the Author",
+  "searchLabel": "Search authors",
+  "filterLabel": "Filter authors",
+  "allAuthors": "All Authors",
+  "emptyList": "No authors to show yet.",
+  "emptySearch": "No authors match your search.",
+  "listError": "Something went wrong loading authors. Please try again."
+}

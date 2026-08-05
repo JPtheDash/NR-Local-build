@@ -1,0 +1,38 @@
+{
+  "name": "algolia-scripts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "configure:articles": "dotenvx run --ignore=MISSING_ENV_FILE -f ../../.env.development -f ../../.env -- tsx src/configure-articles.ts",
+    "configure:articles:test-data": "dotenvx run --ignore=MISSING_ENV_FILE -f ../../.env.test -f ../../.env -- tsx src/configure-articles.ts",
+    "configure:articles:prod-data": "dotenvx run --ignore=MISSING_ENV_FILE -f ../../.env.production -f ../../.env -- tsx src/configure-articles.ts",
+    "reindex:articles": "dotenvx run --ignore=MISSING_ENV_FILE -f ../../.env.development -f ../../.env -- tsx src/reindex-articles.ts",
+    "reindex:articles:test-data": "dotenvx run --ignore=MISSING_ENV_FILE -f ../../.env.test -f ../../.env -- tsx src/reindex-articles.ts",
+    "reindex:articles:prod-data": "dotenvx run --ignore=MISSING_ENV_FILE -f ../../.env.production -f ../../.env -- tsx src/reindex-articles.ts",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@nr/algolia": "workspace:*",
+    "@nr/sanity": "workspace:*",
+    "@nr/shared": "workspace:*",
+    "@portabletext/toolkit": "catalog:",
+    "@sanity/export": "catalog:",
+    "@sanity/image-url": "catalog:",
+    "@t3-oss/env-core": "catalog:",
+    "tar": "^7.5.21",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@dotenvx/dotenvx": "catalog:",
+    "@nr/eslint-config": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "tsx": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

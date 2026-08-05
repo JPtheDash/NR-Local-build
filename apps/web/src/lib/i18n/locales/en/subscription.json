@@ -1,0 +1,81 @@
+{
+  "heading": "A better way to keep up with the news.",
+  "tabs": {
+    "individual": "Individual",
+    "group": "Group",
+    "gift": "Gift",
+    "groupLabel": "Select subscription type"
+  },
+  "subscribeCta": "Subscribe",
+  "noPlanSelectedError": "Please select a plan to continue.",
+  "planCard": {
+    "selectPlan": "Select {{name}}",
+    "selectPlanSubscribed": "{{name}} — already subscribed",
+    "selectOffer": "Select {{name}}: {{headline}}",
+    "pricePerMonth": "{{price}}/month",
+    "pricePerYear": "{{price}}/year",
+    "dueToday": "Due today",
+    "pricingError": "Pricing unavailable",
+    "subscribed": "Subscribed"
+  },
+  "planCardPackage": {
+    "groupLabel": "Choose a subscription plan"
+  },
+  "accountEntry": {
+    "formTitle": "Sign in or create account",
+    "emailPlaceholder": "Enter your email address"
+  },
+  "checkoutPayment": {
+    "signInPrompt": "Already have an account?",
+    "signInLink": "Sign in",
+    "logOut": "Log out",
+    "expressCheckout": "Express Checkout",
+    "cardNumber": "Card Number",
+    "cardNumberPlaceholder": "1234 1234 1234 1234",
+    "expiration": "Expiration",
+    "expirationMonthPlaceholder": "MM",
+    "expirationYearPlaceholder": "YY",
+    "securityCode": "Security Code",
+    "securityCodePlaceholder": "CVC",
+    "country": "Country",
+    "countryDefault": "United States",
+    "zipCode": "Zip Code",
+    "zipCodePlaceholder": "12345",
+    "postalCode": "Postal Code",
+    "postalCodePlaceholder": "A1A 1A1",
+    "zipRequired": "Enter your zip code.",
+    "postalRequired": "Enter your postal code.",
+    "invalidZipCode": "Enter a valid ZIP code.",
+    "invalidPostalCode": "Enter a valid postal code.",
+    "validationFailed": "We couldn't process your card. Please check your details and try again.",
+    "invalidCardNumber": "Enter a valid card number.",
+    "invalidExpiration": "Enter a valid expiration date.",
+    "invalidSecurityCode": "Enter a valid security code.",
+    "invalidBillingName": "Enter a valid billing name.",
+    "invalidCountry": "Select a valid country.",
+    "salesTaxNote": "Sales tax and shipping costs may apply",
+    "dueToday": "Due today"
+  },
+  "cart": {
+    "removeFromCart": "Remove from Cart"
+  },
+  "discountApplied": "{{percent}}% Discount Applied",
+  "errors": {
+    "emailLookupFailed": "Something went wrong. Please try again.",
+    "sessionLoadFailed": "Something went wrong loading your checkout. Please refresh and try again."
+  },
+  "sso": {
+    "googleError": "Could not sign in with Google. Please try again.",
+    "appleError": "Could not sign in with Apple. Please try again."
+  },
+  "payment": {
+    "method": "Payment Method",
+    "changeMethod": "Change payment method",
+    "maskedCard": "**** **** **** {{last4}}",
+    "cardLabel": "Saved Payment Method",
+    "cardCharged": "Your card ending in {{last4}} will be charged.",
+    "purchase": "Purchase",
+    "skip": "Skip",
+    "legalAgreement": "By purchasing, you agree to our <1>Terms of Sale</1>, <2>Terms of Service</2>, and <3>Privacy Policy</3>."
+  }
+}

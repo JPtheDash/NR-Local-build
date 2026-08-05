@@ -1,0 +1,11 @@
+{
+  "followedTopics": "Followed Topics",
+  "followedAuthors": "Followed Authors",
+  "followedTags": "Followed Tags",
+  "emptyTopics": "You aren't following any topics yet.",
+  "emptyAuthors": "You aren't following any authors yet.",
+  "emptyTags": "You aren't following any tags yet.",
+  "unfollow": "Unfollow {{name}}",
+  "loadError": "Something went wrong loading your follows. Please try again.",
+  "retry": "Retry"
+}

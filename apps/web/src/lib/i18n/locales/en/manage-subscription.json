@@ -1,0 +1,74 @@
+{
+  "heading": "Manage Subscription",
+  "currentPlan": {
+    "title": "Current Plan",
+    "upgrade": "Upgrade",
+    "nextRenewal": "Next renewal",
+    "billingCycle": "Billing cycle",
+    "memberSince": "Member since",
+    "pauseSubscription": "Pause subscription",
+    "cancelSubscription": "Cancel subscription"
+  },
+  "paymentMethod": {
+    "title": "Payment Method",
+    "edit": "Edit",
+    "addPaymentMethod": "Add payment method",
+    "billingAddress": "Billing Address",
+    "cardNumberMasked": "****{{last4}}"
+  },
+  "upgradePromo": {
+    "placeholder": "Promo banner placeholder."
+  },
+  "group": {
+    "title": "Manage Your Group",
+    "purchaseMoreSeats": "Purchase More Seats",
+    "groupSeats": "Group Seats",
+    "currentSeats": "Current Seats",
+    "emailAddress": "Email Address",
+    "emailPlaceholder": "Add emails separated by commas",
+    "addNewUser": "Add New User +"
+  },
+  "members": {
+    "admin": "Admin",
+    "remove": "Remove",
+    "searchPlaceholder": "Search"
+  },
+  "invoiceHistory": {
+    "title": "Invoice History",
+    "description": "All past charges to your account.",
+    "invoice": "Invoice",
+    "date": "Date",
+    "amount": "Amount",
+    "status": "Status",
+    "viewInvoice": "View Invoice"
+  },
+  "status": {
+    "active": "Active",
+    "canceled": "Canceled",
+    "expired": "Expired"
+  },
+  "invoiceStatus": {
+    "paid": "Paid",
+    "open": "Open",
+    "past_due": "Past Due",
+    "failed": "Failed",
+    "voided": "Voided",
+    "other": "Other"
+  },
+  "billingCycle": {
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "other": "Every {{count}} {{unit}}"
+  },
+  "discountApplied": "{{percent}}% Discount Applied",
+  "errors": {
+    "unauthenticated": "Sign in to continue.",
+    "notConfigured": "Billing is not configured.",
+    "invoiceNotFound": "Invoice not found.",
+    "subscriptionNotFound": "No active subscription was found.",
+    "billingInfoNotFound": "No billing information was found for your subscription.",
+    "foreignBillingInfo": "That payment method does not belong to your account.",
+    "validationError": "The request could not be validated.",
+    "internal": "Something went wrong. Please try again."
+  }
+}

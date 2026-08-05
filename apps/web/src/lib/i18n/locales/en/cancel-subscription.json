@@ -1,0 +1,17 @@
+{
+  "heading": "Cancel Subscription",
+  "surveyHeading": "Help us understand",
+  "surveyDescription": "Why are you considering leaving?",
+  "lossOfAccessHeading": "If you cancel, you will lose access to:",
+  "continueToCancel": "Continue to cancel",
+  "keepSubscription": "Keep my subscription",
+  "pricePerMonth": "{{price}}/mo",
+  "pricePerYear": "{{price}}/year",
+  "errors": {
+    "unauthenticated": "Sign in to continue.",
+    "notConfigured": "Billing is not configured.",
+    "internal": "Something went wrong. Please try again.",
+    "noSubscription": "No active subscription was found.",
+    "validationError": "Invalid request."
+  }
+}

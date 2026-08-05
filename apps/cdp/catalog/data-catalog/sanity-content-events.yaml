@@ -1,0 +1,22 @@
+# Event definitions for the Sanity Content data catalog.
+#
+# One track event, emitted by a GROQ-powered webhook in Sanity (UI-managed; see
+# unmanaged.tf) on every article publish/update/delete. The payload is a thin
+# envelope on purpose: consumers (the Recombee Relay, future Algolia relay)
+# re-fetch the document from Sanity on delivery, so retries and out-of-order
+# deliveries converge to current state and events stay far under RudderStack's
+# ~32KB payload cap regardless of article length.
+version: rudder/v1
+kind: events
+metadata:
+  name: sanity-content-events
+spec:
+  events:
+    - id: article_changed
+      event_type: track
+      name: Article Changed
+      description: >-
+        A change notification for one Sanity article (create/update/delete).
+        Carries only the document id, operation, type, and slug — never the
+        content. Fans out to the Recombee Relay (and future content relays),
+        which fetch the current document from Sanity by id.

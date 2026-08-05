@@ -1,0 +1,97 @@
+/* Label All-Caps Typography Utilities */
+
+@utility label-lg-all-caps-regular {
+  font-family: var(--font-family-label);
+  font-size: var(--font-size-label-lg);
+  font-weight: var(--font-weight-label-regular);
+  line-height: var(--line-height-label-lg);
+  letter-spacing: var(--letter-spacing-label-lg-all-caps);
+  text-transform: uppercase;
+}
+
+@utility label-lg-all-caps-medium {
+  font-family: var(--font-family-label);
+  font-size: var(--font-size-label-lg);
+  font-weight: var(--font-weight-label-medium);
+  line-height: var(--line-height-label-lg);
+  letter-spacing: var(--letter-spacing-label-lg-all-caps);
+  text-transform: uppercase;
+}
+
+@utility label-lg-all-caps-bold {
+  font-family: var(--font-family-label);
+  font-size: var(--font-size-label-lg);
+  font-weight: var(--font-weight-label-medium);
+  line-height: var(--line-height-label-lg);
+  letter-spacing: var(--letter-spacing-label-lg-all-caps);
+  text-transform: uppercase;
+}
+
+@utility label-md-all-caps-regular {
+  font-family: var(--font-family-label);
+  font-size: var(--font-size-label-md);
+  font-weight: var(--font-weight-label-regular);
+  line-height: var(--line-height-label-md);
+  letter-spacing: var(--letter-spacing-label-md-all-caps);
+  text-transform: uppercase;
+}
+
+@utility label-md-all-caps-medium {
+  font-family: var(--font-family-label);
+  font-size: var(--font-size-label-md);
+  font-weight: var(--font-weight-label-medium);
+  line-height: var(--line-height-label-md);
+  letter-spacing: var(--letter-spacing-label-md-all-caps);
+  text-transform: uppercase;
+}
+
+@utility label-md-all-caps-bold {
+  font-family: var(--font-family-label);
+  font-size: var(--font-size-label-md);
+  font-weight: var(--font-weight-label-medium);
+  line-height: var(--line-height-label-md);
+  letter-spacing: var(--letter-spacing-label-md-all-caps);
+  text-transform: uppercase;
+}
+
+@utility label-sm-all-caps-regular {
+  font-family: var(--font-family-label);
+  font-size: var(--font-size-label-sm);
+  font-weight: var(--font-weight-label-regular);
+  line-height: var(--line-height-label-sm);
+  letter-spacing: var(--letter-spacing-label-sm-all-caps);
+  text-transform: uppercase;
+}
+
+@utility label-sm-all-caps-medium {
+  font-family: var(--font-family-label);
+  font-size: var(--font-size-label-sm);
+  font-weight: var(--font-weight-label-medium);
+  line-height: var(--line-height-label-sm);
+  letter-spacing: var(--letter-spacing-label-sm-all-caps);
+  text-transform: uppercase;
+}
+
+@utility label-sm-all-caps-bold {
+  font-family: var(--font-family-label);
+  font-size: var(--font-size-label-sm);
+  font-weight: var(--font-weight-label-medium);
+  line-height: var(--line-height-label-sm);
+  letter-spacing: var(--letter-spacing-label-sm-all-caps);
+  text-transform: uppercase;
+}
+
+/* Article Body Drop Cap Utility */
+
+@utility body-dropcap {
+  &::first-letter {
+    float: left;
+    color: var(--color-text-base-tertiary);
+    font-family: var(--font-family-display);
+    font-size: var(--font-size-display-lg);
+    font-weight: var(--font-weight-display-regular);
+    line-height: 1;
+    letter-spacing: var(--letter-spacing-display-lg);
+    margin-right: 0.75rem;
+  }
+}

@@ -1,0 +1,221 @@
+/*
+ * Viafoura Conversations theming.
+ *
+ * Only the override variables documented at
+ * https://documentation.viafoura.com/docs/css-customizations are used here —
+ * Viafoura guarantees forwards compatibility for these alone. Do not add
+ * selectors targeting Viafoura's internal class names without flagging the
+ * maintenance risk in review; their markup can change without notice.
+ *
+ * Every value maps to a design-system token so the widget follows the active
+ * theme (.themelight / .themedark) automatically. Viafoura's opacity tiers
+ * (e.g. --primary-color-60) are standalone variables, not derived from the
+ * base colour, so each tier is recomputed here with color-mix().
+ */
+.viafoura {
+  --primary-font: var(--font-family-body), serif;
+
+  --background-color: var(--colors-bg-base-primary);
+  --dark-text-on-background-color: var(--colors-text-base-primary);
+  --light-text-on-background-color: var(--colors-text-base-secondary);
+
+  --primary-color: var(--colors-text-base-primary);
+  --primary-color-100: var(--colors-text-base-primary);
+  --primary-color-75: color-mix(
+    in srgb,
+    var(--colors-text-base-primary) 75%,
+    transparent
+  );
+  --primary-color-60: color-mix(
+    in srgb,
+    var(--colors-text-base-primary) 60%,
+    transparent
+  );
+  --primary-color-50: color-mix(
+    in srgb,
+    var(--colors-text-base-primary) 50%,
+    transparent
+  );
+  --primary-color-30: color-mix(
+    in srgb,
+    var(--colors-text-base-primary) 30%,
+    transparent
+  );
+  --primary-color-20: color-mix(
+    in srgb,
+    var(--colors-text-base-primary) 20%,
+    transparent
+  );
+  --primary-color-15: color-mix(
+    in srgb,
+    var(--colors-text-base-primary) 15%,
+    transparent
+  );
+  --primary-color-10: color-mix(
+    in srgb,
+    var(--colors-text-base-primary) 10%,
+    transparent
+  );
+  --primary-color-08: color-mix(
+    in srgb,
+    var(--colors-text-base-primary) 8%,
+    transparent
+  );
+  --primary-color-04: color-mix(
+    in srgb,
+    var(--colors-text-base-primary) 4%,
+    transparent
+  );
+  --primary-color-02: color-mix(
+    in srgb,
+    var(--colors-text-base-primary) 2%,
+    transparent
+  );
+  --text-on-primary-color: var(--colors-bg-base-primary);
+
+  --accent-color: var(--colors-bg-button-primary-regular-default);
+  --accent-color-dark: var(--colors-bg-button-primary-regular-hover);
+  --accent-color-light: var(--colors-text-link-underline-base-hover);
+  --accent-color-90: color-mix(
+    in srgb,
+    var(--colors-bg-button-primary-regular-default) 90%,
+    transparent
+  );
+  --accent-color-20: color-mix(
+    in srgb,
+    var(--colors-bg-button-primary-regular-default) 20%,
+    transparent
+  );
+  --accent-color-10: color-mix(
+    in srgb,
+    var(--colors-bg-button-primary-regular-default) 10%,
+    transparent
+  );
+  --accent-color-05: color-mix(
+    in srgb,
+    var(--colors-bg-button-primary-regular-default) 5%,
+    transparent
+  );
+  --accent-color-0: color-mix(
+    in srgb,
+    var(--colors-bg-button-primary-regular-default) 0%,
+    transparent
+  );
+  --text-on-accent-color: var(
+    --colors-text-button-primary-regular-base-default
+  );
+
+  --error-color: var(--colors-bg-base-destructive);
+  --error-color-dark: var(--colors-text-base-destructive);
+  --error-color-semi-dark: var(--colors-text-base-destructive);
+  --error-color-light: color-mix(
+    in srgb,
+    var(--colors-bg-base-destructive) 70%,
+    var(--colors-bg-base-primary)
+  );
+  --error-color-20: color-mix(
+    in srgb,
+    var(--colors-bg-base-destructive) 20%,
+    transparent
+  );
+  --error-color-05: color-mix(
+    in srgb,
+    var(--colors-bg-base-destructive) 5%,
+    transparent
+  );
+  --error-color-0: color-mix(
+    in srgb,
+    var(--colors-bg-base-destructive) 0%,
+    transparent
+  );
+  --text-on-error-color: var(--colors-text-badge-destructive-base-default);
+
+  --success-color: var(--colors-text-base-success);
+  --success-color-dark: color-mix(
+    in srgb,
+    var(--colors-text-base-success) 80%,
+    var(--colors-text-base-primary)
+  );
+  --success-color-light: color-mix(
+    in srgb,
+    var(--colors-text-base-success) 70%,
+    var(--colors-bg-base-primary)
+  );
+  --text-on-success-color: var(--colors-bg-base-primary);
+
+  --warning-color: var(--colors-text-base-warning);
+  --warning-color-dark: color-mix(
+    in srgb,
+    var(--colors-text-base-warning) 80%,
+    var(--colors-text-base-primary)
+  );
+  --warning-color-light: color-mix(
+    in srgb,
+    var(--colors-text-base-warning) 70%,
+    var(--colors-bg-base-primary)
+  );
+  --text-on-warning-color: var(--colors-bg-base-primary);
+
+  --mention-color: var(--colors-text-link-underline-base-default);
+  --mention-color-dark: var(--colors-text-link-underline-base-active);
+  --mention-color-light: var(--colors-text-link-underline-base-hover);
+  --text-on-mention-color: var(
+    --colors-text-button-primary-regular-base-default
+  );
+
+  --highlight-color: var(--colors-text-link-underline-base-default);
+  --highlight-color-10: color-mix(
+    in srgb,
+    var(--colors-text-link-underline-base-default) 10%,
+    transparent
+  );
+
+  --editors-pick-color: var(--colors-bg-badge-live-default);
+
+  --default-color: var(--colors-bg-base-primary);
+  --default-color-60: color-mix(
+    in srgb,
+    var(--colors-bg-base-primary) 60%,
+    transparent
+  );
+  --default-color-30: color-mix(
+    in srgb,
+    var(--colors-bg-base-primary) 30%,
+    transparent
+  );
+  --dark-text-on-default-color: var(--colors-text-base-primary);
+  --light-text-on-default-color: var(--colors-text-base-secondary);
+}
+
+/* Dropdowns/tooltips and the comments area are Viafoura "colour islands":
+ * they ignore the global background override and must be set separately.
+ * https://documentation.viafoura.com/docs/custom-background-colours */
+.viafoura .vf-dropdown::before,
+.viafoura .vf-dropdown-wrapper,
+.viafoura .vf3-comments {
+  --background-color: var(--colors-bg-base-primary);
+  --dark-text-on-background-color: var(--colors-text-base-primary);
+  --light-text-on-background-color: var(--colors-text-base-secondary);
+}
+
+/* Viafoura assigns default avatars one of 16 palette colours per user; pin
+ * all 16 to the brand colour for users without a profile image.
+ * https://documentation.viafoura.com/docs/custom-default-avatar-colours */
+.viafoura .vf-default-avatar {
+  --default-avatar-color-0: var(--colors-text-base-primary);
+  --default-avatar-color-1: var(--colors-text-base-primary);
+  --default-avatar-color-2: var(--colors-text-base-primary);
+  --default-avatar-color-3: var(--colors-text-base-primary);
+  --default-avatar-color-4: var(--colors-text-base-primary);
+  --default-avatar-color-5: var(--colors-text-base-primary);
+  --default-avatar-color-6: var(--colors-text-base-primary);
+  --default-avatar-color-7: var(--colors-text-base-primary);
+  --default-avatar-color-8: var(--colors-text-base-primary);
+  --default-avatar-color-9: var(--colors-text-base-primary);
+  --default-avatar-color-10: var(--colors-text-base-primary);
+  --default-avatar-color-11: var(--colors-text-base-primary);
+  --default-avatar-color-12: var(--colors-text-base-primary);
+  --default-avatar-color-13: var(--colors-text-base-primary);
+  --default-avatar-color-14: var(--colors-text-base-primary);
+  --default-avatar-color-15: var(--colors-text-base-primary);
+}

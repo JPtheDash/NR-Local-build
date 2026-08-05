@@ -1,0 +1,14 @@
+{
+  "heading": "Enter your email to subscribe to the selected newsletters",
+  "selectionLabel_one": "You've selected {{count}} newsletter",
+  "selectionLabel_other": "You've selected {{count}} newsletters",
+  "disclaimer": "By subscribing, you agree to our Terms of Service and Privacy Policy. You can unsubscribe at any time.",
+  "successHeading": "Thank you for subscribing to National Review!",
+  "successMessage": "Check your inbox for a confirmation email.",
+  "compactSuccessMessage": "Thank you for subscribing to National Review! Check your inbox for a confirmation email.",
+  "emailLabel": "Email address",
+  "emailPlaceholder": "you@example.com",
+  "subscribeLabel": "Subscribe",
+  "subscribeError": "We couldn't complete your subscription. Please try again.",
+  "viewAll": "View all newsletters"
+}

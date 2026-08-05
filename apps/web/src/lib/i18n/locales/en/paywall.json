@@ -1,0 +1,8 @@
+{
+  "indicatorHeading": "This article is for {{accessLevel}} subscribers",
+  "indicatorHeadingFallback": "This article is for subscribers",
+  "indicatorCtaLabel": "Subscribe",
+  "bannerBecomeMemberCta": "Become a Member",
+  "bannerSeeOffersCta": "See Subscription Offers",
+  "unlockAccessHeading": "Unlock unlimited access"
+}

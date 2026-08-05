@@ -1,0 +1,10 @@
+.nationalreview {
+  --typography-font-family-primary: var(--font-tiempos-headline);
+  --typography-font-family-secondary: var(--font-tiempos-text);
+  --typography-font-family-tertiary: var(--font-monument-grotesk);
+}
+
+.themelight,
+.themedark {
+  --line-height-heading-2xs: 1.125;
+}

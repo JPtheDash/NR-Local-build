@@ -1,0 +1,52 @@
+{
+  "alert": {
+    "close": "Close alert"
+  },
+  "errors": {
+    "validationFailed": "Request validation failed.",
+    "notConfigured": "Checkout is not configured.",
+    "notFound": "Plan, product, or item not found.",
+    "sessionInvalid": "Checkout session is missing or expired.",
+    "guestEmailRequired": "Email is required for guest checkout.",
+    "storedPaymentRequiresAuth": "Sign in to use a saved payment method.",
+    "emailExists": "An account already exists for this email. Sign in to continue.",
+    "alreadySubscribed": "You already have an active subscription for this plan.",
+    "alreadyClaimed": "This gift has already been claimed.",
+    "giftNotFound": "No gift subscription was found for this account.",
+    "recipientEmailNotFound": "No email address was found for this account.",
+    "foreignBillingInfo": "That payment method does not belong to your account.",
+    "addonNotActive": "Add-on {{addonCode}} is not active.",
+    "addonNotOnPlan": "Add-on {{addonCode}} does not belong to this plan.",
+    "couponNotRedeemable": "Coupon is not redeemable.",
+    "couponNotApplicable": "Coupon does not apply to this plan.",
+    "couponNotFound": "Coupon not found.",
+    "pdfBundleRequiresAuth": "Sign in to buy a PDF bundle.",
+    "pdfBundleRequiresStoredPayment": "A saved payment method is required to buy a PDF bundle.",
+    "pdfBundleArticlesInvalid": "One or more bundle articles are no longer available.",
+    "invalidDonationAmount": "Please enter a valid donation amount.",
+    "internal": "Something went wrong. Please try again.",
+    "invalidEmail": "Enter a valid email address.",
+    "rateLimitExceeded": "Too many attempts. Please try again later.",
+    "paymentForbidden": "That payment method is no longer available. Please try another."
+  },
+  "preview": {
+    "couponLabel": "Coupon code",
+    "couponPlaceholder": "Enter coupon code",
+    "couponInvalid": "Coupon code is not valid",
+    "addonsLabel": "Add-ons"
+  },
+  "resume": {
+    "title": "Continue your checkout?",
+    "description": "You have an unfinished subscription checkout. Would you like to pick up where you left off?",
+    "accept": "Continue checkout",
+    "dismiss": "Start over"
+  },
+  "subscribe": {
+    "checkYourEmail": "Check your email to set up your account password.",
+    "sessionInvalid": "Your checkout session expired. Pricing has been refreshed — please try again.",
+    "paymentDeclined": "Payment declined",
+    "paymentRetryable": "Please try again",
+    "tokenizationFailed": "We couldn't process your card. Please check your details and try again.",
+    "threeDSVerificationFailed": "3D Secure verification failed. Please try again."
+  }
+}

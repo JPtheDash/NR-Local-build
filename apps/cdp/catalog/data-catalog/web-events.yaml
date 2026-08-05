@@ -1,0 +1,26 @@
+# Event definitions for the NR Web App data catalog.
+#
+# These are the user events the news web app (nr-clone apps/web) sends to the
+# NR Web App HTTP source; the app-side producers land in a follow-up change.
+#
+# The source also carries alias events (identity continuity: previousId folds
+# into userId, relayed to Recombee Merge Users), but they are NOT declared
+# here — the rudder/v1 spec only accepts track/screen/identify/group/page
+# event types. That's fine: the connection's violation settings are flag-only
+# (see ../connection-config.json), so undeclared alias events forward
+# untouched, and their identities ride the envelope rather than properties,
+# leaving nothing to validate anyway.
+version: rudder/v1
+kind: events
+metadata:
+  name: web-events-events
+spec:
+  events:
+    - id: web_article_viewed
+      event_type: track
+      name: Article Viewed
+      description: >-
+        A reader viewed an article, attributed to userId when signed in or
+        anonymousId otherwise. Relayed to Recombee as an Add Detail View
+        interaction; recommId, when present, credits the recommendation that
+        produced the view.

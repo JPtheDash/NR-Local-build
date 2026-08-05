@@ -1,0 +1,14 @@
+{
+  "videoTitle": "Embedded video",
+  "watchVideo": "Watch video",
+  "socialPostTitle": "{{platform}} post",
+  "viewOnPlatform": "View this post on {{platform}}",
+  "pdfTitle": "PDF document",
+  "downloadPdf": "Download PDF",
+  "openDocument": "Open document",
+  "embedTitle": "Embedded content",
+  "openEmbed": "Open embedded content",
+  "simplecastPlayerTitle": "Podcast episode player",
+  "downloadMp3": "Download MP3",
+  "downloadMp3Error": "Couldn't download the episode. Please try again."
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/jobs/drain-outbox",
+      "schedule": "0 * * * *"
+    },
+    {
+      "path": "/api/jobs/reconcile-intro-conversions",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/jobs/drain-message-inbox",
+      "schedule": "*/30 * * * *"
+    },
+    {
+      "path": "/api/jobs/prune-device-tokens",
+      "schedule": "30 3 * * *"
+    }
+  ]
+}

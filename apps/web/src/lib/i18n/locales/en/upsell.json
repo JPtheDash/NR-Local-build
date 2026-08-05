@@ -1,0 +1,29 @@
+{
+  "confirmationAlert": {
+    "message": "Welcome to National Review! We've sent an email of your order confirmation.",
+    "dismiss": "Dismiss alert"
+  },
+  "heading": "A discount just for you",
+  "offerValidUntil": "Offer valid until {{date}}",
+  "offerValidUntilLabel": "Offer valid until",
+  "card": {
+    "weeklyPrice": "Weekly Price",
+    "billedAnnually": "Billed annually",
+    "salesTaxNote": "Sales tax and shipping costs may apply",
+    "viewTerms": "View Terms",
+    "dueToday": "Due Today",
+    "youSaved": "You saved {{amount}}",
+    "saveAmount": "Save {{amount}}",
+    "discountApplied": "{{percent}}% Discount Applied",
+    "pricePerWeek": "{{price}} more per week"
+  },
+  "actions": {
+    "purchase": "Purchase",
+    "purchasing": "Processing…",
+    "skip": "Skip",
+    "legalAgreement": "By purchasing, you agree to our <1>Terms of Sale</1>, <2>Terms of Service</2>, and <3>Privacy Policy</3>."
+  },
+  "errors": {
+    "purchaseFailed": "We couldn't complete your purchase. Please try again."
+  }
+}

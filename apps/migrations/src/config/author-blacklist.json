@@ -1,0 +1,125 @@
+{
+  "description": "Authors blacklisted from migration",
+  "blacklist": [
+    {
+      "slug": "http-www-nationalreview-com-redirect-amazon-aspj03855121",
+      "displayNameByline": "http://www.nationalreview.com/redirect/amazon.asp?j=03855121"
+    },
+    {
+      "slug": "https-www-kable-com-pub-onnr-subupdate-aspwhere1",
+      "displayNameByline": "https://www.kable.com/pub/onnr/subupdate.asp?where=1"
+    },
+    {
+      "slug": "httpswww-kable-compubonnrsubupdate-aspwhere1",
+      "displayNameByline": "https://www.kable.com/pub/onnr/subupdate.asp?where=1"
+    },
+    {
+      "slug": "httpwww-nationalreview-comredirectamazon-aspj03855121",
+      "displayNameByline": "http://www.nationalreview.com/redirect/amazon.asp?j=03855121"
+    },
+    {
+      "slug": "orknationalreview-com",
+      "displayNameByline": "ork@nationalreview.com"
+    },
+    {
+      "slug": "t-akanacomcast-net",
+      "displayNameByline": "t.akana@comcast.net"
+    },
+    {
+      "slug": "trustme-777955",
+      "displayNameByline": "trustme 777955"
+    },
+    {
+      "slug": "2003.0",
+      "displayNameByline": "2003.0"
+    },
+    {
+      "slug": "l",
+      "displayNameByline": "L"
+    },
+    {
+      "slug": "k",
+      "displayNameByline": "k"
+    },
+    {
+      "slug": "cap-guy-who-has-too-much-trivial-nonsense-in-his-head",
+      "displayNameByline": "Guy Who Has Too Much Trivial Nonsense in His Head"
+    },
+    {
+      "slug": "cap-the-guy-who-is-sorry-he-used-the-word-fubsy-in-the-first-p",
+      "displayNameByline": "The Guy Who Is Sorry He Used the Word 'Fubsy' in the First P"
+    },
+    {
+      "slug": "cap-mistress-of-the-hate",
+      "displayNameByline": "Mistress of the Hate"
+    },
+    {
+      "slug": "cap-dont-tell-anyone-i-was-supposed-to-meet-i-am-still-here",
+      "displayNameByline": "Don't Tell Anyone I Was Supposed to Meet I Am Still Here"
+    },
+    {
+      "slug": "cap-this-poster-is-so-gone",
+      "displayNameByline": "This Poster Is So Gone"
+    },
+    {
+      "slug": "cap-so-i-guess-the-buffet-has-not-take-out-coffee",
+      "displayNameByline": "So I Guess The Buffet Has Not Take-Out Coffee"
+    },
+    {
+      "slug": "cap-im-a-barbie-girl-in-the-barbie-world",
+      "displayNameByline": "I'm a Barbie girl in the Barbie world"
+    },
+    {
+      "slug": "cap-the-guy-whos-already-sick-of-judy-miller",
+      "displayNameByline": "The Guy Who's Already Sick of Judy Miller"
+    },
+    {
+      "slug": "cap-i-promise-im-gone-now",
+      "displayNameByline": "I Promise I'm Gone Now"
+    },
+    {
+      "slug": "cap-the-word-rhymes-with-witch",
+      "displayNameByline": "The Word Rhymes with Witch"
+    },
+    {
+      "slug": "cap-the-author-would-like-to-remain-anonymous-on-account-of-emba",
+      "displayNameByline": "The Author Would Like to Remain Anonymous on Account of Emba"
+    },
+    {
+      "slug": "cap-the-jerusalem-post-editorial-board",
+      "displayNameByline": "The Jerusalem Post Editorial Board"
+    },
+    {
+      "slug": "cap-staff-of-the-middle-east-media-research-institute",
+      "displayNameByline": "Staff of the Middle East Media Research Institute"
+    },
+    {
+      "slug": "cap-a-national-review-press-release",
+      "displayNameByline": "A National Review Press Release"
+    },
+    {
+      "slug": "cap-ashby-m-foote-iii",
+      "displayNameByline": "Ashby M. Foote III"
+    },
+    {
+      "slug": "cap-andrew-redleaf-richard-vigilante",
+      "displayNameByline": "Andrew Redleaf &Richard Vigilante"
+    },
+    {
+      "slug": "cap-the-makers-of-dinesh-dsouzas-america",
+      "displayNameByline": "the Makers of Dinesh D\u201a\u00c4\u00f4Souza\u201a\u00c4\u00f4s America"
+    },
+    {
+      "slug": "cap-astros-cardinals-4-4-in-the-6th",
+      "displayNameByline": "Astros Cardinals 4-4 in the 6th"
+    },
+    {
+      "slug": null,
+      "displayNameByline": "JR_Internet"
+    },
+    {
+      "slug": null,
+      "displayNameByline": "James _2"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "confirmationAlert": {
+    "message": "Thank you for your order!",
+    "dismiss": "Dismiss alert"
+  },
+  "heading": "A discount just for you",
+  "offerValidUntilLabel": "Offer valid until",
+  "card": {
+    "pricePerWeek": "{{price}} per week",
+    "saveAmount": "Save {{amount}}",
+    "weeklyPrice": "Weekly Price",
+    "billedAnnually": "Billed annually",
+    "salesTaxNote": "Sales tax may apply",
+    "viewTerms": "View Terms",
+    "dueToday": "Due Today",
+    "youSaved": "You saved {{amount}}",
+    "discountApplied": "{{percent}}% Discount Applied",
+    "recipientEmail": "Recipient's email address",
+    "recipientEmailPlaceholder": "email@example.com",
+    "message": "Message to recipient (optional)",
+    "messagePlaceholder": "Write a personal message to the recipient…",
+    "messageCount": "{{count}}/400",
+    "sendAnonymously": "Send gift anonymously"
+  },
+  "actions": {
+    "purchase": "Purchase",
+    "skip": "Skip",
+    "legalAgreement": "By purchasing, you agree to our <1>Terms of Sale</1>, <2>Terms of Service</2>, and <3>Privacy Policy</3>."
+  }
+}

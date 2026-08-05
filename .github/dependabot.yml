@@ -1,0 +1,45 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "sunday"
+    open-pull-requests-limit: 20
+    groups:
+      react:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "@types/react"
+          - "@types/react-dom"
+      next:
+        patterns:
+          - "next"
+          - "@next/*"
+          - "eslint-config-next"
+      sanity:
+        patterns:
+          - "sanity"
+          - "@sanity/*"
+          - "@sanity-labs/*"
+          - "sanity-plugin-*"
+          - "next-sanity"
+          - "@portabletext/*"
+          - "groq"
+      radix:
+        patterns:
+          - "@radix-ui/*"
+      typescript-eslint:
+        patterns:
+          - "typescript-eslint"
+          - "@typescript-eslint/*"
+      temporal:
+        patterns:
+          - "@temporalio/*"
+      storybook:
+        patterns:
+          - "storybook"
+          - "@storybook/*"
+          - "storybook-addon-*"
+          - "eslint-plugin-storybook"
