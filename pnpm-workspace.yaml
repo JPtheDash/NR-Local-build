@@ -18,14 +18,14 @@ allowBuilds:
 # https://pnpm.io/catalogs
 catalog:
   # Sanity family
-  sanity: ^6.8.0
-  "@sanity/vision": ^6.8.0
+  sanity: ^6.9.1
+  "@sanity/vision": ^6.9.1
   "@sanity/assist": ^6.1.17
-  "@sanity/client": ^7.26.0
-  "@sanity/types": ^6.8.0
+  "@sanity/client": ^7.26.2
+  "@sanity/types": ^6.9.1
   "@sanity/export": ^6.2.0
   "@sanity/image-url": ^2.1.1
-  next-sanity: ^13.2.3
+  next-sanity: ^13.3.1
   "@sanity-labs/sanity-plugin-workflows": ^0.7.1
   "@sanity-labs/workflow-kit": ^0.5.1
 
