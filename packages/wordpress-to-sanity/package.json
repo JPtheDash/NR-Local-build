@@ -23,7 +23,7 @@
     "@clack/prompts": "^1.7.0",
     "@oclif/core": "^4.11.14",
     "@sanity/client": "catalog:",
-    "@sanity/import": "^6.0.3",
+    "@sanity/import": "^7.0.1",
     "@sanity/types": "catalog:",
     "@temporalio/activity": "^1.21.1",
     "@temporalio/client": "^1.21.1",
