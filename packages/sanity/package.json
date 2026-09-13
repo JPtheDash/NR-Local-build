@@ -67,7 +67,7 @@
     "@dotenvx/dotenvx": "catalog:",
     "@nr/eslint-config": "workspace:*",
     "@sanity/client": "catalog:",
-    "@sanity/ui": "^3.5.1",
+    "@sanity/ui": "^4.2.1",
     "@sanity/vision": "catalog:",
     "@types/node": "catalog:",
     "@types/react": "catalog:",
@@ -84,9 +84,9 @@
     "@sanity-labs/sanity-plugin-workflows": "catalog:",
     "@sanity-labs/workflow-kit": "catalog:",
     "@sanity/assist": "catalog:",
-    "@sanity/icons": "^5.2.1",
-    "groq": "^6.8.0",
+    "@sanity/icons": "^5.2.2",
+    "groq": "^6.13.1",
     "react-select": "^5.10.2",
-    "sanity-plugin-tags-v4": "^1.0.21"
+    "sanity-plugin-tags-v4": "^1.0.22"
   }
 }
